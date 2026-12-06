@@ -47,12 +47,10 @@ Nagel
 </div>
 </>
 Nagel
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033360"></a><div class="item_normal" id="id_00033360"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Na<span class="kg_wake">･</span>gel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050262.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">náːɡ(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Nägel</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">nɛ́ːɡ(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">nail</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Nägelchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Nägelein</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Näglein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">钉子</span><span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">铆钉<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033360_Y001"></a><div class="mean_yoreiyaku" id="id_00033360_Y001"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">mit dem Hammer</span><span class="kg_shoryaku_box_par">］</span></span> einschlagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用锤子把钉子（铆钉）敲进去。</span></span></span></div><a name="00033360_Y002"></a><div class="mean_yoreiyaku" id="id_00033360_Y002"><span class="yorei_box"><span class="scope_yorei">in einen <span class="kg_midasisoto">～</span> treten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">踩穿钉子。</span></span></span></div><a name="00033360_Y003"></a><div class="mean_yoreiyaku" id="id_00033360_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> mit <span class="mj_em_ita">Nägeln</span> beschlagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上钉钉子。</span></span></span></div><a name="00033360_Y004"></a><div class="mean_yoreiyaku" id="id_00033360_Y004"><span class="yorei_box"><span class="scope_yorei">ein <span class="kg_midasisoto">～</span> zu <span class="kg_pattern">j<span class="kg_pattern_num">2</span></span> Sarg sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>做那种会缩短寿命的事，<span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>令其大为苦恼<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>是棺材的钉子。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（手脚的）<span class="mj_em_gothicbold">指甲</span><span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span> （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Hand" class="link">Hand<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033360_Y005"></a><div class="mean_yoreiyaku" id="id_00033360_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> die <span class="mj_em_ita">Nägel</span> schneiden <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">pflegen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">剪指甲（做手部护理）。</span></span></span></div><a name="00033360_Y006"></a><div class="mean_yoreiyaku" id="id_00033360_Y006"><span class="yorei_box"><span class="scope_yorei">an den <span class="mj_em_ita">Nägeln</span> kauen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">咬指甲。</span></span></span></div><a name="00033360_Y007"></a><div class="mean_yoreiyaku" id="id_00033360_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> unter den <span class="kg_midasisoto">～</span> reißen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">ritzen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>迅速地偷走<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>（巧妙地据为己有）。</span></span></span></div></div><div class="group_seiku"><a name="00033360_S001"></a><div class="item_sub_seiku" id="id_00033360_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">den Nagel auf den Kopf treffen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">击中要害<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">说恰当的话<span class="kg_yakugo_period">。</span></span></span></span></span></div><a name="00033360_S002"></a><div class="item_sub_seiku" id="id_00033360_S002"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">Nägel mit Köpfen machen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">不是半途而废，而是把工作踏踏实实地完成好<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>制作带有完整头部的钉子<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></span></span></div><a name="00033360_S003"></a><div class="item_sub_seiku" id="id_00033360_S003"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">et<sup>4</sup> an den Nagel hängen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>钉起来<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>中途放弃［研究、职业等］<span class="kg_yakugo_period">.</span></span></span></span></span></div><a name="00033360_S004"></a><div class="item_sub_seiku" id="id_00033360_S004"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">j<sup>3</sup> auf <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">unter</span><span class="kg_iikae_box_par">）</span></span> den Nägeln brennen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（事情）<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>对…而言，刻不容缓<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>很急<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">这是个迫在眉睫的问题。<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>脚尖灼热<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>从放置烧过的煤炭的酷刑开始<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Nägel
 </>
 nagel
-@@@LINK=Nagel
+@@@LINK=Nägel
 </>
 nagelbohrer
 @@@LINK=Nagelbohrer
@@ -256,9 +254,7 @@ nahen
 </div>
 </>
 nahen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033393"></a><div class="item_normal" id="id_00033393"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">na<span class="kg_wake">･</span>hen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050267.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">náːən</span></span><span class="kg_hatuon_par">］</span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">靠近<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">接近<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033393_Y001"></a><div class="mean_yoreiyaku" id="id_00033393_Y001"><span class="yorei_box"><span class="scope_yorei">Der Sommer <span class="mj_em_ita">naht</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">夏天快到了。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">nahen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">靠近<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033393_Y002"></a><div class="mean_yoreiyaku" id="id_00033393_Y002"><span class="yorei_box"><span class="scope_yorei">Schritte <span class="mj_em_ita">nahten</span> <span class="mj_em_ita">sich</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">脚步声越来越近了。</span></span></span></div><a name="00033393_Y003"></a><div class="mean_yoreiyaku" id="id_00033393_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span> <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> mit einer Bitte <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">带着心愿走近<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=nähen
 </>
 naher
 @@@LINK=näher
@@ -882,7 +878,7 @@ Narziss
 </div>
 </>
 narziss
-@@@LINK=Narziss
+@@@LINK=Narziß
 </>
 narzisse
 @@@LINK=Narzisse
@@ -957,12 +953,10 @@ Nascherei
 </div>
 </>
 Nascherei
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033503"></a><div class="item_normal" id="id_00033503"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>sche<span class="kg_wake">･</span>rei</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">naʃər<span class="mj_tie">ái</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（经常）吃甜食<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">偷吃<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（点心等）甜食<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Näscherei
 </>
 nascherei
-@@@LINK=Nascherei
+@@@LINK=Näscherei
 </>
 naschhaft
 <div class="body_info">
@@ -1161,13 +1155,13 @@ Nass
 </div>
 </>
 nass
-@@@LINK=Nass
+@@@LINK=nass()
 </>
 nass
-@@@LINK=Nass
+@@@LINK=Naß
 </>
 nass
-@@@LINK=Nass
+@@@LINK=naß
 </>
 nass()
 <div class="body_info">
@@ -1189,10 +1183,10 @@ nassauer
 @@@LINK=Nassauer1
 </>
 Nassauer
-@@@LINK=Nassauer1
+@@@LINK=Nassauer2
 </>
 nassauer
-@@@LINK=Nassauer1
+@@@LINK=Nassauer2
 </>
 Nassauer1
 <div class="body_info">
@@ -2058,7 +2052,7 @@ NB
 </div>
 </>
 nb
-@@@LINK=NB
+@@@LINK=Nb
 </>
 Nb
 <div class="body_info">
@@ -2265,7 +2259,7 @@ Nebenanschluss
 </div>
 </>
 nebenanschluss
-@@@LINK=Nebenanschluss
+@@@LINK=Nebenanschluß
 </>
 nebenanschluß
 @@@LINK=Nebenanschluß
@@ -2421,7 +2415,7 @@ Nebenfluss
 </div>
 </>
 nebenfluss
-@@@LINK=Nebenfluss
+@@@LINK=Nebenfluß
 </>
 nebenfluß
 @@@LINK=Nebenfluß
@@ -2577,7 +2571,7 @@ Nebensatz
 </div>
 </>
 nebensatz
-@@@LINK=Nebensatz
+@@@LINK=语法从句
 </>
 nebensinn
 @@@LINK=Nebensinn
@@ -2773,7 +2767,7 @@ Negation
 </div>
 </>
 negation
-@@@LINK=Negation
+@@@LINK=语法否定句
 </>
 negationsartikel
 @@@LINK=Negationsartikel
@@ -2784,7 +2778,7 @@ Negationsartikel
 </div>
 </>
 negationsartikel
-@@@LINK=Negationsartikel
+@@@LINK=语法否定冠词
 </>
 negationspartikel
 @@@LINK=Negationspartikel
@@ -2804,7 +2798,7 @@ Negationswort
 @@@LINK=语法否定词
 </>
 negationswort
-@@@LINK=Negationspartikel
+@@@LINK=语法否定词
 </>
 Negativ
 <div class="body_info">
@@ -3440,10 +3434,10 @@ nessel
 @@@LINK=Nessel1
 </>
 Nessel
-@@@LINK=Nessel1
+@@@LINK=Nessel2
 </>
 nessel
-@@@LINK=Nessel1
+@@@LINK=Nessel2
 </>
 Nessel1
 <div class="body_info">
@@ -3657,7 +3651,7 @@ Netzanschluss
 </div>
 </>
 netzanschluss
-@@@LINK=Netzanschluss
+@@@LINK=Netzanschluß
 </>
 Netzanschlussgerat
 @@@LINK=Netzanschlussgerät
@@ -3861,7 +3855,7 @@ neue
 </>
 Neue
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033880"></a><div class="item_normal" id="id_00033880"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Neue</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">n<span class="mj_tie">ɔ́y</span>ə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">狩猎</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">新雪<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033881"></a><div class="item_normal" id="id_00033881"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Neu<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1752.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">n<span class="mj_tie">ɔ́y</span>ə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><span class="kg_daigogi">Ⅰ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">新人</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">新进<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">新任者<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">新来者<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_daigogi"><span class="kg_daigogi">Ⅱ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅱ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">新的东西（事情）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">新闻<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033881_Y001"></a><div class="mean_yoreiyaku" id="id_00033881_Y001"><span class="yorei_box"><span class="scope_yorei">etwas <span class="mj_em_ita">Neues</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">什么新鲜事儿（东西）。</span></span></span></div><a name="00033881_Y002"></a><div class="mean_yoreiyaku" id="id_00033881_Y002"><span class="yorei_box"><span class="scope_yorei">“Im Westen nichts Neues”</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">《西线无战事》（雷马克的小说书名）。</span></span></span></div><a name="00033881_Y003"></a><div class="mean_yoreiyaku" id="id_00033881_Y003"><span class="yorei_box"><span class="scope_yorei">Was gibt's <span class="mj_em_ita">Neues</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">有什么新鲜事（新闻）吗？</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00033881_Y004"></a><div class="mean_yoreiyaku" id="id_00033881_Y004"><span class="yorei_box"><span class="scope_yorei">Weißt du schon das <span class="mj_em_ita">Neueste</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>，你已经听过最新新闻了吗？</span></span></span></div></div><div class="group_seiku"><a name="00033881_S001"></a><div class="item_sub_seiku" id="id_00033881_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">aufs Neue <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_logo_kyu">旧</span><span class="mj_em_ita">neue</span></span><span class="kg_iikae_box_par">）</span></span></span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo">重新<span class="kg_yakugo_period">。</span></span></span></span></span></div><a name="00033881_S002"></a><div class="item_sub_seiku" id="id_00033881_S002"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">Auf ein Neues!</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo">来，咱们再从［开头］试一遍<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div></div></div>
 </div>
 </>
 neuenburg

@@ -56,7 +56,7 @@ Subordination
 </div>
 </>
 subordination
-@@@LINK=Subordination
+@@@LINK=语法复合句
 </>
 subordinieren
 <div class="body_info">
@@ -131,7 +131,7 @@ Substantiv
 </div>
 </>
 substantiv
-@@@LINK=Substantiv
+@@@LINK=语法名词
 </>
 substantivieren
 <div class="body_info">
@@ -153,7 +153,7 @@ Substantivierung
 </div>
 </>
 substantivierung
-@@@LINK=Substantivierung
+@@@LINK=语法名词化
 </>
 substantivisch
 <div class="body_info">
@@ -365,12 +365,10 @@ Sud
 </div>
 </>
 Sud
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047294"></a><div class="item_normal" id="id_00047294"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Sud</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">zuː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">材料</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">煮出液（汁）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Süd
 </>
 sud
-@@@LINK=Sud
+@@@LINK=Süd
 </>
 Sudafrika
 @@@LINK=Südafrika
@@ -557,10 +555,10 @@ Suffix
 </div>
 </>
 suffix
-@@@LINK=Suffix
+@@@LINK=语法后缀
 </>
 suffix
-@@@LINK=Suffix
+@@@LINK=语法词尾
 </>
 suggerieren
 <div class="body_info">
@@ -1064,7 +1062,7 @@ Superlativ
 </div>
 </>
 superlativ
-@@@LINK=Superlativ
+@@@LINK=语法最高级
 </>
 supermacht
 @@@LINK=Supermacht
@@ -1495,7 +1493,7 @@ SV
 </div>
 </>
 sv
-@@@LINK=SV
+@@@LINK=Sv
 </>
 Sv
 <div class="body_info">
@@ -2482,7 +2480,7 @@ säumen
 </>
 säumen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040698"></a><div class="item_normal" id="id_00040698"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">säu<span class="kg_wake">･</span>men<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210916.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">z<span class="mj_tie">ɔ́y</span>mən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）加上缘<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040698_Y001"></a><div class="mean_yoreiyaku" id="id_00040698_Y001"><span class="yorei_box"><span class="scope_yorei">ein Taschentuch <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给手帕镶边。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）设界<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）环绕<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040698_Y002"></a><div class="mean_yoreiyaku" id="id_00040698_Y002"><span class="yorei_box"><span class="scope_yorei">Pappeln <span class="mj_em_ita">säumen</span> die Allee.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">道路两侧，白杨树成行排列。</span></span></span></div><a name="00040698_Y003"></a><div class="mean_yoreiyaku" id="id_00040698_Y003"><span class="yorei_box"><span class="scope_yorei">Zuschauer <span class="mj_em_ita">säumten</span> die Strecke.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">围观者把道路那一段的两侧都挤满了。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040699"></a><div class="item_normal" id="id_00040699"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">säu<span class="kg_wake">･</span>men<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210916.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">z<span class="mj_tie">ɔ́y</span>mən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">zögern</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span>犹豫<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">磨蹭<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040699_Y001"></a><div class="mean_yoreiyaku" id="id_00040699_Y001"><span class="yorei_box"><span class="scope_yorei">ohne zu <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">别磨蹭了。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 säumig
@@ -2899,7 +2897,7 @@ s．
 @@@LINK=S.
 </>
 s．
-@@@LINK=S.
+@@@LINK=s.
 </>
 s．a．
 @@@LINK=s.a.
@@ -2937,7 +2935,7 @@ t
 </>
 t
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047543"></a><div class="item_normal" id="id_00047543"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">t</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">tɔ́nə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">吨<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">T</span>onne<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047542"></a><div class="item_normal" id="id_00047542"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">t</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">T</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2388.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">teː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">T<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00047542_Y001"></a><div class="mean_yoreiyaku" id="id_00047542_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">T</span> wie Theodor</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">特奥多拉的特（国内用）。</span></span></span></div><a name="00047542_Y002"></a><div class="mean_yoreiyaku" id="id_00047542_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">T</span> wie Tripoli</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">的黎波里的泰（国际用）。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 ta
@@ -3310,9 +3308,7 @@ tafeln
 </div>
 </>
 tafeln
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047592"></a><div class="item_normal" id="id_00047592"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ta<span class="kg_wake">･</span>feln</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">táːf(ə)ln</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka11" class="link">変化 11</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">列席宴席<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">吃盛宴<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=täfeln
 </>
 tafelobst
 @@@LINK=Tafelobst
@@ -3492,7 +3488,7 @@ tagen
 @@@LINK=tagen1
 </>
 tagen
-@@@LINK=tagen1
+@@@LINK=tagen2
 </>
 tagen1
 <div class="body_info">
@@ -3851,10 +3847,10 @@ takt
 @@@LINK=Takt1
 </>
 Takt
-@@@LINK=Takt1
+@@@LINK=Takt2
 </>
 takt
-@@@LINK=Takt1
+@@@LINK=Takt2
 </>
 Takt1
 <div class="body_info">
@@ -4041,12 +4037,10 @@ Taler
 </div>
 </>
 Taler
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047688"></a><div class="item_normal" id="id_00047688"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ta<span class="kg_wake">･</span>ler</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">táːlɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">塔勒（18世纪中叶之前的德国银币，也曾用作基本货币）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Täler
 </>
 taler
-@@@LINK=Taler
+@@@LINK=Täler
 </>
 talfahrt
 @@@LINK=Talfahrt

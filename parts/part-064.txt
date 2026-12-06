@@ -834,10 +834,10 @@ nickel
 @@@LINK=Nickel1
 </>
 Nickel
-@@@LINK=Nickel1
+@@@LINK=Nickel2
 </>
 nickel
-@@@LINK=Nickel1
+@@@LINK=Nickel2
 </>
 Nickel1
 <div class="body_info">
@@ -1611,10 +1611,10 @@ niete
 @@@LINK=Niete1
 </>
 Niete
-@@@LINK=Niete1
+@@@LINK=Niete2
 </>
 niete
-@@@LINK=Niete1
+@@@LINK=Niete2
 </>
 Niete1
 <div class="body_info">
@@ -2108,7 +2108,7 @@ NO
 </div>
 </>
 no
-@@@LINK=NO
+@@@LINK=No
 </>
 No
 <div class="body_info">
@@ -2245,7 +2245,7 @@ nolimetangere
 @@@LINK=noli me tangere
 </>
 nolimetangere
-@@@LINK=noli me tangere
+@@@LINK=Nolimetangere
 </>
 Nolimetangere
 <div class="body_info">
@@ -2287,7 +2287,7 @@ nomenactionis
 @@@LINK=Nomen Actionis
 </>
 nomenactionis
-@@@LINK=Nomen Actionis
+@@@LINK=语法动作名词
 </>
 Nomen Agentis
 <div class="body_info">
@@ -2298,7 +2298,7 @@ nomenagentis
 @@@LINK=Nomen Agentis
 </>
 nomenagentis
-@@@LINK=Nomen Agentis
+@@@LINK=语法施事名词
 </>
 nomenklatur
 @@@LINK=Nomenklatur
@@ -2362,7 +2362,7 @@ Nominativ
 </div>
 </>
 nominativ
-@@@LINK=Nominativ
+@@@LINK=语法1格
 </>
 nominell
 <div class="body_info">
@@ -3075,12 +3075,10 @@ Note
 </div>
 </>
 Note
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034327"></a><div class="item_normal" id="id_00034327"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>No<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050362.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">nóːtə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">音符</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span>乐谱 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_zu">图</span><span class="kg_sansho_comma">,</span></span><span class="scope_sansho"><a href="bword://Tonleiter" class="link">Tonleiter<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034327_Y001"></a><div class="mean_yoreiyaku" id="id_00034327_Y001"><span class="yorei_box"><span class="scope_yorei">eine ganze <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">halbe</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">全（二分）音符。</span></span></span></div><a name="00034327_Y002"></a><div class="mean_yoreiyaku" id="id_00034327_Y002"><span class="yorei_box"><span class="scope_yorei">nach <span class="mj_em_ita">Noten</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>按照乐谱（看着乐谱）</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>流畅地</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅲ<span class="kg_yoyaku_kubun_par">)</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>凌厉地。</span></span></span></span></div><a name="00034327_Y003"></a><div class="mean_yoreiyaku" id="id_00034327_Y003"><span class="yorei_box"><span class="scope_yorei">Das ging <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">wie</span><span class="kg_shoryaku_box_par">］</span></span> nach <span class="mj_em_ita">Noten</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">事情顺顺当当地推进了。</span></span></span></div><a name="00034327_Y004"></a><div class="mean_yoreiyaku" id="id_00034327_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">wie</span><span class="kg_shoryaku_box_par">］</span></span> nach <span class="mj_em_ita">Noten</span> verprügeln</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>把<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>狠狠地暴揍一顿。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">成绩</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">评价<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">评分<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034327_Y005"></a><div class="mean_yoreiyaku" id="id_00034327_Y005"><span class="yorei_box"><span class="scope_yorei">eine gute <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">schlechte</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">好（差）的成绩。</span></span></span></div><a name="00034327_Y006"></a><div class="mean_yoreiyaku" id="id_00034327_Y006"><span class="yorei_box"><span class="scope_yorei">Er hat für den Aufsatz die <span class="kg_midasisoto">～</span> Eins bekommen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他作文得了1分（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Eins" class="link">Eins<span class="kg_sansho_gogi">❺</span></a></span></span>）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">纸币<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">政</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（外交上的）<span class="mj_em_gothicbold">备忘录</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通达<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">备忘录<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">备忘录</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">记录<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❻</span><span class="yakugo_box"><span class="mean_yakugo">特征<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">特色<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034327_Y007"></a><div class="mean_yoreiyaku" id="id_00034327_Y007"><span class="yorei_box"><span class="scope_yorei">Er hat seine eigene <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他有独特之处。</span></span></span></div><a name="00034327_Y008"></a><div class="mean_yoreiyaku" id="id_00034327_Y008"><span class="yorei_box"><span class="scope_yorei">ein Anzug mit sportlicher <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">运动风格的套装。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span><div class="cut_box"><img src="Note.webp" class="img_cut" style="height:12em;"><span class="mean_cut">Note,Pause</span></div></div></div></div></div>
-</div>
+@@@LINK=Nöte
 </>
 note
-@@@LINK=Note
+@@@LINK=Nöte
 </>
 notebook
 @@@LINK=Notebook
@@ -3880,7 +3878,7 @@ Nullartikel
 </div>
 </>
 nullartikel
-@@@LINK=Nullartikel
+@@@LINK=语法零冠词
 </>
 null-losung
 @@@LINK=Nulllösung
@@ -3948,7 +3946,7 @@ Numerale
 </div>
 </>
 numerale
-@@@LINK=Numerale
+@@@LINK=语法数词
 </>
 numerieren
 <div class="body_info">
@@ -3969,7 +3967,7 @@ Numerus
 </div>
 </>
 numerus
-@@@LINK=Numerus
+@@@LINK=语法数（语法上的）
 </>
 Numerus clausus
 <div class="body_info">

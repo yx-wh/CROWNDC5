@@ -948,7 +948,7 @@ docken
 @@@LINK=docken1
 </>
 docken
-@@@LINK=docken1
+@@@LINK=docken2
 </>
 docken1
 <div class="body_info">
@@ -1264,10 +1264,10 @@ dom
 @@@LINK=Dom1
 </>
 Dom
-@@@LINK=Dom1
+@@@LINK=Dom2
 </>
 dom
-@@@LINK=Dom1
+@@@LINK=Dom2
 </>
 Dom1
 <div class="body_info">
@@ -1379,10 +1379,10 @@ domino
 @@@LINK=Domino1
 </>
 Domino
-@@@LINK=Domino1
+@@@LINK=Domino2
 </>
 domino
-@@@LINK=Domino1
+@@@LINK=Domino2
 </>
 Domino1
 <div class="body_info">
@@ -1775,7 +1775,7 @@ Doppelpass
 </div>
 </>
 doppelpass
-@@@LINK=Doppelpass
+@@@LINK=Doppelpaß
 </>
 doppelpaß
 @@@LINK=Doppelpaß
@@ -1794,7 +1794,7 @@ Doppelpunkt
 </div>
 </>
 doppelpunkt
-@@@LINK=Doppelpunkt
+@@@LINK=语法冒号
 </>
 doppelreihig
 <div class="body_info">
@@ -2272,12 +2272,10 @@ Double
 </div>
 </>
 Double
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010258"></a><div class="item_normal" id="id_00010258"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Dou<span class="kg_wake">･</span>ble</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201026.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dúːb(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">电影</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">替身<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">代役<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">瓜<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>两个人<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">杜布尔<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">编织</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">二重织<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（同一团队的同年度）双冠得主<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=Doublé
 </>
 double
-@@@LINK=Double
+@@@LINK=Doublé
 </>
 Doublegold
 @@@LINK=Doublégold
@@ -2341,7 +2339,7 @@ do．
 @@@LINK=Do.
 </>
 do．
-@@@LINK=Do.
+@@@LINK=do.
 </>
 dp
 @@@LINK=DP
@@ -2752,7 +2750,7 @@ dranhängen
 </>
 dranhängen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010327"></a><div class="item_normal" id="id_00010327"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">dran<img src="bunri.png" alt="|" class="ico_bunri">hän<span class="kg_wake">･</span>gen<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dránhɛŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka79" class="link">変化 79</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">有关联<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010327_Y001"></a><div class="mean_yoreiyaku" id="id_00010327_Y001"><span class="yorei_box"><span class="scope_yorei">alles, was da <span class="mj_em_ita">dranhängt</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">与此相关的所有事情。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010328"></a><div class="item_normal" id="id_00010328"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">dran<img src="bunri.png" alt="|" class="ico_bunri">hän<span class="kg_wake">･</span>gen<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dránhɛŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">补充<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010328_Y001"></a><div class="mean_yoreiyaku" id="id_00010328_Y001"><span class="yorei_box"><span class="scope_yorei">noch drei Tage an <span class="mj_em_ita">seinen</span> Urlaub <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把假期再延长3天。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">dranhängen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">相连<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（加入同伴们）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
 </div>
 </>
 drankommen
@@ -3531,13 +3529,13 @@ dreissig
 @@@LINK=Dreißig
 </>
 dreissig
-@@@LINK=Dreißig
+@@@LINK=dreißig
 </>
 dreissiger
 @@@LINK=Dreißiger
 </>
 dreissiger
-@@@LINK=Dreißiger
+@@@LINK=dreißiger
 </>
 dreissigerjahre
 @@@LINK=Dreißigerjahre
@@ -3552,7 +3550,7 @@ dreissigstel
 @@@LINK=Dreißigstel
 </>
 dreissigstel
-@@@LINK=Dreißigstel
+@@@LINK=dreißigstel
 </>
 dreist
 <div class="body_info">
@@ -3820,7 +3818,7 @@ Dress
 </div>
 </>
 dress
-@@@LINK=Dress
+@@@LINK=Dreß
 </>
 dresseur
 @@@LINK=Dresseur
@@ -3900,16 +3898,16 @@ drill
 @@@LINK=Drill1
 </>
 Drill
-@@@LINK=Drill1
+@@@LINK=Drill2
 </>
 drill
-@@@LINK=Drill1
+@@@LINK=Drill2
 </>
 Drill
-@@@LINK=Drill1
+@@@LINK=Drill3
 </>
 drill
-@@@LINK=Drill1
+@@@LINK=Drill3
 </>
 Drill1
 <div class="body_info">

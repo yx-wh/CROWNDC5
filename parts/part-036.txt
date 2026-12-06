@@ -221,10 +221,10 @@ giebel
 @@@LINK=Giebel1
 </>
 Giebel
-@@@LINK=Giebel1
+@@@LINK=Giebel2
 </>
 giebel
-@@@LINK=Giebel1
+@@@LINK=Giebel2
 </>
 Giebel1
 <div class="body_info">
@@ -248,7 +248,7 @@ gieren
 @@@LINK=gieren1
 </>
 gieren
-@@@LINK=gieren1
+@@@LINK=gieren2
 </>
 gieren1
 <div class="body_info">
@@ -272,7 +272,7 @@ giessen
 @@@LINK=Gießen
 </>
 giessen
-@@@LINK=Gießen
+@@@LINK=gießen
 </>
 giesser
 @@@LINK=Gießer
@@ -343,10 +343,10 @@ gift
 @@@LINK=Gift1
 </>
 Gift
-@@@LINK=Gift1
+@@@LINK=Gift2
 </>
 gift
-@@@LINK=Gift1
+@@@LINK=Gift2
 </>
 Gift1
 <div class="body_info">
@@ -574,7 +574,7 @@ gilt
 @@@LINK=er gilt1
 </>
 gilt
-@@@LINK=er gilt1
+@@@LINK=gilt2
 </>
 gilt2
 <div class="body_info">
@@ -721,7 +721,7 @@ Gipsabguss
 </div>
 </>
 gipsabguss
-@@@LINK=Gipsabguss
+@@@LINK=Gipsabguß
 </>
 gipsabguß
 @@@LINK=Gipsabguß
@@ -974,7 +974,7 @@ Glace
 </div>
 </>
 glace
-@@@LINK=Glace
+@@@LINK=Glacé
 </>
 glacee
 @@@LINK=Glacé
@@ -1172,10 +1172,10 @@ glas
 @@@LINK=Glas1
 </>
 Glas
-@@@LINK=Glas1
+@@@LINK=Glas2
 </>
 glas
-@@@LINK=Glas1
+@@@LINK=Glas2
 </>
 Glas1
 <div class="body_info">
@@ -1226,12 +1226,10 @@ Glaser
 </div>
 </>
 Glaser
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019360"></a><div class="item_normal" id="id_00019360"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Gla<span class="kg_wake">･</span>ser</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201700.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡláːzɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Glaserin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">玻璃店<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">玻璃工匠<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00019360_Y001"></a><div class="mean_yoreiyaku" id="id_00019360_Y001"><span class="yorei_box"><span class="scope_yorei">Ist <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">War</span><span class="kg_iikae_box_par">）</span></span> dein Vater <span class="kg_midasisoto">～</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>让开，我看不见前面了。<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>你老爸是玻璃店老板吗（以前是吗）？<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Gläser
 </>
 glaser
-@@@LINK=Glaser
+@@@LINK=Gläser
 </>
 glaserei
 @@@LINK=Glaserei
@@ -2087,7 +2085,7 @@ Gleisanschluss
 </div>
 </>
 gleisanschluss
-@@@LINK=Gleisanschluss
+@@@LINK=Gleisanschluß
 </>
 gleisanschluß
 @@@LINK=Gleisanschluß
@@ -2662,12 +2660,10 @@ Gluck
 </div>
 </>
 Gluck
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019562"></a><div class="item_normal" id="id_00019562"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Gluck</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡlᴜk</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>人名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">格鲁克（克里斯托夫·威廉巴尔德·里特·冯～，1714—1787，德国作曲家）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Glück
 </>
 gluck
-@@@LINK=Gluck
+@@@LINK=Glück
 </>
 Gluckauf
 @@@LINK=Glückauf
@@ -2689,9 +2685,7 @@ glucken
 </div>
 </>
 glucken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019566"></a><div class="item_normal" id="id_00019566"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">glu<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡlᴜ́k(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（母鸡<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>）孵蛋<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（咯咯地叫着）呼唤雏鸟<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">一动不动地待着<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=glücken
 </>
 gluckern
 <div class="body_info">
@@ -3270,7 +3264,7 @@ Gnadenschuss
 </div>
 </>
 gnadenschuss
-@@@LINK=Gnadenschuss
+@@@LINK=Gnadenschuß
 </>
 gnadenschuß
 @@@LINK=Gnadenschuß
@@ -3497,9 +3491,7 @@ goldhaltig
 </div>
 </>
 goldhaltig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019648"></a><div class="item_normal" id="id_00019648"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">gold<span class="kg_midasigo_gokosei">=</span>hal<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>haltɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">含有金的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=goldhältig
 </>
 goldhältig
 <div class="body_info">
@@ -3666,10 +3658,10 @@ golf
 @@@LINK=Golf1
 </>
 Golf
-@@@LINK=Golf1
+@@@LINK=Golf2
 </>
 golf
-@@@LINK=Golf1
+@@@LINK=Golf2
 </>
 Golf1
 <div class="body_info">

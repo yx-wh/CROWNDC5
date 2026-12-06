@@ -42,10 +42,10 @@ alb
 @@@LINK=Alb1
 </>
 Alb
-@@@LINK=Alb1
+@@@LINK=Alb2
 </>
 alb
-@@@LINK=Alb1
+@@@LINK=Alb2
 </>
 Alb1
 <div class="body_info">
@@ -1155,10 +1155,10 @@ alp
 @@@LINK=Alp1
 </>
 Alp
-@@@LINK=Alp1
+@@@LINK=Alp2
 </>
 alp
-@@@LINK=Alp1
+@@@LINK=Alp2
 </>
 Alp1
 <div class="body_info">
@@ -1177,10 +1177,10 @@ alpaka
 @@@LINK=Alpaka1
 </>
 Alpaka
-@@@LINK=Alpaka1
+@@@LINK=Alpaka2
 </>
 alpaka
-@@@LINK=Alpaka1
+@@@LINK=Alpaka2
 </>
 Alpaka1
 <div class="body_info">
@@ -1978,7 +1978,7 @@ Amboss
 </div>
 </>
 amboss
-@@@LINK=Amboss
+@@@LINK=Amboß
 </>
 amboß
 @@@LINK=Amboß
@@ -2561,7 +2561,7 @@ an-
 @@@LINK=an-1
 </>
 an-
-@@@LINK=an-1
+@@@LINK=an-2
 </>
 an-1
 <div class="body_info">
@@ -3345,7 +3345,7 @@ aneinandergeraten
 @@@LINK=aneinandergeraten1
 </>
 aneinandergeraten
-@@@LINK=aneinandergeraten1
+@@@LINK=aneinandergeraten2
 </>
 aneinandergeraten1
 <div class="body_info">
@@ -3666,7 +3666,7 @@ anfuhrungszeichen
 @@@LINK=Anführungsstrich
 </>
 anfuhrungszeichen
-@@@LINK=Anführungsstrich
+@@@LINK=语法引号
 </>
 anfullen
 @@@LINK=anfüllen
@@ -3733,7 +3733,7 @@ Angabe
 </div>
 </>
 angabe
-@@@LINK=Angabe
+@@@LINK=语法添加语
 </>
 angaffen
 <div class="body_info">

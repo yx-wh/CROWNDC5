@@ -240,10 +240,10 @@ erika
 @@@LINK=Erika1
 </>
 Erika
-@@@LINK=Erika1
+@@@LINK=Erika2
 </>
 erika
-@@@LINK=Erika1
+@@@LINK=Erika2
 </>
 Erika1
 <div class="body_info">
@@ -341,9 +341,7 @@ erkalten
 </div>
 </>
 erkalten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013610"></a><div class="item_normal" id="id_00013610"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>kal<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛɐ̆kált(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">变冷<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">变凉<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（爱情等）冷却下来<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=erkälten
 </>
 erkaltet
 @@@LINK=erkältet
@@ -410,10 +408,10 @@ erkenntnis
 @@@LINK=Erkenntnis1
 </>
 Erkenntnis
-@@@LINK=Erkenntnis1
+@@@LINK=Erkenntnis2
 </>
 erkenntnis
-@@@LINK=Erkenntnis1
+@@@LINK=Erkenntnis2
 </>
 Erkenntnis1
 <div class="body_info">
@@ -592,7 +590,7 @@ erkor
 @@@LINK=erkor1
 </>
 erkor
-@@@LINK=erkor1
+@@@LINK=erkor2
 </>
 erkor1
 <div class="body_info">
@@ -620,7 +618,7 @@ erkoren
 @@@LINK=erkoren1
 </>
 erkoren
-@@@LINK=erkoren1
+@@@LINK=erkoren2
 </>
 erkoren1
 <div class="body_info">
@@ -707,7 +705,7 @@ erköre
 </>
 erköre
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013650"></a><div class="item_normal" id="id_00013650"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>kö<span class="kg_wake">･</span>re<span class="kg_hw_hnum">1</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">二虚</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erkiesen()" class="link">erkiesen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013651"></a><div class="item_normal" id="id_00013651"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>kö<span class="kg_wake">･</span>re<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">二虚</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erkuren()" class="link">erküren</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 erkühnen
@@ -766,13 +764,13 @@ Erlass
 </div>
 </>
 erlass
-@@@LINK=Erlass
+@@@LINK=Erlaß
 </>
 erlassen
 @@@LINK=erlassen1
 </>
 erlassen
-@@@LINK=erlassen1
+@@@LINK=erlassen2
 </>
 erlassen1
 <div class="body_info">
@@ -788,7 +786,7 @@ erlasst
 @@@LINK=du,ererlässt
 </>
 erlasst
-@@@LINK=du,ererlässt
+@@@LINK=du,erlässt
 </>
 erlauben
 <div class="body_info">
@@ -895,7 +893,7 @@ erlegen
 @@@LINK=erlegen1
 </>
 erlegen
-@@@LINK=erlegen1
+@@@LINK=erlegen2
 </>
 erlegen1
 <div class="body_info">
@@ -949,7 +947,7 @@ erlesen
 @@@LINK=erlesen1
 </>
 erlesen
-@@@LINK=erlesen1
+@@@LINK=erlesen2
 </>
 erlesen1
 <div class="body_info">
@@ -994,7 +992,7 @@ erliest
 @@@LINK=du,ererliest
 </>
 erliest
-@@@LINK=du,ererliest
+@@@LINK=du,erliest
 </>
 erließ
 <div class="body_info">
@@ -1023,7 +1021,7 @@ erlischt
 @@@LINK=er erlischt
 </>
 erlischt
-@@@LINK=er erlischt
+@@@LINK=er lischt
 </>
 erlitt
 <div class="body_info">
@@ -1084,9 +1082,7 @@ erloschen
 </div>
 </>
 erloschen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013719"></a><div class="item_normal" id="id_00013719"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>lo<span class="kg_wake">･</span>schen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛɐ̆lɔ́ʃ(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erloschen" class="link">erlöschen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">erloschen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">消失了<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">已消灭（已死亡）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
-</div>
+@@@LINK=erlöschen
 </>
 erlosen
 @@@LINK=erlösen
@@ -1268,10 +1264,10 @@ Ermessen
 </div>
 </>
 ermessen
-@@@LINK=Ermessen
+@@@LINK=ermessen1
 </>
 ermessen
-@@@LINK=Ermessen
+@@@LINK=ermessen2
 </>
 ermessen1
 <div class="body_info">
@@ -1314,7 +1310,7 @@ ermisst
 @@@LINK=du,erermisst
 </>
 ermisst
-@@@LINK=du,erermisst
+@@@LINK=du,ermisst
 </>
 ermitteln
 <div class="body_info">
@@ -1573,7 +1569,7 @@ Ernst
 @@@LINK=Ernst1
 </>
 Ernst
-@@@LINK=Ernst1
+@@@LINK=Ernst2
 </>
 Ernst1
 <div class="body_info">
@@ -1876,7 +1872,7 @@ errat
 @@@LINK=ererrät
 </>
 errat
-@@@LINK=ererrät
+@@@LINK=errät
 </>
 errata
 @@@LINK=Errata
@@ -1890,7 +1886,7 @@ erraten
 @@@LINK=erraten1
 </>
 erraten
-@@@LINK=erraten1
+@@@LINK=erraten2
 </>
 erraten1
 <div class="body_info">
@@ -2099,7 +2095,7 @@ Ersatzinfinitiv
 </div>
 </>
 ersatzinfinitiv
-@@@LINK=Ersatzinfinitiv
+@@@LINK=语法替代不定式
 </>
 ersatzmann
 @@@LINK=Ersatzmann
@@ -2152,9 +2148,7 @@ ersaufen
 </div>
 </>
 ersaufen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013857"></a><div class="item_normal" id="id_00013857"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>sau<span class="kg_wake">･</span>fen<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛɐ̆z<span class="mj_tie">áu</span>f(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka123" class="link">変化 123</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（田地等）被水淹没<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（发动机吸入燃料过多）溢流<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">ertrinken</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>溺死<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（水死）的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=ersäufen
 </>
 ersaufst
 @@@LINK=duersäufst
@@ -2166,7 +2160,7 @@ ersauft
 @@@LINK=erersäuft
 </>
 ersauft
-@@@LINK=erersäuft
+@@@LINK=ersäuft
 </>
 ersaß
 <div class="body_info">
@@ -2180,7 +2174,7 @@ erschaffen
 @@@LINK=erschaffen1
 </>
 erschaffen
-@@@LINK=erschaffen1
+@@@LINK=erschaffen2
 </>
 erschaffen1
 <div class="body_info">
@@ -2338,7 +2332,7 @@ erschlagen
 @@@LINK=erschlagen1
 </>
 erschlagen
-@@@LINK=erschlagen1
+@@@LINK=erschlagen2
 </>
 erschlagen1
 <div class="body_info">
@@ -2360,7 +2354,7 @@ erschlagt
 @@@LINK=ererschlägt
 </>
 erschlagt
-@@@LINK=ererschlägt
+@@@LINK=erschlägt
 </>
 erschleichen
 <div class="body_info">
@@ -2506,7 +2500,7 @@ erschrickt
 @@@LINK=er erschrickt
 </>
 erschrickt
-@@@LINK=er erschrickt
+@@@LINK=er schrickt
 </>
 erschrocken
 <div class="body_info">
@@ -2633,7 +2627,7 @@ ersehen
 @@@LINK=ersehen1
 </>
 ersehen
-@@@LINK=ersehen1
+@@@LINK=ersehen2
 </>
 ersehen1
 <div class="body_info">
@@ -2687,7 +2681,7 @@ ersieht
 @@@LINK=er ersieht
 </>
 ersieht
-@@@LINK=er ersieht
+@@@LINK=er sieht
 </>
 ersinnen
 <div class="body_info">
@@ -2761,7 +2755,7 @@ erst
 @@@LINK=erst1
 </>
 erst
-@@@LINK=erst1
+@@@LINK=erst2
 </>
 erst1
 <div class="body_info">
@@ -2965,7 +2959,7 @@ ersticht
 @@@LINK=er ersticht
 </>
 ersticht
-@@@LINK=er ersticht
+@@@LINK=er sticht
 </>
 ersticken
 <div class="body_info">
@@ -3025,7 +3019,7 @@ erstirbt
 @@@LINK=er erstirbt
 </>
 erstirbt
-@@@LINK=er erstirbt
+@@@LINK=er stirbt
 </>
 erstklassig
 <div class="body_info">
@@ -3223,7 +3217,7 @@ ertragen
 @@@LINK=ertragen1
 </>
 ertragen
-@@@LINK=ertragen1
+@@@LINK=ertragen2
 </>
 ertragen1
 <div class="body_info">
@@ -3248,7 +3242,7 @@ ertragt
 @@@LINK=ererträgt
 </>
 ertragt
-@@@LINK=ererträgt
+@@@LINK=erträgt
 </>
 ertrank
 <div class="body_info">
@@ -3958,7 +3952,7 @@ erwachsen
 @@@LINK=erwachsen1
 </>
 erwachsen
-@@@LINK=erwachsen1
+@@@LINK=erwachsen2
 </>
 erwachsen1
 <div class="body_info">
@@ -3990,7 +3984,7 @@ erwachst
 @@@LINK=du,ererwächst
 </>
 erwachst
-@@@LINK=du,ererwächst
+@@@LINK=du,erwächst
 </>
 erwagen
 @@@LINK=erwägen

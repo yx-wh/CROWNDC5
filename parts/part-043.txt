@@ -527,16 +527,14 @@ holle
 </>
 Holle
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023163"></a><div class="item_normal" id="id_00023163"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hol<span class="kg_wake">･</span>le<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɔ́lə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（鸟的）冠羽<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023164"></a><div class="item_normal" id="id_00023164"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hol<span class="kg_wake">･</span>le<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɔ́lə</span></span><span class="kg_hatuon_par">］</span></span><span class="mean_chuki"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>女性名词<span class="kg_koyumesi_par">〙</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><div class="yoreiyaku_box"><a name="00023164_Y001"></a><div class="mean_yoreiyaku" id="id_00023164_Y001"><span class="yorei_box"><span class="scope_yorei">Frau <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">瞧，老太婆（出现在德国传说和童话中的老妇人）。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023164_Y002"></a><div class="mean_yoreiyaku" id="id_00023164_Y002"><span class="yorei_box"><span class="scope_yorei">Frau <span class="kg_midasisoto">～</span> schüttelt die Betten <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">aus</span><span class="kg_shoryaku_box_par">］</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>下雪了<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>那个老太婆在晒羽毛被的时候在抖被子。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 Holle
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023163"></a><div class="item_normal" id="id_00023163"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hol<span class="kg_wake">･</span>le<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɔ́lə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（鸟的）冠羽<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Hölle
 </>
 holle
-@@@LINK=Holle
+@@@LINK=Hölle
 </>
 Holle2
 @@@LINK=Holle
@@ -611,10 +609,10 @@ holm
 @@@LINK=Holm1
 </>
 Holm
-@@@LINK=Holm1
+@@@LINK=Holm2
 </>
 holm
-@@@LINK=Holm1
+@@@LINK=Holm2
 </>
 Holm1
 <div class="body_info">
@@ -1115,10 +1113,10 @@ homo
 @@@LINK=Homo1
 </>
 Homo
-@@@LINK=Homo1
+@@@LINK=Homo2
 </>
 homo
-@@@LINK=Homo1
+@@@LINK=Homo2
 </>
 homo-
 <div class="body_info">
@@ -1604,7 +1602,7 @@ Horen
 @@@LINK=Horen1
 </>
 Horen
-@@@LINK=Horen1
+@@@LINK=Horen2
 </>
 horen
 @@@LINK=hören
@@ -2299,7 +2297,7 @@ hrsg．
 @@@LINK=Hrsg.
 </>
 hrsg．
-@@@LINK=Hrsg.
+@@@LINK=hrsg.
 </>
 hr．
 @@@LINK=Hr.
@@ -2334,9 +2332,7 @@ hu
 </div>
 </>
 hu
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023407"></a><div class="item_normal" id="id_00023407"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hu</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">huː</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">叹</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>用以表达恐惧、厌恶、惊讶等情绪<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">哦<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">哦——<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">哇<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=hü
 </>
 hub
 @@@LINK=Hub
@@ -2852,10 +2848,10 @@ humor
 @@@LINK=Humor1
 </>
 Humor
-@@@LINK=Humor1
+@@@LINK=Humor2
 </>
 humor
-@@@LINK=Humor1
+@@@LINK=Humor2
 </>
 Humor1
 <div class="body_info">
@@ -3602,10 +3598,10 @@ hut
 @@@LINK=Hut1
 </>
 Hut
-@@@LINK=Hut1
+@@@LINK=Hut2
 </>
 hut
-@@@LINK=Hut1
+@@@LINK=Hut2
 </>
 Hut1
 <div class="body_info">
@@ -3789,7 +3785,7 @@ hybrid
 @@@LINK=hybrid1
 </>
 hybrid
-@@@LINK=hybrid1
+@@@LINK=hybrid2
 </>
 hybrid1
 <div class="body_info">

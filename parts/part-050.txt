@@ -220,7 +220,7 @@ km
 </>
 km
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026713"></a><div class="item_normal" id="id_00026713"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">km</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kiloméːtɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">千米<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">K</span>ilo<span class="mj_em_gothicbold">m</span>eter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026714"></a><div class="item_normal" id="id_00026714"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">km<span class="kg_jokon">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kvadráːtkilomeːtɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">平方公里<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Quadrat<span class="mj_em_gothicbold">k</span>ilo<span class="mj_em_gothicbold">m</span>eter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 km2
@@ -1070,13 +1070,13 @@ Knock-out
 </div>
 </>
 knock-out
-@@@LINK=Knock-out
+@@@LINK=knock-out, knockout
 </>
 knockout
 @@@LINK=Knock-out
 </>
 knockout
-@@@LINK=Knock-out
+@@@LINK=knock-out, knockout
 </>
 Knock-out, Knockout
 @@@LINK=Knock-out
@@ -1581,10 +1581,10 @@ koch
 @@@LINK=Koch1
 </>
 Koch
-@@@LINK=Koch1
+@@@LINK=Koch2
 </>
 koch
-@@@LINK=Koch1
+@@@LINK=Koch2
 </>
 Koch1
 <div class="body_info">
@@ -1630,12 +1630,10 @@ Kocher
 </div>
 </>
 Kocher
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026904"></a><div class="item_normal" id="id_00026904"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ko<span class="kg_wake">･</span>cher</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kɔ́xɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">炉灶<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">科赫尔<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Köcher
 </>
 kocher
-@@@LINK=Kocher
+@@@LINK=Köcher
 </>
 kochfertig
 <div class="body_info">
@@ -1920,10 +1918,10 @@ kohl
 @@@LINK=Kohl1
 </>
 Kohl
-@@@LINK=Kohl1
+@@@LINK=Kohl2
 </>
 kohl
-@@@LINK=Kohl1
+@@@LINK=Kohl2
 </>
 Kohl1
 <div class="body_info">
@@ -2326,7 +2324,7 @@ Kokosnuss
 </div>
 </>
 kokosnuss
-@@@LINK=Kokosnuss
+@@@LINK=Kokosnuß
 </>
 kokosnuß
 @@@LINK=Kokosnuß
@@ -2359,10 +2357,10 @@ koks
 @@@LINK=Koks1
 </>
 Koks
-@@@LINK=Koks1
+@@@LINK=Koks2
 </>
 koks
-@@@LINK=Koks1
+@@@LINK=Koks2
 </>
 Koks1
 <div class="body_info">
@@ -2588,7 +2586,7 @@ Kollektivbewusstsein
 </div>
 </>
 kollektivbewusstsein
-@@@LINK=Kollektivbewusstsein
+@@@LINK=Kollektivbewußtsein
 </>
 kollektivbewußtsein
 @@@LINK=Kollektivbewußtsein
@@ -2607,7 +2605,7 @@ Kollektivum
 </div>
 </>
 kollektivum
-@@@LINK=Kollektivum
+@@@LINK=语法集合名词
 </>
 kollektor
 @@@LINK=Kollektor
@@ -2624,10 +2622,10 @@ koller
 @@@LINK=Koller1
 </>
 Koller
-@@@LINK=Koller1
+@@@LINK=Koller2
 </>
 koller
-@@@LINK=Koller1
+@@@LINK=Koller2
 </>
 Koller1
 <div class="body_info">
@@ -2740,7 +2738,7 @@ Kolon
 </div>
 </>
 kolon
-@@@LINK=Kolon
+@@@LINK=语法冒号
 </>
 kolonial
 <div class="body_info">
@@ -2897,7 +2895,7 @@ Koloss
 </div>
 </>
 koloss
-@@@LINK=Koloss
+@@@LINK=Koloß
 </>
 kolossal
 <div class="body_info">
@@ -3031,7 +3029,7 @@ Kombinationsschloss
 </div>
 </>
 kombinationsschloss
-@@@LINK=Kombinationsschloss
+@@@LINK=Kombinationsschloß
 </>
 kombinationsschloß
 @@@LINK=Kombinationsschloß
@@ -3155,7 +3153,7 @@ Komma
 </div>
 </>
 komma
-@@@LINK=Komma
+@@@LINK=语法逗号
 </>
 kommandant
 @@@LINK=Kommandant
@@ -3264,7 +3262,7 @@ kommenlassen
 @@@LINK=kommenlassen1
 </>
 kommenlassen
-@@@LINK=kommenlassen1
+@@@LINK=kommenlassen2
 </>
 kommenlassen1
 <div class="body_info">
@@ -3345,7 +3343,7 @@ Kommiss
 </div>
 </>
 kommiss
-@@@LINK=Kommiss
+@@@LINK=Kommiß
 </>
 kommissar
 @@@LINK=Kommissar
@@ -3618,7 +3616,7 @@ Komparation
 </div>
 </>
 komparation
-@@@LINK=Komparation
+@@@LINK=语法比较级变化
 </>
 Komparativ
 <div class="body_info">
@@ -3647,7 +3645,7 @@ Kompass
 </div>
 </>
 kompass
-@@@LINK=Kompass
+@@@LINK=Kompaß
 </>
 kompassrose
 @@@LINK=Kompassrose
@@ -3947,7 +3945,7 @@ Kompromiss
 </div>
 </>
 kompromiss
-@@@LINK=Kompromiss
+@@@LINK=Kompromiß
 </>
 kompromisslos
 <div class="body_info">
@@ -3995,7 +3993,7 @@ Komtess
 </div>
 </>
 komtess
-@@@LINK=Komtess
+@@@LINK=Komteß
 </>
 komtesse
 @@@LINK=Komtess

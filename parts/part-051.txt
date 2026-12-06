@@ -33,9 +33,7 @@ konditional
 </div>
 </>
 Konditional
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027221"></a><div class="item_normal" id="id_00027221"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Kon<span class="kg_wake">･</span>di<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>nal</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kɔndi<span class="mj_tie">ts</span>ĭonáːl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Kon<span class="kg_wake">･</span>di<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>na<span class="kg_wake">･</span>lis</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kɔndi<span class="mj_tie">ts</span>ĭonáːlɪs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Konditionales</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…leːs</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">条件法<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">约定法。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法条件式／承诺式
 </>
 konditionalis
 @@@LINK=Konditional
@@ -44,7 +42,7 @@ Konditionalis
 @@@LINK=语法条件式／承诺式
 </>
 konditionalis
-@@@LINK=Konditional
+@@@LINK=语法条件式／承诺式
 </>
 Konditional, Konditionalis
 @@@LINK=Konditional
@@ -58,7 +56,7 @@ Konditionalsatz
 </div>
 </>
 konditionalsatz
-@@@LINK=Konditionalsatz
+@@@LINK=语法条件句
 </>
 konditionell
 <div class="body_info">
@@ -389,7 +387,7 @@ kongo
 @@@LINK=derKongo
 </>
 kongo
-@@@LINK=derKongo
+@@@LINK=Kongo
 </>
 Kongo
 <div class="body_info">
@@ -413,7 +411,7 @@ Kongress
 </div>
 </>
 kongress
-@@@LINK=Kongress
+@@@LINK=Kongreß
 </>
 kongresshalle
 @@@LINK=Kongresshalle
@@ -445,7 +443,7 @@ Kongruenz
 </div>
 </>
 kongruenz
-@@@LINK=Kongruenz
+@@@LINK=语法一致关系
 </>
 kongruieren
 <div class="body_info">
@@ -521,7 +519,7 @@ Konjugation
 </div>
 </>
 konjugation
-@@@LINK=Konjugation
+@@@LINK=语法人称变位
 </>
 konjugieren
 <div class="body_info">
@@ -537,7 +535,7 @@ Konjunktion
 </div>
 </>
 konjunktion
-@@@LINK=Konjunktion
+@@@LINK=语法连词
 </>
 konjunktionaladverb
 @@@LINK=Konjunktionaladverb
@@ -548,7 +546,7 @@ Konjunktionaladverb
 </div>
 </>
 konjunktionaladverb
-@@@LINK=Konjunktionaladverb
+@@@LINK=语法连词性副词
 </>
 konjunktiv
 @@@LINK=Konjunktiv
@@ -559,7 +557,7 @@ Konjunktiv
 </div>
 </>
 konjunktiv
-@@@LINK=Konjunktiv
+@@@LINK=语法虚拟式
 </>
 konjunktur
 @@@LINK=Konjunktur
@@ -727,10 +725,10 @@ konnen
 @@@LINK=Können
 </>
 konnen
-@@@LINK=Können
+@@@LINK=können
 </>
 konnen
-@@@LINK=Können
+@@@LINK=können
 </>
 konnen2
 @@@LINK=können
@@ -779,9 +777,7 @@ konnte
 </div>
 </>
 konnte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027321"></a><div class="item_normal" id="id_00027321"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">konn<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1444.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kɔ́ntə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://Können" class="link">können<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=könnte
 </>
 konrad
 @@@LINK=Konrad
@@ -813,7 +809,7 @@ Konsekutivsatz
 </div>
 </>
 konsekutivsatz
-@@@LINK=Konsekutivsatz
+@@@LINK=语法结果句
 </>
 konsens
 @@@LINK=Konsens
@@ -994,7 +990,7 @@ Konsonant
 </div>
 </>
 konsonant
-@@@LINK=Konsonant
+@@@LINK=语法辅音
 </>
 konsorten
 @@@LINK=Konsorten
@@ -1066,16 +1062,16 @@ konstanz
 @@@LINK=Konstanz1
 </>
 Konstanz
-@@@LINK=Konstanz1
+@@@LINK=Konstanz2
 </>
 konstanz
-@@@LINK=Konstanz1
+@@@LINK=Konstanz2
 </>
 Konstanz
-@@@LINK=Konstanz1
+@@@LINK=Konstanz3
 </>
 konstanz
-@@@LINK=Konstanz1
+@@@LINK=Konstanz3
 </>
 Konstanz1
 <div class="body_info">
@@ -1219,10 +1215,10 @@ konsum
 @@@LINK=Konsum1
 </>
 Konsum
-@@@LINK=Konsum1
+@@@LINK=Konsum2
 </>
 konsum
-@@@LINK=Konsum1
+@@@LINK=Konsum2
 </>
 Konsum1
 <div class="body_info">
@@ -1635,7 +1631,7 @@ Kontrabass
 </div>
 </>
 kontrabass
-@@@LINK=Kontrabass
+@@@LINK=Kontrabaß
 </>
 kontrabaß
 @@@LINK=Kontrabaß
@@ -2216,7 +2212,7 @@ Konzessivsatz
 </div>
 </>
 konzessivsatz
-@@@LINK=Konzessivsatz
+@@@LINK=语法容认句
 </>
 konzil
 @@@LINK=Konzil
@@ -2487,7 +2483,7 @@ Kopfnuss
 </div>
 </>
 kopfnuss
-@@@LINK=Kopfnuss
+@@@LINK=Kopfnuß
 </>
 kopfnuß
 @@@LINK=Kopfnuß
@@ -2731,10 +2727,10 @@ koppel
 @@@LINK=Koppel1
 </>
 Koppel
-@@@LINK=Koppel1
+@@@LINK=Koppel2
 </>
 koppel
-@@@LINK=Koppel1
+@@@LINK=Koppel2
 </>
 Koppel1
 <div class="body_info">
@@ -2811,7 +2807,7 @@ Kopula
 </div>
 </>
 kopula
-@@@LINK=Kopula
+@@@LINK=语法系词
 </>
 kopulae
 @@@LINK=Kopulae
@@ -2838,7 +2834,7 @@ kor
 @@@LINK=kor1
 </>
 kor
-@@@LINK=kor1
+@@@LINK=kor2
 </>
 kor1
 <div class="body_info">
@@ -3110,10 +3106,10 @@ korn
 @@@LINK=Korn1
 </>
 Korn
-@@@LINK=Korn1
+@@@LINK=Korn2
 </>
 korn
-@@@LINK=Korn1
+@@@LINK=Korn2
 </>
 Korn1
 <div class="body_info">
@@ -3366,16 +3362,16 @@ korpus
 @@@LINK=Korpus1
 </>
 Korpus
-@@@LINK=Korpus1
+@@@LINK=Korpus2
 </>
 korpus
-@@@LINK=Korpus1
+@@@LINK=Korpus2
 </>
 Korpus
-@@@LINK=Korpus1
+@@@LINK=Korpus3
 </>
 korpus
-@@@LINK=Korpus1
+@@@LINK=Korpus3
 </>
 Korpus1
 <div class="body_info">
@@ -3446,7 +3442,7 @@ Korrelat
 </div>
 </>
 korrelat
-@@@LINK=Korrelat
+@@@LINK=语法关联词
 </>
 korrelation
 @@@LINK=Korrelation
@@ -3635,7 +3631,7 @@ Koseform
 </div>
 </>
 koseform
-@@@LINK=Koseform
+@@@LINK=语法昵称形式
 </>
 kosekans
 @@@LINK=Kosekans
@@ -3659,7 +3655,7 @@ Kosename
 </div>
 </>
 kosename
-@@@LINK=Kosename
+@@@LINK=语法昵称形式
 </>
 kosewort
 @@@LINK=Kosewort
@@ -3810,10 +3806,10 @@ Kosten
 </div>
 </>
 kosten
-@@@LINK=Kosten
+@@@LINK=kosten1
 </>
 kosten
-@@@LINK=Kosten
+@@@LINK=kosten2
 </>
 kosten1
 <div class="body_info">

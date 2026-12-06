@@ -20,7 +20,7 @@ Modus
 </div>
 </>
 modus
-@@@LINK=Modus
+@@@LINK=语法式
 </>
 mofa
 @@@LINK=Mofa
@@ -235,7 +235,7 @@ Moldau
 @@@LINK=Moldau2
 </>
 moldau
-@@@LINK=dieMoldau
+@@@LINK=Moldau2
 </>
 Moldau2
 <div class="body_info">
@@ -305,10 +305,10 @@ moll
 @@@LINK=Moll1
 </>
 Moll
-@@@LINK=Moll1
+@@@LINK=Moll2
 </>
 moll
-@@@LINK=Moll1
+@@@LINK=Moll2
 </>
 Moll1
 <div class="body_info">
@@ -412,10 +412,10 @@ moment
 @@@LINK=Moment1
 </>
 Moment
-@@@LINK=Moment1
+@@@LINK=Moment2
 </>
 moment
-@@@LINK=Moment1
+@@@LINK=Moment2
 </>
 Moment1
 <div class="body_info">
@@ -1464,16 +1464,16 @@ morgen
 @@@LINK=Morgen1
 </>
 morgen
-@@@LINK=Morgen1
+@@@LINK=morgen1
 </>
 Morgen
-@@@LINK=Morgen1
+@@@LINK=Morgen2
 </>
 morgen
-@@@LINK=Morgen1
+@@@LINK=Morgen2
 </>
 morgen
-@@@LINK=Morgen1
+@@@LINK=morgen2
 </>
 Morgen1
 <div class="body_info">
@@ -1798,7 +1798,7 @@ Mosel
 @@@LINK=Mosel2
 </>
 mosel
-@@@LINK=dieMosel
+@@@LINK=Mosel2
 </>
 Mosel2
 <div class="body_info">
@@ -2175,12 +2175,10 @@ Mucke
 </div>
 </>
 Mucke
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032640"></a><div class="item_normal" id="id_00032640"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mu<span class="kg_wake">･</span>cke</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜ́kə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Laune</span><span class="kg_ruigigo_sep">,</span><span class="mj_ruigigo">Grille</span></span>）反复无常<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">善变<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00032640_Y001"></a><div class="mean_yoreiyaku" id="id_00032640_Y001"><span class="yorei_box"><span class="scope_yorei">Er hat <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">seine</span><span class="kg_shoryaku_box_par">］</span></span> <span class="mj_em_ita">Mucken</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他反复无常（随心所欲）。</span></span></span></div><a name="00032640_Y002"></a><div class="mean_yoreiyaku" id="id_00032640_Y002"><span class="yorei_box"><span class="scope_yorei">Die Sache <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Der Motor</span><span class="kg_iikae_box_par">）</span></span> hat ihre <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">seine</span><span class="kg_iikae_box_par">）</span></span> <span class="mj_em_ita">Mucken</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>这件事行不通（这个电动机状态不好）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Mücke</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>南德<span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">虫</span><span class="kg_senmon_box_par">〗</span></span>卡（蚊子）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Mücke
 </>
 mucke
-@@@LINK=Mucke
+@@@LINK=Mücke
 </>
 mucken
 <div class="body_info">
@@ -2252,10 +2250,10 @@ muff
 @@@LINK=Muff1
 </>
 Muff
-@@@LINK=Muff1
+@@@LINK=Muff2
 </>
 muff
-@@@LINK=Muff1
+@@@LINK=Muff2
 </>
 Muff1
 <div class="body_info">
@@ -2287,7 +2285,7 @@ muffelig
 @@@LINK=muffelig1
 </>
 muffelig
-@@@LINK=muffelig1
+@@@LINK=muffelig2
 </>
 muffelig1
 <div class="body_info">
@@ -2303,7 +2301,7 @@ muffeln
 @@@LINK=muffeln1
 </>
 muffeln
-@@@LINK=muffeln1
+@@@LINK=muffeln2
 </>
 muffeln1
 <div class="body_info">
@@ -2324,7 +2322,7 @@ muffig
 @@@LINK=muffig1
 </>
 muffig
-@@@LINK=muffig1
+@@@LINK=muffig2
 </>
 muffig1
 <div class="body_info">
@@ -2372,9 +2370,7 @@ muhen
 </div>
 </>
 muhen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032669"></a><div class="item_normal" id="id_00032669"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">mu<span class="kg_wake">･</span>hen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">múːən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（牛）哞哞叫<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=mühen
 </>
 muhevoll
 @@@LINK=mühevoll
@@ -2464,16 +2460,14 @@ mull
 </>
 Mull
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032684"></a><div class="item_normal" id="id_00032684"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mull<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">种类：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">摩斯林（织物）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">薄棉布<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span>纱布<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>英语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032685"></a><div class="item_normal" id="id_00032685"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mull<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Humus</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>北德<span class="kg_hosokusetumei_par">｠</span></span>腐殖土<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00032685_Y001"></a><div class="mean_yoreiyaku" id="id_00032685_Y001"><span class="yorei_box"><span class="scope_yorei">Torf<span class="mj_em_ita">mull</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">泥炭腐殖土。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 Mull
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032684"></a><div class="item_normal" id="id_00032684"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mull<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">种类：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">摩斯林（织物）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">薄棉布<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span>纱布<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>英语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=Müll
 </>
 mull
-@@@LINK=Mull
+@@@LINK=Müll
 </>
 Mull2
 @@@LINK=Mull
@@ -2805,9 +2799,7 @@ munden
 </div>
 </>
 munden
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032738"></a><div class="item_normal" id="id_00032738"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">mun<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜ́n<span class="mj_em_ita">d</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>看来）好吃<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的）合口味<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=münden
 </>
 Munder
 @@@LINK=Münder
@@ -3509,7 +3501,7 @@ Muskatnuss
 </div>
 </>
 muskatnuss
-@@@LINK=Muskatnuss
+@@@LINK=Muskatnuß
 </>
 muskatnuß
 @@@LINK=Muskatnuß
@@ -3614,7 +3606,7 @@ muss
 @@@LINK=ich,ermuss
 </>
 muss
-@@@LINK=ich,ermuss
+@@@LINK=Muss
 </>
 Muss
 <div class="body_info">
@@ -3622,10 +3614,10 @@ Muss
 </div>
 </>
 muss
-@@@LINK=ich,ermuss
+@@@LINK=Muß
 </>
 muss
-@@@LINK=ich,ermuss
+@@@LINK=muß
 </>
 musse
 @@@LINK=Muße
@@ -3682,7 +3674,7 @@ musst
 @@@LINK=du musst
 </>
 musst
-@@@LINK=du musst
+@@@LINK=mußt
 </>
 musste
 <div class="body_info">
@@ -3690,9 +3682,7 @@ musste
 </div>
 </>
 musste
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032865"></a><div class="item_normal" id="id_00032865"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">muss<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1727.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">mᴜ́stə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://müssen" class="link">müssen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=müsste
 </>
 muster
 @@@LINK=Muster

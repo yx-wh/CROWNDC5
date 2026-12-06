@@ -52,7 +52,7 @@ Meduse
 @@@LINK=Meduse2
 </>
 meduse
-@@@LINK=Medusa
+@@@LINK=Meduse2
 </>
 Meduse2
 <div class="body_info">
@@ -711,7 +711,7 @@ mein
 @@@LINK=mein1
 </>
 mein
-@@@LINK=mein1
+@@@LINK=mein2
 </>
 mein1
 <div class="body_info">
@@ -750,7 +750,7 @@ meinen
 @@@LINK=meinen1
 </>
 meinen
-@@@LINK=meinen1
+@@@LINK=meinen2
 </>
 meinen1
 <div class="body_info">
@@ -766,7 +766,7 @@ meiner
 @@@LINK=meiner1
 </>
 meiner
-@@@LINK=meiner1
+@@@LINK=meiner2
 </>
 meiner1
 <div class="body_info">
@@ -1242,7 +1242,7 @@ Meldeschluss
 </div>
 </>
 meldeschluss
-@@@LINK=Meldeschluss
+@@@LINK=Meldeschluß
 </>
 meldeschluß
 @@@LINK=Meldeschluß
@@ -1445,7 +1445,7 @@ mementomori
 @@@LINK=Memento mori
 </>
 mementomori
-@@@LINK=Memento mori
+@@@LINK=memento mori
 </>
 memo
 @@@LINK=Memo
@@ -1627,10 +1627,10 @@ mensch
 @@@LINK=Mensch1
 </>
 Mensch
-@@@LINK=Mensch1
+@@@LINK=Mensch2
 </>
 mensch
-@@@LINK=Mensch1
+@@@LINK=Mensch2
 </>
 Mensch1
 <div class="body_info">
@@ -2399,10 +2399,10 @@ messer
 @@@LINK=Messer1
 </>
 Messer
-@@@LINK=Messer1
+@@@LINK=Messer2
 </>
 messer
-@@@LINK=Messer1
+@@@LINK=Messer2
 </>
 Messer1
 <div class="body_info">
@@ -3210,7 +3210,7 @@ mhd．
 @@@LINK=Mhd.
 </>
 mhd．
-@@@LINK=Mhd.
+@@@LINK=mhd.
 </>
 mhz
 @@@LINK=MHz
@@ -3342,7 +3342,7 @@ Mies
 @@@LINK=Mies1
 </>
 Mies
-@@@LINK=Mies1
+@@@LINK=Mies2
 </>
 Mies1
 <div class="body_info">
@@ -3406,10 +3406,10 @@ miete
 @@@LINK=Miete1
 </>
 Miete
-@@@LINK=Miete1
+@@@LINK=Miete2
 </>
 miete
-@@@LINK=Miete1
+@@@LINK=Miete2
 </>
 Miete1
 <div class="body_info">
@@ -3425,7 +3425,7 @@ mieten
 @@@LINK=mieten1
 </>
 mieten
-@@@LINK=mieten1
+@@@LINK=mieten2
 </>
 mieten1
 <div class="body_info">
@@ -3763,7 +3763,7 @@ milchen
 @@@LINK=milchen1
 </>
 milchen
-@@@LINK=milchen1
+@@@LINK=milchen2
 </>
 milchen1
 <div class="body_info">
@@ -3962,7 +3962,7 @@ milde
 @@@LINK=mild, milde
 </>
 milde
-@@@LINK=mild, milde
+@@@LINK=Milde
 </>
 Milde
 <div class="body_info">

@@ -101,7 +101,7 @@ Stahlross
 </div>
 </>
 stahlross
-@@@LINK=Stahlross
+@@@LINK=Stahlroß
 </>
 stahlroß
 @@@LINK=Stahlroß
@@ -274,7 +274,7 @@ Stamm
 </div>
 </>
 stamm
-@@@LINK=Stamm
+@@@LINK=语法词干
 </>
 stammaktie
 @@@LINK=Stammaktie
@@ -341,7 +341,7 @@ Stammform
 </div>
 </>
 stammform
-@@@LINK=Stammform
+@@@LINK=语法原形
 </>
 Stammform des Verbs
 @@@LINK=语法3基本形
@@ -526,7 +526,7 @@ Stammvokal
 </div>
 </>
 stammvokal
-@@@LINK=Stammvokal
+@@@LINK=语法词干元音
 </>
 Stammwahler
 @@@LINK=Stammwähler
@@ -695,12 +695,10 @@ Stander
 </div>
 </>
 Stander
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045832"></a><div class="item_normal" id="id_00045832"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Stan<span class="kg_wake">･</span>der</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃtándɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">三角旗<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">佩恩特<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Ständer
 </>
 stander
-@@@LINK=Stander
+@@@LINK=Ständer
 </>
 Standerat
 @@@LINK=Ständerat
@@ -738,7 +736,7 @@ Standesbewusstsein
 </div>
 </>
 standesbewusstsein
-@@@LINK=Standesbewusstsein
+@@@LINK=Standesbewußtsein
 </>
 standesbewußtsein
 @@@LINK=Standesbewußtsein
@@ -1009,10 +1007,10 @@ stanze
 @@@LINK=Stanze1
 </>
 Stanze
-@@@LINK=Stanze1
+@@@LINK=Stanze2
 </>
 stanze
-@@@LINK=Stanze1
+@@@LINK=Stanze2
 </>
 Stanze1
 <div class="body_info">
@@ -1096,16 +1094,16 @@ star
 @@@LINK=Star1
 </>
 Star
-@@@LINK=Star1
+@@@LINK=Star2
 </>
 star
-@@@LINK=Star1
+@@@LINK=Star2
 </>
 Star
-@@@LINK=Star1
+@@@LINK=Star3
 </>
 star
-@@@LINK=Star1
+@@@LINK=Star3
 </>
 Star1
 <div class="body_info">
@@ -1391,7 +1389,7 @@ Startschuss
 </div>
 </>
 startschuss
-@@@LINK=Startschuss
+@@@LINK=Startschuß
 </>
 startschuß
 @@@LINK=Startschuß
@@ -1763,9 +1761,7 @@ stauben
 </div>
 </>
 stauben
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045982"></a><div class="item_normal" id="id_00045982"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">stau<span class="kg_wake">･</span>ben</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃt<span class="mj_tie">áu</span><span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">无人称</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><div class="yoreiyaku_box"><a name="00045982_Y001"></a><div class="mean_yoreiyaku" id="id_00045982_Y001"><span class="yorei_box"><span class="scope_yorei">es <span class="mj_em_ita">staubt</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">尘土扬起。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00045982_Y002"></a><div class="mean_yoreiyaku" id="id_00045982_Y002"><span class="yorei_box"><span class="scope_yorei">Gestern hat's bei uns aber <span class="mj_em_ita">gestaubt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>方言<span class="kg_hosokusetumei_par">｠</span></span>昨天，我们家已经大吵一架了。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">stauben</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">尘土飞扬<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">满是灰尘的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00045982_Y003"></a><div class="mean_yoreiyaku" id="id_00045982_Y003"><span class="yorei_box"><span class="scope_yorei">Die Straße <span class="mj_em_ita">staubt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">街道上满是灰尘。</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">stauben</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（把灰尘等）掸掉<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>方言<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">［小麦］粉撒在上面<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+@@@LINK=stäuben
 </>
 staubfaden
 @@@LINK=Staubfaden
@@ -1968,10 +1964,10 @@ staupe
 @@@LINK=Staupe1
 </>
 Staupe
-@@@LINK=Staupe1
+@@@LINK=Staupe2
 </>
 staupe
-@@@LINK=Staupe1
+@@@LINK=Staupe2
 </>
 Staupe1
 <div class="body_info">
@@ -2175,7 +2171,7 @@ steckenlassen
 @@@LINK=steckenlassen1
 </>
 steckenlassen
-@@@LINK=steckenlassen1
+@@@LINK=steckenlassen2
 </>
 steckenlassen1
 <div class="body_info">
@@ -2263,7 +2259,7 @@ Steckschuss
 </div>
 </>
 steckschuss
-@@@LINK=Steckschuss
+@@@LINK=Steckschuß
 </>
 steckschuß
 @@@LINK=Steckschuß
@@ -2377,7 +2373,7 @@ stehenlassen
 @@@LINK=stehenlassen1
 </>
 stehenlassen
-@@@LINK=stehenlassen1
+@@@LINK=stehenlassen2
 </>
 stehenlassen1
 <div class="body_info">
@@ -2406,7 +2402,7 @@ Stehimbiss
 </div>
 </>
 stehimbiss
-@@@LINK=Stehimbiss
+@@@LINK=Stehimbiß
 </>
 stehimbiß
 @@@LINK=Stehimbiß
@@ -2570,7 +2566,7 @@ steigenlassen
 @@@LINK=steigenlassen1
 </>
 steigenlassen
-@@@LINK=steigenlassen1
+@@@LINK=steigenlassen2
 </>
 steigenlassen1
 <div class="body_info">
@@ -2604,7 +2600,7 @@ Steigerung
 </div>
 </>
 steigerung
-@@@LINK=Steigerung
+@@@LINK=语法比较级变化
 </>
 Steigerungspartikel
 @@@LINK=语法强调词
@@ -3555,7 +3551,7 @@ steppen
 @@@LINK=steppen1
 </>
 steppen
-@@@LINK=steppen1
+@@@LINK=steppen2
 </>
 steppen1
 <div class="body_info">
@@ -3669,7 +3665,7 @@ sterbenlassen
 @@@LINK=sterbenlassen1
 </>
 sterbenlassen
-@@@LINK=sterbenlassen1
+@@@LINK=sterbenlassen2
 </>
 sterbenlassen1
 <div class="body_info">

@@ -258,10 +258,10 @@ bremse
 @@@LINK=Bremse1
 </>
 Bremse
-@@@LINK=Bremse1
+@@@LINK=Bremse2
 </>
 bremse
-@@@LINK=Bremse1
+@@@LINK=Bremse2
 </>
 Bremse1
 <div class="body_info">
@@ -367,7 +367,7 @@ brenner
 @@@LINK=Brenner1
 </>
 brenner
-@@@LINK=Brenner1
+@@@LINK=derBrenner
 </>
 Brenner1
 <div class="body_info">
@@ -996,7 +996,7 @@ Brillant
 @@@LINK=Brillant1
 </>
 Brillant
-@@@LINK=Brillant1
+@@@LINK=Brillant2
 </>
 Brillant1
 <div class="body_info">
@@ -1604,10 +1604,10 @@ bruch
 @@@LINK=Bruch1
 </>
 Bruch
-@@@LINK=Bruch1
+@@@LINK=Bruch2
 </>
 bruch
-@@@LINK=Bruch1
+@@@LINK=Bruch2
 </>
 Bruch1
 <div class="body_info">
@@ -1727,7 +1727,7 @@ Bruchzahl
 </div>
 </>
 bruchzahl
-@@@LINK=Bruchzahl
+@@@LINK=语法分数
 </>
 Brucke
 @@@LINK=Brücke
@@ -1782,12 +1782,10 @@ Bruder
 </div>
 </>
 Bruder
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00007916"></a><div class="item_normal" id="id_00007916"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>Bru<span class="kg_wake">･</span>der</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020264.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">brúːdɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Brüder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">brýːdɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">brother</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Brüderchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Brüderlein</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Schwester</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">哥哥</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">弟弟</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span>兄弟<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00007916_Y001"></a><div class="mean_yoreiyaku" id="id_00007916_Y001"><span class="yorei_box"><span class="scope_yorei">die <span class="mj_em_ita">Brüder</span> Grimm</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">格林兄弟。</span></span></span></div><a name="00007916_Y002"></a><div class="mean_yoreiyaku" id="id_00007916_Y002"><span class="yorei_box"><span class="scope_yorei">mein älterer <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">jüngerer</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我的哥哥（弟弟）。</span></span></span></div><a name="00007916_Y003"></a><div class="mean_yoreiyaku" id="id_00007916_Y003"><span class="yorei_box"><span class="scope_yorei">mein großer <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">kleiner</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我的哥哥（弟弟）；（带亲昵意味地）我的哥哥（弟弟）。</span></span></span></div><a name="00007916_Y004"></a><div class="mean_yoreiyaku" id="id_00007916_Y004"><span class="yorei_box"><span class="scope_yorei">mein leiblicher <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我亲生的兄弟。</span></span></span></div><a name="00007916_Y005"></a><div class="mean_yoreiyaku" id="id_00007916_Y005"><span class="yorei_box"><span class="scope_yorei">der große <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>可靠的伙伴，兄长般的存在</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>强大的国家权力。</span></span></span></span></div><a name="00007916_Y006"></a><div class="mean_yoreiyaku" id="id_00007916_Y006"><span class="yorei_box"><span class="scope_yorei">zu <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> wie ein <span class="kg_midasisoto">～</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>像兄弟一样亲切。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">同伴</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">同胞<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00007916_Y007"></a><div class="mean_yoreiyaku" id="id_00007916_Y007"><span class="yorei_box"><span class="scope_yorei">unsere armen <span class="mj_em_ita">Brüder</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我们贫穷的同胞。</span></span></span></div><a name="00007916_Y008"></a><div class="mean_yoreiyaku" id="id_00007916_Y008"><span class="yorei_box"><span class="scope_yorei">Was kostet das unter <span class="mj_em_ita">Brüdern</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>戏谑<span class="kg_hosokusetumei_par">｠</span></span>不虚报的话，多少钱？</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天主教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">修道士<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00007916_Y009"></a><div class="mean_yoreiyaku" id="id_00007916_Y009"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Bruder</span> Johannes!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（呼语）约翰修士。</span></span></span></div><a name="00007916_Y010"></a><div class="mean_yoreiyaku" id="id_00007916_Y010"><span class="yorei_box"><span class="scope_yorei">die Barmherzigen <span class="mj_em_ita">Brüder</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">慈悲之友会（慈悲之友会会员）。</span></span></span></div><a name="00007916_Y011"></a><div class="mean_yoreiyaku" id="id_00007916_Y011"><span class="yorei_box"><span class="scope_yorei">Gleiche <span class="mj_em_ita">Brüder</span>, gleiche Kappen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚语</span><span class="kg_senmon_box_par">〗</span></span>物以类聚，同气相求<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>同样的兄弟，同样的帽子<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>带着轻蔑、讽刺、亲昵等意味<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">那家伙<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">混蛋<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00007916_Y012"></a><div class="mean_yoreiyaku" id="id_00007916_Y012"><span class="yorei_box"><span class="scope_yorei">ein lustiger <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">挺逗的家伙，活宝。</span></span></span></div><a name="00007916_Y013"></a><div class="mean_yoreiyaku" id="id_00007916_Y013"><span class="yorei_box"><span class="scope_yorei">ein nasser <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">酒鬼。</span></span></span></div><a name="00007916_Y014"></a><div class="mean_yoreiyaku" id="id_00007916_Y014"><span class="yorei_box"><span class="scope_yorei">ein warmer <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">同性恋者，娘娘腔。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Brüder
 </>
 bruder
-@@@LINK=Bruder
+@@@LINK=Brüder
 </>
 bruderkrieg
 @@@LINK=Bruderkrieg
@@ -1806,7 +1804,7 @@ Bruderkuss
 </div>
 </>
 bruderkuss
-@@@LINK=Bruderkuss
+@@@LINK=Bruderkuß
 </>
 bruderkuß
 @@@LINK=Bruderkuß
@@ -1850,12 +1848,10 @@ Bruderschaft
 </div>
 </>
 Bruderschaft
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00007925"></a><div class="item_normal" id="id_00007925"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bru<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>schaft</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>ʃaft</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">信徒会<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">兄弟会<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">友爱<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Brüderschaft
 </>
 bruderschaft
-@@@LINK=Bruderschaft
+@@@LINK=Brüderschaft
 </>
 brudervolk
 @@@LINK=Brudervolk
@@ -1944,7 +1940,7 @@ Brummbass
 </div>
 </>
 brummbass
-@@@LINK=Brummbass
+@@@LINK=Brummbaß
 </>
 brummbaß
 @@@LINK=Brummbaß
@@ -2832,7 +2828,7 @@ buchen
 @@@LINK=buchen1
 </>
 buchen
-@@@LINK=buchen1
+@@@LINK=buchen2
 </>
 buchen1
 <div class="body_info">
@@ -3072,12 +3068,10 @@ Buchse
 </div>
 </>
 Buchse
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008055"></a><div class="item_normal" id="id_00008055"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Buch<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200839.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bᴜ́ksə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">插座<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">工</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">布什<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">嵌套<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Büchse
 </>
 buchse
-@@@LINK=Buchse
+@@@LINK=Büchse
 </>
 Buchsenmacher
 @@@LINK=Büchsenmacher
@@ -3357,10 +3351,10 @@ bug
 @@@LINK=Bug1
 </>
 Bug
-@@@LINK=Bug1
+@@@LINK=Bug2
 </>
 bug
-@@@LINK=Bug1
+@@@LINK=Bug2
 </>
 Bug1
 <div class="body_info">
@@ -3621,10 +3615,10 @@ bulle
 @@@LINK=Bulle1
 </>
 Bulle
-@@@LINK=Bulle1
+@@@LINK=Bulle2
 </>
 bulle
-@@@LINK=Bulle1
+@@@LINK=Bulle2
 </>
 Bulle1
 <div class="body_info">
@@ -3764,10 +3758,10 @@ bund
 @@@LINK=Bund1
 </>
 Bund
-@@@LINK=Bund1
+@@@LINK=Bund2
 </>
 bund
-@@@LINK=Bund1
+@@@LINK=Bund2
 </>
 Bund1
 <div class="body_info">

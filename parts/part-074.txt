@@ -775,7 +775,7 @@ Restriktivsatz
 </div>
 </>
 restriktivsatz
-@@@LINK=Restriktivsatz
+@@@LINK=语法限定句
 </>
 reststrafe
 @@@LINK=Reststrafe
@@ -1135,16 +1135,16 @@ revers
 @@@LINK=Revers1
 </>
 Revers
-@@@LINK=Revers1
+@@@LINK=Revers2
 </>
 revers
-@@@LINK=Revers1
+@@@LINK=Revers2
 </>
 Revers
-@@@LINK=Revers1
+@@@LINK=Revers3
 </>
 revers
-@@@LINK=Revers1
+@@@LINK=Revers3
 </>
 Revers1
 <div class="body_info">
@@ -1459,7 +1459,7 @@ Rh
 @@@LINK=Rh2
 </>
 rh
-@@@LINK=rh, Rh1
+@@@LINK=Rh2
 </>
 Rh2
 <div class="body_info">
@@ -1473,10 +1473,10 @@ rhabarber
 @@@LINK=Rhabarber1
 </>
 Rhabarber
-@@@LINK=Rhabarber1
+@@@LINK=Rhabarber2
 </>
 rhabarber
-@@@LINK=Rhabarber1
+@@@LINK=Rhabarber2
 </>
 Rhabarber1
 <div class="body_info">
@@ -2154,10 +2154,10 @@ riemen
 @@@LINK=Riemen1
 </>
 Riemen
-@@@LINK=Riemen1
+@@@LINK=Riemen2
 </>
 riemen
-@@@LINK=Riemen1
+@@@LINK=Riemen2
 </>
 Riemen1
 <div class="body_info">
@@ -3192,7 +3192,7 @@ RM
 </div>
 </>
 rm
-@@@LINK=RM
+@@@LINK=rm, Rm
 </>
 rm, Rm
 <div class="body_info">
@@ -3359,10 +3359,10 @@ rock
 @@@LINK=Rock1
 </>
 Rock
-@@@LINK=Rock1
+@@@LINK=Rock2
 </>
 rock
-@@@LINK=Rock1
+@@@LINK=Rock2
 </>
 Rock1
 <div class="body_info">

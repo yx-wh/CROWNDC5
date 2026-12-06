@@ -154,7 +154,7 @@ leere
 </>
 Leere
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029252"></a><div class="item_normal" id="id_00029252"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Lee<span class="kg_wake">･</span>re</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210082.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">léːrə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">空空的</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">空虚</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">空虚感<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029253"></a><div class="item_normal" id="id_00029253"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Lee<span class="kg_wake">･</span>r<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">léːrə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅱ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">空<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00029253_Y001"></a><div class="mean_yoreiyaku" id="id_00029253_Y001"><span class="yorei_box"><span class="scope_yorei">ins <span class="mj_em_ita">Leere</span> greifen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">抓空。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 leeren
@@ -1474,7 +1474,7 @@ Leiden
 @@@LINK=Leiden1
 </>
 Leiden
-@@@LINK=Leiden1
+@@@LINK=Leiden2
 </>
 Leiden1
 <div class="body_info">
@@ -2016,10 +2016,10 @@ leiter
 @@@LINK=Leiter1
 </>
 Leiter
-@@@LINK=Leiter1
+@@@LINK=Leiter2
 </>
 leiter
-@@@LINK=Leiter1
+@@@LINK=Leiter2
 </>
 Leiter1
 <div class="body_info">
@@ -3093,10 +3093,10 @@ leukoplast
 @@@LINK=Leukoplast1
 </>
 Leukoplast
-@@@LINK=Leukoplast1
+@@@LINK=Leukoplast2
 </>
 leukoplast
-@@@LINK=Leukoplast1
+@@@LINK=Leukoplast2
 </>
 Leukoplast1
 <div class="body_info">
@@ -3582,7 +3582,7 @@ lichten
 @@@LINK=lichten1
 </>
 lichten
-@@@LINK=lichten1
+@@@LINK=lichten2
 </>
 lichten1
 <div class="body_info">
@@ -3685,7 +3685,7 @@ Lichtmess
 </div>
 </>
 lichtmess
-@@@LINK=Lichtmess
+@@@LINK=Lichtmeß
 </>
 lichtmeß
 @@@LINK=Lichtmeß

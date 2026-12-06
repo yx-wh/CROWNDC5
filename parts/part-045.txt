@@ -542,7 +542,7 @@ Infinitiv
 </div>
 </>
 infinitiv
-@@@LINK=Infinitiv
+@@@LINK=语法不定式
 </>
 Infinitiv II
 @@@LINK=语法完成不定式
@@ -571,7 +571,7 @@ Infinitivphrase
 </div>
 </>
 infinitivphrase
-@@@LINK=Infinitivphrase
+@@@LINK=语法不定式短语
 </>
 infizieren
 <div class="body_info">
@@ -831,7 +831,7 @@ informell
 @@@LINK=informell1
 </>
 informell
-@@@LINK=informell1
+@@@LINK=informell2
 </>
 informell1
 <div class="body_info">
@@ -1164,7 +1164,7 @@ Initialwort
 </div>
 </>
 initialwort
-@@@LINK=Initialwort
+@@@LINK=语法首字母缩略词
 </>
 Initialzundung
 @@@LINK=Initialzündung
@@ -2515,7 +2515,7 @@ Instrumentalsatz
 </div>
 </>
 instrumentalsatz
-@@@LINK=Instrumentalsatz
+@@@LINK=语法手段从句
 </>
 instrumentarium
 @@@LINK=Instrumentarium
@@ -3069,7 +3069,7 @@ Interjektion
 </div>
 </>
 interjektion
-@@@LINK=Interjektion
+@@@LINK=语法感叹词
 </>
 interkontinental
 <div class="body_info">
@@ -3146,7 +3146,7 @@ internationale
 </>
 Internationale
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024463"></a><div class="item_normal" id="id_00024463"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">In<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>na<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>na<span class="kg_wake">･</span>l<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span>na<span class="mj_tie">ts</span>ĭonáːlə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（参加国际比赛的）国家队成员<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024464"></a><div class="item_normal" id="id_00024464"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">In<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>na<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>na<span class="kg_wake">･</span>le</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span>na<span class="mj_tie">ts</span>ĭonáːlə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">政</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">国际劳动者协会<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">国际工人协会的缩写<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">国际歌（革命歌曲）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 interne
@@ -3264,7 +3264,7 @@ Interpunktion
 </div>
 </>
 interpunktion
-@@@LINK=Interpunktion
+@@@LINK=语法标点法
 </>
 interpunktionszeichen
 @@@LINK=Interpunktionszeichen
@@ -3324,7 +3324,7 @@ Interrogativadverb
 </div>
 </>
 interrogativadverb
-@@@LINK=Interrogativadverb
+@@@LINK=语法疑问副词
 </>
 interrogativpronomen
 @@@LINK=Interrogativpronomen
@@ -3335,7 +3335,7 @@ Interrogativpronomen
 </div>
 </>
 interrogativpronomen
-@@@LINK=Interrogativpronomen
+@@@LINK=语法疑问代词
 </>
 interrogativsatz
 @@@LINK=Interrogativsatz
@@ -3346,7 +3346,7 @@ Interrogativsatz
 </div>
 </>
 interrogativsatz
-@@@LINK=Interrogativsatz
+@@@LINK=语法疑问句
 </>
 intershop
 @@@LINK=Intershop
@@ -3489,7 +3489,7 @@ Intonation
 </div>
 </>
 intonation
-@@@LINK=Intonation
+@@@LINK=语法语调
 </>
 intonieren
 <div class="body_info">
@@ -3636,7 +3636,7 @@ invalide
 @@@LINK=invalid, invalide
 </>
 invalide
-@@@LINK=invalid, invalide
+@@@LINK=Invalide
 </>
 Invalide
 <div class="body_info">
@@ -3720,7 +3720,7 @@ Inversion
 </div>
 </>
 inversion
-@@@LINK=Inversion
+@@@LINK=语法限定形式倒置
 </>
 investieren
 <div class="body_info">
@@ -3926,7 +3926,7 @@ IR
 </div>
 </>
 ir
-@@@LINK=IR
+@@@LINK=Ir
 </>
 Ir
 <div class="body_info">
@@ -4081,16 +4081,16 @@ iris
 @@@LINK=Iris1
 </>
 Iris
-@@@LINK=Iris1
+@@@LINK=Iris2
 </>
 iris
-@@@LINK=Iris1
+@@@LINK=Iris2
 </>
 Iris
-@@@LINK=Iris1
+@@@LINK=Iris3
 </>
 iris
-@@@LINK=Iris1
+@@@LINK=Iris3
 </>
 Iris1
 <div class="body_info">

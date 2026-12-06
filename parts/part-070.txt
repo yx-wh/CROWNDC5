@@ -2,7 +2,7 @@ prateritum
 @@@LINK=Präteritum
 </>
 prateritum
-@@@LINK=Präteritum
+@@@LINK=语法过去时
 </>
 Pravention
 @@@LINK=Prävention
@@ -294,7 +294,7 @@ Preisnachlass
 </div>
 </>
 preisnachlass
-@@@LINK=Preisnachlass
+@@@LINK=Preisnachlaß
 </>
 preisnachlaß
 @@@LINK=Preisnachlaß
@@ -622,7 +622,7 @@ Presskohle
 </div>
 </>
 presskohle
-@@@LINK=Presskohle
+@@@LINK=Preßkohle
 </>
 presskopf
 @@@LINK=Presskopf
@@ -952,10 +952,10 @@ primat
 @@@LINK=Primat1
 </>
 Primat
-@@@LINK=Primat1
+@@@LINK=Primat2
 </>
 primat
-@@@LINK=Primat1
+@@@LINK=Primat2
 </>
 Primat1
 <div class="body_info">
@@ -1098,10 +1098,10 @@ prinzipal
 @@@LINK=Prinzipal1
 </>
 Prinzipal
-@@@LINK=Prinzipal1
+@@@LINK=Prinzipal2
 </>
 prinzipal
-@@@LINK=Prinzipal1
+@@@LINK=Prinzipal2
 </>
 Prinzipal1
 <div class="body_info">
@@ -1409,7 +1409,7 @@ Pro
 @@@LINK=Pro1
 </>
 Pro
-@@@LINK=Pro1
+@@@LINK=Pro2
 </>
 Pro1
 <div class="body_info">
@@ -1642,7 +1642,7 @@ Produktionsprozess
 </div>
 </>
 produktionsprozess
-@@@LINK=Produktionsprozess
+@@@LINK=Produktionsprozeß
 </>
 produktionsprozeß
 @@@LINK=Produktionsprozeß
@@ -1716,7 +1716,7 @@ Profess
 </div>
 </>
 profess
-@@@LINK=Profess
+@@@LINK=Profeß
 </>
 profession
 @@@LINK=Profession
@@ -2308,10 +2308,10 @@ promotion
 @@@LINK=Promotion1
 </>
 Promotion
-@@@LINK=Promotion1
+@@@LINK=Promotion2
 </>
 promotion
-@@@LINK=Promotion1
+@@@LINK=Promotion2
 </>
 Promotion1
 <div class="body_info">
@@ -2358,7 +2358,7 @@ Pronomen
 </div>
 </>
 pronomen
-@@@LINK=Pronomen
+@@@LINK=语法代词
 </>
 pronominal
 <div class="body_info">
@@ -2372,10 +2372,10 @@ pronominaladverb
 @@@LINK=语法代词性副词
 </>
 Pronominaladverb
-@@@LINK=语法代词性副词
+@@@LINK=语法代词与介词的融合形式
 </>
 pronominaladverb
-@@@LINK=语法代词性副词
+@@@LINK=语法代词与介词的融合形式
 </>
 prononciert
 <div class="body_info">
@@ -2520,7 +2520,7 @@ Proportionalsatz
 </div>
 </>
 proportionalsatz
-@@@LINK=Proportionalsatz
+@@@LINK=语法比例句
 </>
 proportionalwahl
 @@@LINK=Proportionalwahl
@@ -3069,7 +3069,7 @@ Prozess
 </div>
 </>
 prozess
-@@@LINK=Prozess
+@@@LINK=Prozeß
 </>
 prozessfahig
 @@@LINK=prozessfähig
@@ -3171,7 +3171,7 @@ prufungsausschuss
 @@@LINK=Prüfungsausschuss
 </>
 prufungsausschuss
-@@@LINK=Prüfungsausschuss
+@@@LINK=Prüfungsausschuß
 </>
 Prufungsausschuß
 @@@LINK=Prüfungsausschuß
@@ -3279,9 +3279,7 @@ Prädikat
 </div>
 </>
 Prädikat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036981"></a><div class="item_normal" id="id_00036981"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>di<span class="kg_wake">･</span>kat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛdikáːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">评价<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">评分<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">成绩<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00036981_Y001"></a><div class="mean_yoreiyaku" id="id_00036981_Y001"><span class="yorei_box"><span class="scope_yorei">Qualitätswein mit <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">高品质评级葡萄酒（符合法定标准、未添加糖分的德国葡萄酒。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Wein" class="link">Wein<img src="kanren.png" alt="◇" class="ico_kanren"></a></span></span>）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（贵族的）称号<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">尊称<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Aussage</span></span>）<span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">言</span><span class="kg_senmon_box_par">〗</span></span>谓语<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">述部。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00036981_Y002"></a><div class="mean_yoreiyaku" id="id_00036981_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Prädikats</span>akkusativ</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">谓语第四格。</span></span></span></div><a name="00036981_Y003"></a><div class="mean_yoreiyaku" id="id_00036981_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Prädikats</span>nominativ</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">述语 1 格。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">论</span><span class="kg_senmon_sep">・</span><span class="kg_senmon">哲</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">宾辞<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=语法谓语
 </>
 Prädikativ
 <div class="body_info">
@@ -3294,9 +3292,7 @@ prädikativ
 </div>
 </>
 Prädikativ
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036983"></a><div class="item_normal" id="id_00036983"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>di<span class="kg_wake">･</span>ka<span class="kg_wake">･</span>tiv</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛdikatíː<span class="mj_em_ita">f</span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛ́ːdikatiː<span class="mj_em_ita">f</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">述语内容语。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法谓语内容词
 </>
 prädikativer Genitiv
 @@@LINK=语法谓语性2格
@@ -3307,9 +3303,7 @@ Prädikativsatz
 </div>
 </>
 Prädikativsatz
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036984"></a><div class="item_normal" id="id_00036984"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>di<span class="kg_wake">･</span>ka<span class="kg_wake">･</span>tiv<span class="kg_midasigo_gokosei">=</span>satz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛdikatíːfza<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>sätze</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…zɛ<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">述语句。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法谓语句
 </>
 Prädikativum
 <div class="body_info">
@@ -3317,9 +3311,7 @@ Prädikativum
 </div>
 </>
 Prädikativum
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036985"></a><div class="item_normal" id="id_00036985"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>di<span class="kg_wake">･</span>ka<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>vum</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛdikatíːvᴜm</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Prädikativa</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…va</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">述语内容语。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法谓语内容词
 </>
 Prädikatsadjektiv
 @@@LINK=语法谓语形容词
@@ -3333,9 +3325,7 @@ Prädikatsnomen
 </div>
 </>
 Prädikatsnomen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036986"></a><div class="item_normal" id="id_00036986"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>di<span class="kg_wake">･</span>kats<span class="kg_midasigo_gokosei">=</span>no<span class="kg_wake">･</span>men</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛdikáː<span class="mj_tie">ts</span>noːmən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>nomina</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…mina</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">述语名词。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法谓语名词
 </>
 Prädikatsnominativ
 @@@LINK=语法谓语1格
@@ -3366,9 +3356,7 @@ Präfix
 </div>
 </>
 Präfix
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036991"></a><div class="item_normal" id="id_00036991"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>fix</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛfɪ́ks</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛ́ːfɪks</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Suffix</span></span>）<span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span>前缀。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=语法前缀
 </>
 prägen
 <div class="body_info">
@@ -3456,9 +3444,7 @@ Präposition
 </div>
 </>
 Präposition
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037037"></a><div class="item_normal" id="id_00037037"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>po<span class="kg_wake">･</span>si<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛpozi<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">preposition</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">介词。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=语法介词
 </>
 Präpositionalkasus
 <div class="body_info">
@@ -3471,9 +3457,7 @@ Präpositionalobjekt
 </div>
 </>
 Präpositionalobjekt
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037039"></a><div class="item_normal" id="id_00037039"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>po<span class="kg_wake">･</span>si<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>nal<span class="kg_midasigo_gokosei">=</span>ob<span class="kg_wake">･</span>jekt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span><span class="kg_haretuon">|</span>ɔpjɛkt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">介词格宾语。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法介词格宾语
 </>
 Präpositionalphrase
 <div class="body_info">
@@ -3481,9 +3465,7 @@ Präpositionalphrase
 </div>
 </>
 Präpositionalphrase
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037040"></a><div class="item_normal" id="id_00037040"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>po<span class="kg_wake">･</span>si<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>nal<span class="kg_midasigo_gokosei">=</span>phra<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>fraːzə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">介词短语。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法介词短语
 </>
 Präposition mit Dativ oder Akkusativ
 @@@LINK=语法支配3・4格的介词
@@ -3499,9 +3481,7 @@ Präsens
 </div>
 </>
 Präsens
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037042"></a><div class="item_normal" id="id_00037042"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>sens</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛ́ːzɛns</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Präsentia</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛzɛ́n<span class="mj_tie">ts</span>ĭa</span></span><span class="kg_hatuon_par">］</span></span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu">Präsenzien</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛzɛ́n<span class="mj_tie">ts</span>ĭən</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">present</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">现在［时称］。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（动词的）现在形<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=语法现在时
 </>
 Präsent
 <div class="body_info">
@@ -3584,9 +3564,7 @@ Präteritum
 </div>
 </>
 Präteritum
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037062"></a><div class="item_normal" id="id_00037062"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>te<span class="kg_wake">･</span>ri<span class="kg_wake">･</span>tum</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛtéːritᴜm</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Präterita</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…ta</span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">preterit［e］</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">过去［时态名称］。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（动词的）过去式<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=语法过去时
 </>
 Prävention
 <div class="body_info">

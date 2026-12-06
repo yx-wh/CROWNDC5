@@ -177,12 +177,10 @@ Jute
 </div>
 </>
 Jute
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025155"></a><div class="item_normal" id="id_00025155"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ju<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">júːtə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">植</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">黄麻<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">黄麻<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>英语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=Jüte
 </>
 jute
-@@@LINK=Jute
+@@@LINK=Jüte
 </>
 Jutland
 @@@LINK=Jütland
@@ -370,7 +368,7 @@ k
 </>
 k
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025163"></a><div class="item_normal" id="id_00025163"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">k</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">karáːt</span></span><span class="kg_hatuon_par">］</span></span></span><span class="yakugo_box"><span class="mean_yakugo">克拉<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">K</span>arat<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ki(ː)lo</span></span><span class="kg_hatuon_par">］</span></span></span><span class="yakugo_box"><span class="mean_yakugo">千克…<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">K</span>ilo-<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025162"></a><div class="item_normal" id="id_00025162"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">k</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">K</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1346.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kaː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">K<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025162_Y001"></a><div class="mean_yoreiyaku" id="id_00025162_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">K</span> wie Kaufmann</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">考夫曼的汽车（国内用）。</span></span></span></div><a name="00025162_Y002"></a><div class="mean_yoreiyaku" id="id_00025162_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">K</span> wie Kilogramm</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">千克（国际用）。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 k.
@@ -2119,10 +2117,10 @@ Kampfer
 </div>
 </>
 kampfer
-@@@LINK=Kampfer
+@@@LINK=Kämpfer
 </>
 kampfer
-@@@LINK=Kampfer
+@@@LINK=Kämpfer
 </>
 Kampfer2
 @@@LINK=Kämpfer
@@ -2673,10 +2671,10 @@ kantate
 @@@LINK=Kantate1
 </>
 Kantate
-@@@LINK=Kantate1
+@@@LINK=Kantate2
 </>
 kantate
-@@@LINK=Kantate1
+@@@LINK=Kantate2
 </>
 Kantate1
 <div class="body_info">
@@ -2703,10 +2701,10 @@ kantel
 @@@LINK=Kantel1
 </>
 Kantel
-@@@LINK=Kantel1
+@@@LINK=Kantel2
 </>
 kantel
-@@@LINK=Kantel1
+@@@LINK=Kantel2
 </>
 Kantel1
 <div class="body_info">
@@ -3625,7 +3623,7 @@ Kardinalzahl
 </div>
 </>
 kardinalzahl
-@@@LINK=Kardinalzahl
+@@@LINK=语法基数词
 </>
 kardiogramm
 @@@LINK=Kardiogramm

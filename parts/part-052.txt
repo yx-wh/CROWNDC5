@@ -732,9 +732,7 @@ kranken
 </div>
 </>
 kranken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027846"></a><div class="item_normal" id="id_00027846"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">kran<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00202357.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kráŋk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）正受着困扰<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00027846_Y001"></a><div class="mean_yoreiyaku" id="id_00027846_Y001"><span class="yorei_box"><span class="scope_yorei">am Magen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">胃不舒服。</span></span></span></div><a name="00027846_Y002"></a><div class="mean_yoreiyaku" id="id_00027846_Y002"><span class="yorei_box"><span class="scope_yorei">Ich <span class="mj_em_ita">kranke</span> an chronischem Geldmangel.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>我长期缺钱。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=kränken
 </>
 krankenbesuch
 @@@LINK=Krankenbesuch
@@ -1084,12 +1082,10 @@ Kratze
 </div>
 </>
 Kratze
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027897"></a><div class="item_normal" id="id_00027897"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Krat<span class="kg_wake">･</span>ze</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">krá<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">用于刮除的工具<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">工</span><span class="kg_senmon_box_par">〗</span></span>刮刀<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">梳毛<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>机<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Krätze
 </>
 kratze
-@@@LINK=Kratze
+@@@LINK=Krätze
 </>
 kratzeisen
 @@@LINK=Kratzeisen
@@ -1113,12 +1109,10 @@ Kratzer
 </div>
 </>
 Kratzer
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027901"></a><div class="item_normal" id="id_00027901"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Krat<span class="kg_wake">･</span>zer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">krá<span class="mj_tie">ts</span>ɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">抓痕<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">摩擦痕迹<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（用来）擦掉污渍等的工具<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Krätzer
 </>
 kratzer
-@@@LINK=Kratzer
+@@@LINK=Krätzer
 </>
 kratzfest
 <div class="body_info">
@@ -1151,7 +1145,7 @@ kraulen
 @@@LINK=kraulen1
 </>
 kraulen
-@@@LINK=kraulen1
+@@@LINK=kraulen2
 </>
 kraulen1
 <div class="body_info">
@@ -1386,10 +1380,10 @@ kredit
 @@@LINK=Kredit1
 </>
 Kredit
-@@@LINK=Kredit1
+@@@LINK=Kredit2
 </>
 kredit
-@@@LINK=Kredit1
+@@@LINK=Kredit2
 </>
 Kredit1
 <div class="body_info">
@@ -1556,7 +1550,7 @@ Kreiselkompass
 </div>
 </>
 kreiselkompass
-@@@LINK=Kreiselkompass
+@@@LINK=Kreiselkompaß
 </>
 kreiselkompaß
 @@@LINK=Kreiselkompaß
@@ -1775,10 +1769,10 @@ krepp
 @@@LINK=Krepp1
 </>
 Krepp
-@@@LINK=Krepp1
+@@@LINK=Krepp2
 </>
 krepp
-@@@LINK=Krepp1
+@@@LINK=Krepp2
 </>
 Krepp1
 <div class="body_info">
@@ -1908,10 +1902,10 @@ kreuzer
 @@@LINK=Kreuzer1
 </>
 Kreuzer
-@@@LINK=Kreuzer1
+@@@LINK=Kreuzer2
 </>
 kreuzer
-@@@LINK=Kreuzer1
+@@@LINK=Kreuzer2
 </>
 Kreuzer1
 <div class="body_info">
@@ -2712,10 +2706,10 @@ kristall
 @@@LINK=Kristall1
 </>
 Kristall
-@@@LINK=Kristall1
+@@@LINK=Kristall2
 </>
 kristall
-@@@LINK=Kristall1
+@@@LINK=Kristall2
 </>
 Kristall1
 <div class="body_info">

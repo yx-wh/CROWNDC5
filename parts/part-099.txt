@@ -564,7 +564,7 @@ u．a．
 @@@LINK=u.a.
 </>
 u．a．
-@@@LINK=u.a.
+@@@LINK=u.Ä.
 </>
 u．a．m．
 @@@LINK=u.a.m.
@@ -588,7 +588,7 @@ u．d．m．
 @@@LINK=u.d.M.
 </>
 u．d．m．
-@@@LINK=u.d.M.
+@@@LINK=ü.d.M.
 </>
 u．e．
 @@@LINK=u.E.
@@ -635,7 +635,7 @@ V
 @@@LINK=V2
 </>
 v
-@@@LINK=v, V1
+@@@LINK=V2
 </>
 V.
 <div class="body_info">
@@ -799,10 +799,10 @@ Valenz
 </div>
 </>
 valenz
-@@@LINK=Valenz
+@@@LINK=语法配价
 </>
 valenz
-@@@LINK=Valenz
+@@@LINK=语法结合价
 </>
 valorisation
 @@@LINK=Valorisation
@@ -990,12 +990,10 @@ Vater
 </div>
 </>
 Vater
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052515"></a><div class="item_normal" id="id_00052515"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>Va<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00070447.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fáːtɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Väter</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛ́ːtɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">father</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Mutter<span class="hnum_box"><span class="mj_hnum">1</span></span></span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Väterchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Väterlein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">父亲</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">父亲<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y001"></a><div class="mean_yoreiyaku" id="id_00052515_Y001"><span class="yorei_box"><span class="scope_yorei">der leibliche <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">eigene</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">生父。</span></span></span></div><a name="00052515_Y002"></a><div class="mean_yoreiyaku" id="id_00052515_Y002"><span class="yorei_box"><span class="scope_yorei">Er ist ganz der <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">sein</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他跟父亲一模一样。</span></span></span></div><a name="00052515_Y003"></a><div class="mean_yoreiyaku" id="id_00052515_Y003"><span class="yorei_box"><span class="scope_yorei">Das hat er vom <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>他那方面（比如性格之类）是随他父亲的。</span></span></span></div><a name="00052515_Y004"></a><div class="mean_yoreiyaku" id="id_00052515_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Rhein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span>如父亲般的莱茵河。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">庇护<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（保护）者<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y005"></a><div class="mean_yoreiyaku" id="id_00052515_Y005"><span class="yorei_box"><span class="scope_yorei">die <span class="mj_em_ita">Väter</span> der Stadt</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">该市的有影响力人士们。</span></span></span></div><a name="00052515_Y006"></a><div class="mean_yoreiyaku" id="id_00052515_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Staat</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>（作为国民的钱袋（司库）的）师傅国家。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">创始人<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y007"></a><div class="mean_yoreiyaku" id="id_00052515_Y007"><span class="yorei_box"><span class="scope_yorei">der <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">geistige</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span> dieser Idee</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这一理念的缔造者。</span></span></span></div><a name="00052515_Y008"></a><div class="mean_yoreiyaku" id="id_00052515_Y008"><span class="yorei_box"><span class="scope_yorei">Unser Torwart war der <span class="kg_midasisoto">～</span> des Sieges.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我们队的守门员是获胜的关键。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">基督教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">父神<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y009"></a><div class="mean_yoreiyaku" id="id_00052515_Y009"><span class="yorei_box"><span class="scope_yorei">der <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">unser</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span> in dem Himmel</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我们在天上的父。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天主教</span><span class="kg_senmon_box_par">〗</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>呼喊<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">神父<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y010"></a><div class="mean_yoreiyaku" id="id_00052515_Y010"><span class="yorei_box"><span class="scope_yorei">der Heilige <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">教皇。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">祖先<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">父祖<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00052515_Y011"></a><div class="mean_yoreiyaku" id="id_00052515_Y011"><span class="yorei_box"><span class="scope_yorei">zu <span class="mj_em_ita">seinen</span> <span class="mj_em_ita">Vätern</span> versammelt werden</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span>死<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>被召集到祖先那里<span class="kg_ryakugozenkei_par">）</span></span>（旧圣：士 2, 10）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>称呼方式：带着亲昵之意，或者开个玩笑<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">老爹<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="yakugo_box"><span class="mean_yakugo">（动物的）雄性<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Väter
 </>
 vater
-@@@LINK=Vater
+@@@LINK=Väter
 </>
 vaterfreuden
 @@@LINK=Vaterfreuden
@@ -1652,7 +1650,7 @@ Verantwortungsbewusstsein
 </div>
 </>
 verantwortungsbewusstsein
-@@@LINK=Verantwortungsbewusstsein
+@@@LINK=Verantwortungsbewußtsein
 </>
 verantwortungsbewußtsein
 @@@LINK=Verantwortungsbewußtsein
@@ -1788,7 +1786,7 @@ Verb
 </div>
 </>
 verb
-@@@LINK=Verb
+@@@LINK=语法动词
 </>
 verbal
 <div class="body_info">
@@ -2328,7 +2326,7 @@ verborgen
 @@@LINK=verborgen1
 </>
 verborgen
-@@@LINK=verborgen1
+@@@LINK=verborgen2
 </>
 verborgen1
 <div class="body_info">
@@ -2385,9 +2383,7 @@ verbrachte
 </div>
 </>
 verbrachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052731"></a><div class="item_normal" id="id_00052731"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>brach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://verbringen" class="link">verbringen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verbrächte
 </>
 verbramen
 @@@LINK=verbrämen
@@ -2700,9 +2696,7 @@ verbunden
 </div>
 </>
 verbunden
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052778"></a><div class="item_normal" id="id_00052778"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>bun<span class="kg_wake">･</span>den</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://verbinden" class="link">verbinden</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verbünden
 </>
 verbundenheit
 @@@LINK=Verbundenheit
@@ -2807,9 +2801,7 @@ verdachte
 </div>
 </>
 verdachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052788"></a><div class="item_normal" id="id_00052788"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>dach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://verdenken" class="link">verdenken</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verdächte
 </>
 verdachtig
 @@@LINK=verdächtig
@@ -3022,7 +3014,7 @@ verdi
 @@@LINK=ver.di
 </>
 verdi
-@@@LINK=ver.di
+@@@LINK=Verdi
 </>
 Verdi
 <div class="body_info">
@@ -3307,9 +3299,7 @@ verdrucken
 </div>
 </>
 verdrucken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052867"></a><div class="item_normal" id="id_00052867"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆drᴜ́k(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">印刷失败<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">印错<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（通过印刷）消耗纸张<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verdrücken
 </>
 verdruss
 @@@LINK=Verdruss
@@ -3320,7 +3310,7 @@ Verdruss
 </div>
 </>
 verdruss
-@@@LINK=Verdruss
+@@@LINK=Verdruß
 </>
 verdruß
 @@@LINK=Verdruß
@@ -3816,10 +3806,10 @@ Verfahren
 </div>
 </>
 verfahren
-@@@LINK=Verfahren
+@@@LINK=verfahren1
 </>
 verfahren
-@@@LINK=Verfahren
+@@@LINK=verfahren2
 </>
 verfahren1
 <div class="body_info">
@@ -3849,7 +3839,7 @@ verfallen
 @@@LINK=verfallen1
 </>
 verfallen
-@@@LINK=verfallen1
+@@@LINK=verfallen2
 </>
 verfallen1
 <div class="body_info">
@@ -3916,7 +3906,7 @@ verfangen
 @@@LINK=verfangen1
 </>
 verfangen
-@@@LINK=verfangen1
+@@@LINK=verfangen2
 </>
 verfangen1
 <div class="body_info">

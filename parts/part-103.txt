@@ -386,12 +386,10 @@ Vogel
 </div>
 </>
 Vogel
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054855"></a><div class="item_normal" id="id_00054855"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>Vo<span class="kg_wake">･</span>gel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080050.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fóːɡ(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Vögel</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fǿːɡ(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">bird</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Vögelchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Vög［e］lein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">鸟</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">小鸟<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054855_Y001"></a><div class="mean_yoreiyaku" id="id_00054855_Y001"><span class="yorei_box"><span class="scope_yorei">Der <span class="kg_midasisoto">～</span> singt <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">zwitschert</span><span class="kg_iikae_box_par">）</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鸟儿歌唱（啁啾）。</span></span></span></div><a name="00054855_Y002"></a><div class="mean_yoreiyaku" id="id_00054855_Y002"><span class="yorei_box"><span class="scope_yorei">Die <span class="mj_em_ita">Vögel</span> ziehen nach Süden.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鸟儿们往南飞去了。</span></span></span></div><a name="00054855_Y003"></a><div class="mean_yoreiyaku" id="id_00054855_Y003"><span class="yorei_box"><span class="scope_yorei">Zug<span class="mj_em_ita">vogel</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">候鸟。</span></span></span></div><a name="00054855_Y004"></a><div class="mean_yoreiyaku" id="id_00054855_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_shoryaku_box_par">］</span></span> den <span class="kg_midasisoto">～</span> abschießen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>［在<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>方面］超越他人<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>，位居第一（因为在射击节上，击落栖木上鸟的人成了冠军）。</span></span></span></div><a name="00054855_Y005"></a><div class="mean_yoreiyaku" id="id_00054855_Y005"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>脑子不正常（根据一种民间迷信，精神失常是因为脑子里有鸟筑了巢）。</span></span></span></div><a name="00054855_Y006"></a><div class="mean_yoreiyaku" id="id_00054855_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> den <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">einen</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span> zeigen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（用手指轻轻敲了敲自己的额头）向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>做个手势，表示“你脑子不正常”。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00054855_Y007"></a><div class="mean_yoreiyaku" id="id_00054855_Y007"><span class="yorei_box"><span class="scope_yorei">Der <span class="kg_midasisoto">～</span> ist ausgeflogen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>要找的对象出门去了，不在家；目标对象已经溜掉了。</span></span></span></div><a name="00054855_Y008"></a><div class="mean_yoreiyaku" id="id_00054855_Y008"><span class="yorei_box"><span class="scope_yorei">Der <span class="kg_midasisoto">～</span> ist ins Garn <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">auf den Leim</span><span class="kg_iikae_box_par">）</span></span> gegangen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>戏谑<span class="kg_hosokusetumei_par">｠</span></span>那家伙正好掉进了陷阱<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">人<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">那家伙<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054855_Y009"></a><div class="mean_yoreiyaku" id="id_00054855_Y009"><span class="yorei_box"><span class="scope_yorei">ein lustiger <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">挺讨人喜欢的家伙。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Vögel
 </>
 vogel
-@@@LINK=Vogel
+@@@LINK=Vögel
 </>
 vogelbauer
 @@@LINK=Vogelbauer
@@ -575,7 +573,7 @@ Vokal
 </div>
 </>
 vokal
-@@@LINK=Vokal
+@@@LINK=语法元音
 </>
 vokalisch
 <div class="body_info">
@@ -1351,9 +1349,7 @@ vollbrachte
 </div>
 </>
 vollbrachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054981"></a><div class="item_normal" id="id_00054981"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">voll<span class="kg_wake">･</span>brach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://vollbringen" class="link">vollbringen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=vollbrächte
 </>
 vollbringen
 <div class="body_info">
@@ -1740,7 +1736,7 @@ Vollverb
 </div>
 </>
 vollverb
-@@@LINK=Vollverb
+@@@LINK=语法实义动词
 </>
 vollversammlung
 @@@LINK=Vollversammlung
@@ -2288,7 +2284,7 @@ vorbehalten
 @@@LINK=vorbehalten1
 </>
 vorbehalten
-@@@LINK=vorbehalten1
+@@@LINK=vorbehalten2
 </>
 vorbehalten1
 <div class="body_info">
@@ -2306,9 +2302,7 @@ vorbehaltlich
 </div>
 </>
 vorbehaltlich
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055123"></a><div class="item_normal" id="id_00055123"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">vor<span class="kg_wake">･</span>be<span class="kg_wake">･</span>halt<span class="kg_midasigo_gokosei">=</span>lich</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fóːɐ̆bəhaltlɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">介</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与2格<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>官<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…在…这一保留条件下<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">以…为条件（前提）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055123_Y001"></a><div class="mean_yoreiyaku" id="id_00055123_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> der Genehmigung der Hauptversammlung</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">以大会批准为条件。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">vorbehaltlich</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">带条件的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055123_Y002"></a><div class="mean_yoreiyaku" id="id_00055123_Y002"><span class="yorei_box"><span class="scope_yorei">eine <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Zustimmung</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">附带条件的赞成（同意）。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=vorbehältlich
 </>
 vorbehaltlos
 <div class="body_info">
@@ -2774,7 +2768,7 @@ Vordersatz
 </div>
 </>
 vordersatz
-@@@LINK=Vordersatz
+@@@LINK=语法前置句
 </>
 vorderseite
 @@@LINK=Vorderseite
@@ -3580,7 +3574,7 @@ vorhangeschloss
 @@@LINK=Vorhängeschloss
 </>
 vorhangeschloss
-@@@LINK=Vorhängeschloss
+@@@LINK=Vorhängeschloß
 </>
 Vorhangeschloß
 @@@LINK=Vorhängeschloß
@@ -3945,7 +3939,7 @@ Vorlegeschloss
 </div>
 </>
 vorlegeschloss
-@@@LINK=Vorlegeschloss
+@@@LINK=Vorlegeschloß
 </>
 vorlegeschloß
 @@@LINK=Vorlegeschloß

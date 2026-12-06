@@ -98,10 +98,10 @@ weihe
 @@@LINK=Weihe1
 </>
 Weihe
-@@@LINK=Weihe1
+@@@LINK=Weihe2
 </>
 weihe
-@@@LINK=Weihe1
+@@@LINK=Weihe2
 </>
 Weihe1
 <div class="body_info">
@@ -482,7 +482,7 @@ Weinfass
 </div>
 </>
 weinfass
-@@@LINK=Weinfass
+@@@LINK=Weinfaß
 </>
 weinfaß
 @@@LINK=Weinfaß
@@ -736,7 +736,7 @@ Weise
 </>
 Weise
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00056571"></a><div class="item_normal" id="id_00056571"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Wei<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080235.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">v<span class="mj_tie">ái</span>zə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">manner</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Art</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">做法</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">方法<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">流派<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00056571_Y001"></a><div class="mean_yoreiyaku" id="id_00056571_Y001"><span class="yorei_box"><span class="scope_yorei">Ich habe meine eigene <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我有我自己的做法。</span></span></span></div><a name="00056571_Y002"></a><div class="mean_yoreiyaku" id="id_00056571_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">auf</span> diese <span class="kg_midasisoto">～</span></span><span class="kg_yorei_sep">/</span><span class="scope_yorei">in dieser <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用这种方式，就这样。</span></span></span></div><a name="00056571_Y003"></a><div class="mean_yoreiyaku" id="id_00056571_Y003"><span class="yorei_box"><span class="scope_yorei">auf jede <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不管怎样。</span></span></span></div><a name="00056571_Y004"></a><div class="mean_yoreiyaku" id="id_00056571_Y004"><span class="yorei_box"><span class="scope_yorei">auf eine andere <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用另一种方式。</span></span></span></div><a name="00056571_Y005"></a><div class="mean_yoreiyaku" id="id_00056571_Y005"><span class="yorei_box"><span class="scope_yorei">auf keine <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">无论如何都（绝不）…不。</span></span></span></div><a name="00056571_Y006"></a><div class="mean_yoreiyaku" id="id_00056571_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">in</span> gewisser <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">从某种意义上说。</span></span></span></div><a name="00056571_Y007"></a><div class="mean_yoreiyaku" id="id_00056571_Y007"><span class="yorei_box"><span class="scope_yorei">in keiner <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">话: in keinster</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">绝对不…。</span></span></span></div><a name="00056571_Y008"></a><div class="mean_yoreiyaku" id="id_00056571_Y008"><span class="yorei_box"><span class="scope_yorei">Er handelt <span class="mj_em_gothicbold">nach</span> seiner <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他按自己的方式行事。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">旋律<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">旋律<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00056571_Y009"></a><div class="mean_yoreiyaku" id="id_00056571_Y009"><span class="yorei_box"><span class="scope_yorei">Zigeuner<span class="mj_em_ita">weisen</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">吉普赛风格的旋律（也是萨拉萨蒂所作小提琴曲的曲名）。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00056572"></a><div class="item_normal" id="id_00056572"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wei<span class="kg_wake">･</span>s<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080235.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">v<span class="mj_tie">ái</span>zə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">聪明的人<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">贤者<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00056572_Y001"></a><div class="mean_yoreiyaku" id="id_00056572_Y001"><span class="yorei_box"><span class="scope_yorei">die sieben <span class="mj_em_ita">Weisen</span> Griechenlands</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">史</span><span class="kg_senmon_box_par">〗</span></span>希腊七贤。</span></span></span></div><a name="00056572_Y002"></a><div class="mean_yoreiyaku" id="id_00056572_Y002"><span class="yorei_box"><span class="scope_yorei">die drei <span class="mj_em_ita">Weisen</span> aus dem Morgenland</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">东方三博士（新约：马太福音2:1-12）。</span></span></span></div><a name="00056572_Y003"></a><div class="mean_yoreiyaku" id="id_00056572_Y003"><span class="yorei_box"><span class="scope_yorei">der Stein der <span class="mj_em_ita">Weisen</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（据称能用炼金术造出黄金的）贤者之石。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 weise
@@ -782,10 +782,10 @@ weiss
 @@@LINK=ich,erweiß
 </>
 weiss
-@@@LINK=ich,erweiß
+@@@LINK=Weiß
 </>
 weiss
-@@@LINK=ich,erweiß
+@@@LINK=weiß1
 </>
 weissagen
 <div class="body_info">
@@ -845,7 +845,7 @@ weissfluss
 @@@LINK=Weißfluss
 </>
 weissfluss
-@@@LINK=Weißfluss
+@@@LINK=Weißfluß
 </>
 weissgewaschen
 @@@LINK=weißgewaschen
@@ -893,7 +893,7 @@ weissrussland
 @@@LINK=Weißrussland
 </>
 weissrussland
-@@@LINK=Weißrussland
+@@@LINK=Weißrußland
 </>
 weisst
 @@@LINK=du weißt
@@ -1304,7 +1304,7 @@ weiß
 @@@LINK=ich,erweiß
 </>
 weiß
-@@@LINK=ich,erweiß
+@@@LINK=Weiß
 </>
 Weiß
 <div class="body_info">
@@ -1312,7 +1312,7 @@ Weiß
 </div>
 </>
 weiß
-@@@LINK=ich,erweiß
+@@@LINK=weiß1
 </>
 weiß1
 <div class="body_info">
@@ -1385,7 +1385,7 @@ weiße
 </>
 Weiße
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00056592"></a><div class="item_normal" id="id_00056592"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wei<span class="kg_wake">･</span>ße</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">v<span class="mj_tie">ái</span>sə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">白色<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Weißbier</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>小麦啤酒<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00056592_Y001"></a><div class="mean_yoreiyaku" id="id_00056592_Y001"><span class="yorei_box"><span class="scope_yorei">eine Berliner <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">柏林白啤酒（柏林特色啤酒，通常加入覆盆子汁后饮用）。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00056593"></a><div class="item_normal" id="id_00056593"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wei<span class="kg_wake">･</span>ß<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">v<span class="mj_tie">ái</span>sə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">白人<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">白种人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 weißen
@@ -2493,7 +2493,7 @@ Wemfall
 </div>
 </>
 wemfall
-@@@LINK=Wemfall
+@@@LINK=语法3格
 </>
 wen
 <div class="body_info">
@@ -2507,10 +2507,10 @@ wende
 @@@LINK=Wende1
 </>
 Wende
-@@@LINK=Wende1
+@@@LINK=Wende2
 </>
 wende
-@@@LINK=Wende1
+@@@LINK=Wende2
 </>
 Wende1
 <div class="body_info">
@@ -2605,7 +2605,7 @@ Wenfall
 </div>
 </>
 wenfall
-@@@LINK=Wenfall
+@@@LINK=语法4格
 </>
 wenig
 @@@LINK=Wenig
@@ -2616,7 +2616,7 @@ Wenig
 </div>
 </>
 wenig
-@@@LINK=Wenig
+@@@LINK=wenig()
 </>
 wenig()
 <div class="body_info">
@@ -2636,7 +2636,7 @@ weniger
 @@@LINK=weniger1
 </>
 weniger
-@@@LINK=weniger1
+@@@LINK=weniger2, weniges
 </>
 weniger1
 <div class="body_info">
@@ -2948,7 +2948,7 @@ Werfall
 </div>
 </>
 werfall
-@@@LINK=Werfall
+@@@LINK=语法1格
 </>
 werfen
 <div class="body_info">
@@ -3293,7 +3293,7 @@ Wertigkeit
 </div>
 </>
 wertigkeit
-@@@LINK=Wertigkeit
+@@@LINK=语法结合价
 </>
 wertlos
 <div class="body_info">
@@ -3511,7 +3511,7 @@ Wesfall
 </div>
 </>
 wesfall
-@@@LINK=Wesfall
+@@@LINK=语法2格
 </>
 weshalb
 <div class="body_info">
@@ -3814,10 +3814,10 @@ wetter
 @@@LINK=Wetter1
 </>
 Wetter
-@@@LINK=Wetter1
+@@@LINK=Wetter2
 </>
 wetter
-@@@LINK=Wetter1
+@@@LINK=Wetter2
 </>
 Wetter1
 <div class="body_info">

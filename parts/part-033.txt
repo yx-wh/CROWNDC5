@@ -297,10 +297,10 @@ gehalt
 @@@LINK=Gehalt1
 </>
 Gehalt
-@@@LINK=Gehalt1
+@@@LINK=Gehalt2
 </>
 gehalt
-@@@LINK=Gehalt1
+@@@LINK=Gehalt2
 </>
 Gehalt1
 <div class="body_info">
@@ -407,7 +407,7 @@ gehangen
 @@@LINK=gehangen1
 </>
 gehangen
-@@@LINK=gehangen1
+@@@LINK=gehangen2
 </>
 gehangen1
 <div class="body_info">
@@ -765,7 +765,7 @@ gehenlassen
 @@@LINK=gehenlassen1
 </>
 gehenlassen
-@@@LINK=gehenlassen1
+@@@LINK=gehenlassen2
 </>
 gehenlassen1
 <div class="body_info">
@@ -1086,12 +1086,10 @@ Gehre
 </div>
 </>
 Gehre
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017799"></a><div class="item_normal" id="id_00017799"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Geh<span class="kg_wake">･</span>re<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡéːrə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Geh<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡéːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">楔子<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">三角形（楔形）的东西<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">三角布<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">三角形地块<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（衣服的）下摆<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">捕鱼</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">yasu<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">森<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Gehre1
 </>
 gehre
-@@@LINK=Gehre
+@@@LINK=Gehre1
 </>
 Gehre1
 <div class="body_info">
@@ -1233,7 +1231,7 @@ gehört
 </>
 gehört
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017795"></a><div class="item_normal" id="id_00017795"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>hört<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəhǿːɐ̆t</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://gehoren" class="link">gehören</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017796"></a><div class="item_normal" id="id_00017796"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>hört<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəhǿːɐ̆t</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://horen" class="link">hören</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 gehörte
@@ -1962,7 +1960,7 @@ gekoren
 @@@LINK=gekoren1
 </>
 gekoren
-@@@LINK=gekoren1
+@@@LINK=gekoren2
 </>
 gekoren1
 <div class="body_info">
@@ -2084,7 +2082,7 @@ geladen
 @@@LINK=geladen1
 </>
 geladen
-@@@LINK=geladen1
+@@@LINK=geladen2
 </>
 geladen1
 <div class="body_info">
@@ -2176,7 +2174,7 @@ Gelass
 </div>
 </>
 gelass
-@@@LINK=Gelass
+@@@LINK=Gelaß
 </>
 gelassen
 <div class="body_info">
@@ -3050,7 +3048,7 @@ gell
 @@@LINK=gell1
 </>
 gell
-@@@LINK=gell1
+@@@LINK=gell2
 </>
 gell1
 <div class="body_info">

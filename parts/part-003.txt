@@ -851,10 +851,10 @@ anker
 @@@LINK=Anker1
 </>
 Anker
-@@@LINK=Anker1
+@@@LINK=Anker2
 </>
 anker
-@@@LINK=Anker1
+@@@LINK=Anker2
 </>
 Anker1
 <div class="body_info">
@@ -1135,7 +1135,7 @@ Anlass
 </div>
 </>
 anlass
-@@@LINK=Anlass
+@@@LINK=Anlaß
 </>
 anlassen
 <div class="body_info">
@@ -1879,7 +1879,7 @@ Anrede
 </div>
 </>
 anrede
-@@@LINK=Anrede
+@@@LINK=语法呼语
 </>
 anreden
 <div class="body_info">
@@ -1913,7 +1913,7 @@ anreihen
 @@@LINK=anreihen()2
 </>
 anreihen
-@@@LINK=anreihen()2
+@@@LINK=anreihen1
 </>
 anreihen()
 @@@LINK=anreihen()2
@@ -2302,7 +2302,7 @@ Anschluss
 </div>
 </>
 anschluss
-@@@LINK=Anschluss
+@@@LINK=Anschluß
 </>
 anschlussbahn
 @@@LINK=Anschlussbahn
@@ -2444,7 +2444,7 @@ anschwellen
 @@@LINK=anschwellen1
 </>
 anschwellen
-@@@LINK=anschwellen1
+@@@LINK=anschwellen2
 </>
 anschwellen1
 <div class="body_info">
@@ -4102,7 +4102,7 @@ Apfel
 </div>
 </>
 apfel
-@@@LINK=Apfel
+@@@LINK=Äpfel
 </>
 apfelbaum
 @@@LINK=Apfelbaum

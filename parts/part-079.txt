@@ -188,7 +188,7 @@ Schlichtungsausschuss
 </div>
 </>
 schlichtungsausschuss
-@@@LINK=Schlichtungsausschuss
+@@@LINK=Schlichtungsausschuß
 </>
 schlichtungsausschuß
 @@@LINK=Schlichtungsausschuß
@@ -378,7 +378,7 @@ schlingen
 @@@LINK=schlingen1
 </>
 schlingen
-@@@LINK=schlingen1
+@@@LINK=schlingen2
 </>
 schlingen1
 <div class="body_info">
@@ -531,7 +531,7 @@ Schlitzverschluss
 </div>
 </>
 schlitzverschluss
-@@@LINK=Schlitzverschluss
+@@@LINK=Schlitzverschluß
 </>
 schlitzverschluß
 @@@LINK=Schlitzverschluß
@@ -584,12 +584,10 @@ Schlosser
 </div>
 </>
 Schlosser
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041735"></a><div class="item_normal" id="id_00041735"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schlos<span class="kg_wake">･</span>ser</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃlɔ́sɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Schlosserin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">金属工<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">机械工<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schlösser
 </>
 schlosser
-@@@LINK=Schlosser
+@@@LINK=Schlösser
 </>
 schlosserei
 @@@LINK=Schlosserei
@@ -892,9 +890,7 @@ schlurfen
 </div>
 </>
 schlurfen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041778"></a><div class="item_normal" id="id_00041778"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">schlur<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211014.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃlᴜ́rf(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">足をひきずって歩く<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=schlürfen
 </>
 schluss
 @@@LINK=Schluss
@@ -905,7 +901,7 @@ Schluss
 </div>
 </>
 schluss
-@@@LINK=Schluss
+@@@LINK=Schluß
 </>
 schlussakt
 @@@LINK=Schlussakt
@@ -2154,10 +2150,10 @@ schmiere
 @@@LINK=Schmiere1
 </>
 Schmiere
-@@@LINK=Schmiere1
+@@@LINK=Schmiere2
 </>
 schmiere
-@@@LINK=Schmiere1
+@@@LINK=Schmiere2
 </>
 Schmiere1
 <div class="body_info">
@@ -2413,7 +2409,7 @@ schmorenlassen
 @@@LINK=schmorenlassen1
 </>
 schmorenlassen
-@@@LINK=schmorenlassen1
+@@@LINK=schmorenlassen2
 </>
 schmorenlassen1
 <div class="body_info">
@@ -2767,12 +2763,10 @@ Schnabel
 </div>
 </>
 Schnabel
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042002"></a><div class="item_normal" id="id_00042002"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Schna<span class="kg_wake">･</span>bel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060265.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃnáːb(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Schnäbel</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃnɛ́ːb(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">bill</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Schnäbelchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Schnäbelein</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Schnäblein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（鸟の）<span class="mj_em_gothicbold">くちばし</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00042002_Y001"></a><div class="mean_yoreiyaku" id="id_00042002_Y001"><span class="yorei_box"><span class="scope_yorei">ein langer <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">krummer</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">长い（曲がった）くちばし.</span></span></span></div><a name="00042002_Y002"></a><div class="mean_yoreiyaku" id="id_00042002_Y002"><span class="yorei_box"><span class="scope_yorei">mit dem <span class="kg_midasisoto">～</span> picken</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">くちばしでつつく.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（人间の）口<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00042002_Y003"></a><div class="mean_yoreiyaku" id="id_00042002_Y003"><span class="yorei_box"><span class="scope_yorei">den <span class="kg_midasisoto">～</span> halten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">黙っている, 秘密を漏らさない.</span></span></span></div><a name="00042002_Y004"></a><div class="mean_yoreiyaku" id="id_00042002_Y004"><span class="yorei_box"><span class="scope_yorei">Halt den <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">黙れ.</span></span></span></div><a name="00042002_Y005"></a><div class="mean_yoreiyaku" id="id_00042002_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> um den <span class="kg_midasisoto">～</span> gehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>にこびる（取り入る）.</span></span></span></div><a name="00042002_Y006"></a><div class="mean_yoreiyaku" id="id_00042002_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> den <span class="kg_midasisoto">～</span> verbrennen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">口を滑らせて失败する, 舌祸<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>を招く.</span></span></span></div><a name="00042002_Y007"></a><div class="mean_yoreiyaku" id="id_00042002_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">seinen</span> <span class="kg_midasisoto">～</span> an <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> wetzen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>の悪口を言う.</span></span></span></div><a name="00042002_Y008"></a><div class="mean_yoreiyaku" id="id_00042002_Y008"><span class="yorei_box"><span class="scope_yorei">Er redet, wie ihm der <span class="kg_midasisoto">～</span> gewachsen ist.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>彼はなんでも思ったままを（ずけずけと）しゃべる.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">くちばし状のもの<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（やかん・水差しなどの）注ぎ口<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（クラリネットなどの）マウスピース<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">海</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（古代・中世の船の）船首<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schnäbel
 </>
 schnabel
-@@@LINK=Schnabel
+@@@LINK=Schnäbel
 </>
 schnabelformig
 @@@LINK=schnabelförmig
@@ -2892,12 +2886,10 @@ Schnapper
 </div>
 </>
 Schnapper
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042020"></a><div class="item_normal" id="id_00042020"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schnap<span class="kg_wake">･</span>per</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃnápɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">ぱくっと食いつくこと<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ひとかみ<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（闭めるときの）ぱたんという音<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（ドアの锭の）ばねかんぬき<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="yakugo_box"><span class="mean_yakugo">はあはあ息をすること<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">あえぎ<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schnäpper
 </>
 schnapper
-@@@LINK=Schnapper
+@@@LINK=Schnäpper
 </>
 schnappmesser
 @@@LINK=Schnappmesser
@@ -2916,7 +2908,7 @@ Schnappschloss
 </div>
 </>
 schnappschloss
-@@@LINK=Schnappschloss
+@@@LINK=Schnappschloß
 </>
 schnappschloß
 @@@LINK=Schnappschloß
@@ -2935,7 +2927,7 @@ Schnappschuss
 </div>
 </>
 schnappschuss
-@@@LINK=Schnappschuss
+@@@LINK=Schnappschuß
 </>
 schnappschuß
 @@@LINK=Schnappschuß
@@ -3100,9 +3092,7 @@ schnauzen
 </div>
 </>
 schnauzen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042048"></a><div class="item_normal" id="id_00042048"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">schnau<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃn<span class="mj_tie">áu</span><span class="mj_tie">ts</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">がみがみ言う<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">大声でしかる<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">どなる<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=schnäuzen
 </>
 schnauzer
 @@@LINK=Schnauzer
@@ -3808,10 +3798,10 @@ schnellgericht
 @@@LINK=Schnellgericht1
 </>
 Schnellgericht
-@@@LINK=Schnellgericht1
+@@@LINK=Schnellgericht2
 </>
 schnellgericht
-@@@LINK=Schnellgericht1
+@@@LINK=Schnellgericht2
 </>
 Schnellgericht1
 <div class="body_info">
@@ -3848,7 +3838,7 @@ Schnellimbiss
 </div>
 </>
 schnellimbiss
-@@@LINK=Schnellimbiss
+@@@LINK=Schnellimbiß
 </>
 schnellimbiß
 @@@LINK=Schnellimbiß
@@ -3918,7 +3908,7 @@ Schnellschuss
 </div>
 </>
 schnellschuss
-@@@LINK=Schnellschuss
+@@@LINK=Schnellschuß
 </>
 schnellschuß
 @@@LINK=Schnellschuß

@@ -112,7 +112,7 @@ Redefluss
 </div>
 </>
 redefluss
-@@@LINK=Redefluss
+@@@LINK=Redefluß
 </>
 redefluß
 @@@LINK=Redefluß
@@ -492,7 +492,7 @@ Reflexivpronomen
 @@@LINK=语法反身代词
 </>
 reflexivpronomen
-@@@LINK=Reflexiv
+@@@LINK=语法反身代词
 </>
 Reflexiv, Reflexivpronomen
 @@@LINK=Reflexiv
@@ -639,7 +639,7 @@ ref．
 @@@LINK=Ref.
 </>
 ref．
-@@@LINK=Ref.
+@@@LINK=ref.
 </>
 Reg.
 <div class="body_info">
@@ -653,16 +653,16 @@ regal
 @@@LINK=Regal1
 </>
 Regal
-@@@LINK=Regal1
+@@@LINK=Regal2
 </>
 regal
-@@@LINK=Regal1
+@@@LINK=Regal2
 </>
 Regal
-@@@LINK=Regal1
+@@@LINK=Regal3
 </>
 regal
-@@@LINK=Regal1
+@@@LINK=Regal3
 </>
 Regal1
 <div class="body_info">
@@ -921,7 +921,7 @@ Regenguss
 </div>
 </>
 regenguss
-@@@LINK=Regenguss
+@@@LINK=Regenguß
 </>
 regenguß
 @@@LINK=Regenguß
@@ -1390,7 +1390,7 @@ Regress
 </div>
 </>
 regress
-@@@LINK=Regress
+@@@LINK=Regreß
 </>
 regression
 @@@LINK=Regression
@@ -1854,7 +1854,7 @@ Reif
 @@@LINK=Reif1
 </>
 Reif
-@@@LINK=Reif1
+@@@LINK=Reif2
 </>
 Reif1
 <div class="body_info">
@@ -1883,13 +1883,13 @@ Reifen
 </div>
 </>
 reifen
-@@@LINK=Reifen
+@@@LINK=reifen1
 </>
 reifen
-@@@LINK=Reifen
+@@@LINK=reifen2
 </>
 reifen
-@@@LINK=Reifen
+@@@LINK=reifen3
 </>
 reifen1
 <div class="body_info">
@@ -1998,7 +1998,7 @@ reihen
 @@@LINK=reihen()2
 </>
 reihen
-@@@LINK=reihen()2
+@@@LINK=reihen1
 </>
 reihen()
 @@@LINK=reihen()2
@@ -2093,7 +2093,7 @@ rein
 @@@LINK=rein1
 </>
 rein
-@@@LINK=rein1
+@@@LINK=rein2, 'rein
 </>
 rein-
 <div class="body_info">
@@ -2397,10 +2397,10 @@ reis
 @@@LINK=Reis1
 </>
 Reis
-@@@LINK=Reis1
+@@@LINK=Reis2
 </>
 reis
-@@@LINK=Reis1
+@@@LINK=Reis2
 </>
 Reis1
 <div class="body_info">
@@ -2589,7 +2589,7 @@ Reisepass
 </div>
 </>
 reisepass
-@@@LINK=Reisepass
+@@@LINK=Reisepaß
 </>
 reisepaß
 @@@LINK=Reisepaß
@@ -2708,7 +2708,7 @@ reissen
 @@@LINK=Reißen
 </>
 reissen
-@@@LINK=Reißen
+@@@LINK=reißen
 </>
 reissend
 @@@LINK=reißend
@@ -2741,7 +2741,7 @@ reissverschluss
 @@@LINK=Reißverschluss
 </>
 reissverschluss
-@@@LINK=Reißverschluss
+@@@LINK=Reißverschluß
 </>
 reisswolf
 @@@LINK=Reißwolf
@@ -3310,7 +3310,7 @@ Relativadverb
 </div>
 </>
 relativadverb
-@@@LINK=Relativadverb
+@@@LINK=语法关系副词
 </>
 relativieren
 <div class="body_info">
@@ -3372,7 +3372,7 @@ Relativpronomen
 </div>
 </>
 relativpronomen
-@@@LINK=Relativpronomen
+@@@LINK=语法关系代词
 </>
 relativsatz
 @@@LINK=Relativsatz
@@ -3383,7 +3383,7 @@ Relativsatz
 </div>
 </>
 relativsatz
-@@@LINK=Relativsatz
+@@@LINK=语法关系从句
 </>
 relaxen
 <div class="body_info">
@@ -3733,7 +3733,7 @@ Rennen
 </div>
 </>
 rennen
-@@@LINK=Rennen
+@@@LINK=rennen()
 </>
 rennen()
 <div class="body_info">

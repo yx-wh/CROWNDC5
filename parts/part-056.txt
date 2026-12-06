@@ -311,7 +311,7 @@ liegenlassen
 @@@LINK=liegenlassen1
 </>
 liegenlassen
-@@@LINK=liegenlassen1
+@@@LINK=liegenlassen2
 </>
 liegenlassen1
 <div class="body_info">
@@ -431,10 +431,10 @@ lift
 @@@LINK=Lift1
 </>
 Lift
-@@@LINK=Lift1
+@@@LINK=Lift2
 </>
 lift
-@@@LINK=Lift1
+@@@LINK=Lift2
 </>
 Lift1
 <div class="body_info">
@@ -800,7 +800,7 @@ linke
 @@@LINK=dieLinke
 </>
 linke
-@@@LINK=dieLinke
+@@@LINK=Linke
 </>
 Linke
 <div class="body_info">
@@ -831,7 +831,7 @@ linksaussen
 @@@LINK=Linksaußen
 </>
 linksaussen
-@@@LINK=Linksaußen
+@@@LINK=linksaußen
 </>
 Linksaußen
 <div class="body_info">
@@ -1122,10 +1122,10 @@ list
 @@@LINK=List1
 </>
 List
-@@@LINK=List1
+@@@LINK=List2
 </>
 list
-@@@LINK=List1
+@@@LINK=List2
 </>
 List1
 <div class="body_info">
@@ -1407,7 +1407,7 @@ lit．
 @@@LINK=Lit.
 </>
 lit．
-@@@LINK=Lit.
+@@@LINK=lit.
 </>
 live
 <div class="body_info">
@@ -1544,10 +1544,10 @@ lob
 @@@LINK=Lob1
 </>
 Lob
-@@@LINK=Lob1
+@@@LINK=Lob2
 </>
 lob
-@@@LINK=Lob1
+@@@LINK=Lob2
 </>
 Lob1
 <div class="body_info">
@@ -1728,12 +1728,10 @@ Locher
 </div>
 </>
 Locher
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029996"></a><div class="item_normal" id="id_00029996"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Lo<span class="kg_wake">･</span>cher</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">lɔ́xɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">打孔器<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">拳<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Locherin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">键录入员<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Löcher
 </>
 locher
-@@@LINK=Locher
+@@@LINK=Löcher
 </>
 locherig
 @@@LINK=löcherig
@@ -1803,10 +1801,10 @@ locke
 @@@LINK=Locke1
 </>
 Locke
-@@@LINK=Locke1
+@@@LINK=Locke2
 </>
 locke
-@@@LINK=Locke1
+@@@LINK=Locke2
 </>
 Locke1
 <div class="body_info">
@@ -1825,13 +1823,11 @@ locken
 </>
 locken
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030010"></a><div class="item_normal" id="id_00030010"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>lo<span class="kg_wake">･</span>cken<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1551.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lɔ́k(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">引诱过来</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（亲鸟（向雏鸟））呼唤<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030010_Y001"></a><div class="mean_yoreiyaku" id="id_00030010_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span></span><span class="kg_iikae_box_par">）</span></span> in eine Falle <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）诱入陷阱<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div><a name="00030010_Y002"></a><div class="mean_yoreiyaku" id="id_00030010_Y002"><span class="yorei_box"><span class="scope_yorei">Der Vogel ließ sich ins Netz <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鸟被诱进了网里。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（勾起）<span class="mj_em_gothicbold"></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030010_Y003"></a><div class="mean_yoreiyaku" id="id_00030010_Y003"><span class="yorei_box"><span class="scope_yorei">ein <span class="mj_em_ita">lockendes</span> Angebot</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">有吸引力的提议。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030011"></a><div class="item_normal" id="id_00030011"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">lo<span class="kg_wake">･</span>cken<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">lɔ́k(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（把头发）卷曲<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">locken</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（头发）卷曲<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
 </div>
 </>
 locken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030010"></a><div class="item_normal" id="id_00030010"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>lo<span class="kg_wake">･</span>cken<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1551.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lɔ́k(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">引诱过来</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（亲鸟（向雏鸟））呼唤<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030010_Y001"></a><div class="mean_yoreiyaku" id="id_00030010_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span></span><span class="kg_iikae_box_par">）</span></span> in eine Falle <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）诱入陷阱<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div><a name="00030010_Y002"></a><div class="mean_yoreiyaku" id="id_00030010_Y002"><span class="yorei_box"><span class="scope_yorei">Der Vogel ließ sich ins Netz <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鸟被诱进了网里。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（勾起）<span class="mj_em_gothicbold"></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030010_Y003"></a><div class="mean_yoreiyaku" id="id_00030010_Y003"><span class="yorei_box"><span class="scope_yorei">ein <span class="mj_em_ita">lockendes</span> Angebot</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">有吸引力的提议。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=löcken
 </>
 locken2
 @@@LINK=locken
@@ -2025,10 +2021,10 @@ Log
 </div>
 </>
 log
-@@@LINK=Log
+@@@LINK=log1
 </>
 log
-@@@LINK=Log
+@@@LINK=log2
 </>
 log1
 <div class="body_info">
@@ -2221,10 +2217,10 @@ lohe
 @@@LINK=Lohe1
 </>
 Lohe
-@@@LINK=Lohe1
+@@@LINK=Lohe2
 </>
 lohe
-@@@LINK=Lohe1
+@@@LINK=Lohe2
 </>
 Lohe1
 <div class="body_info">
@@ -2240,7 +2236,7 @@ lohen
 @@@LINK=lohen1
 </>
 lohen
-@@@LINK=lohen1
+@@@LINK=lohen2
 </>
 lohen1
 <div class="body_info">
@@ -2339,9 +2335,7 @@ lohnen
 </div>
 </>
 lohnen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030082"></a><div class="item_normal" id="id_00030082"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>loh<span class="kg_wake">･</span>nen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040777.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lóːnən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">有价值</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">得到回报<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">有用<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">划算<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030082_Y001"></a><div class="mean_yoreiyaku" id="id_00030082_Y001"><span class="yorei_box"><span class="scope_yorei">Der Film <span class="mj_em_ita">lohnt</span> <span class="mj_em_ita">sich</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那部电影值得一看。</span></span></span></div><a name="00030082_Y002"></a><div class="mean_yoreiyaku" id="id_00030082_Y002"><span class="yorei_box"><span class="scope_yorei">Die Anstrengung hat <span class="mj_em_ita">sich</span> <span class="mj_em_ita">gelohnt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">努力没白费。</span></span></span></div><a name="00030082_Y003"></a><div class="mean_yoreiyaku" id="id_00030082_Y003"><span class="yorei_box"><span class="scope_yorei">Es <span class="mj_em_ita">lohnt</span> <span class="mj_em_ita">sich</span>, darüber zu sprechen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">关于那件事，值得谈谈。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">lohnen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">有价值<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">有意义<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">有用<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">储<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>轻<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030082_Y004"></a><div class="mean_yoreiyaku" id="id_00030082_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Lohnt</span> das?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">做这种事有用吗？</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">lohnen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）还有价值<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030082_Y005"></a><div class="mean_yoreiyaku" id="id_00030082_Y005"><span class="yorei_box"><span class="scope_yorei">Das <span class="mj_em_ita">lohnt</span> die Mühe nicht.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那可不值得费这个劲。</span></span></span></div><a name="00030082_Y006"></a><div class="mean_yoreiyaku" id="id_00030082_Y006"><span class="yorei_box"><span class="scope_yorei">keine Reparatur mehr <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">现在已经没法修了。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）报答<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">应<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>答<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+@@@LINK=löhnen
 </>
 lohnend
 <div class="body_info">
@@ -2542,7 +2536,7 @@ Lokalsatz
 </div>
 </>
 lokalsatz
-@@@LINK=Lokalsatz
+@@@LINK=语法地点从句
 </>
 lokalseite
 @@@LINK=Lokalseite
@@ -2862,9 +2856,7 @@ losen
 </div>
 </>
 losen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030154"></a><div class="item_normal" id="id_00030154"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">lo<span class="kg_wake">･</span>sen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">lóː<span class="mj_em_ita">z</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka7" class="link">変化 7</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>um <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）由谁获取，通过抽签决定<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=lösen
 </>
 loser
 @@@LINK=Loser
@@ -3097,16 +3089,14 @@ losung
 </>
 Losung
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030196"></a><div class="item_normal" id="id_00030196"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Lo<span class="kg_wake">･</span>sung<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040788.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lóːzᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">password</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Parole</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">暗号</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">口号<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">符丁<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030196_Y001"></a><div class="mean_yoreiyaku" id="id_00030196_Y001"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span> fordern <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">nennen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请求符丁回应（念诵符丁）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">新教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">约束生活、每日诵读的《圣经》经文<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030197"></a><div class="item_normal" id="id_00030197"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Lo<span class="kg_wake">･</span>sung<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">lóːzᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">商</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（每日的）销售额<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 Losung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030196"></a><div class="item_normal" id="id_00030196"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Lo<span class="kg_wake">･</span>sung<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040788.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lóːzᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">password</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Parole</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">暗号</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">口号<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">符丁<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030196_Y001"></a><div class="mean_yoreiyaku" id="id_00030196_Y001"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span> fordern <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">nennen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请求符丁回应（念诵符丁）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">新教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">约束生活、每日诵读的《圣经》经文<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Lösung
 </>
 losung
-@@@LINK=Losung
+@@@LINK=Lösung
 </>
 Losung2
 @@@LINK=Losung
@@ -3152,9 +3142,7 @@ loten
 </div>
 </>
 loten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030204"></a><div class="item_normal" id="id_00030204"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">lo<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210147.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">lóːt(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">建</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）垂直度以下摆动作确定<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">海</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（用测铅测量<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［水深等］）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=löten
 </>
 lothringen
 @@@LINK=Lothringen

@@ -56,10 +56,10 @@ talk
 @@@LINK=Talk1
 </>
 Talk
-@@@LINK=Talk1
+@@@LINK=Talk2
 </>
 talk
-@@@LINK=Talk1
+@@@LINK=Talk2
 </>
 Talk1
 <div class="body_info">
@@ -1032,7 +1032,7 @@ Tartarus
 @@@LINK=Tartarus2
 </>
 tartarus
-@@@LINK=Tartaros
+@@@LINK=Tartarus2
 </>
 Tartarus2
 <div class="body_info">
@@ -1202,7 +1202,7 @@ tasschen
 @@@LINK=Tässchen
 </>
 tasschen
-@@@LINK=Tässchen
+@@@LINK=Täßchen
 </>
 tasse
 @@@LINK=Tasse
@@ -1305,12 +1305,10 @@ Tatar
 </div>
 </>
 Tatar
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047862"></a><div class="item_normal" id="id_00047862"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ta<span class="kg_wake">･</span>tar<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2402.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">tatáːr</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[s]</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ta<span class="kg_wake">･</span>tar<span class="kg_midasigo_gokosei">=</span>beef<span class="kg_wake">･</span>steak</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2403.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">tatáːrbiːfsteːk</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="kg_kana_gokosei"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">材料</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">鞑靼牛排<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Tatar1
 </>
 tatar
-@@@LINK=Tatar
+@@@LINK=Tatar1
 </>
 Tatar1
 <div class="body_info">
@@ -1532,10 +1530,10 @@ tattoo
 @@@LINK=Tattoo1
 </>
 Tattoo
-@@@LINK=Tattoo1
+@@@LINK=Tattoo2
 </>
 tattoo
-@@@LINK=Tattoo1
+@@@LINK=Tattoo2
 </>
 Tattoo1
 <div class="body_info">
@@ -1591,16 +1589,16 @@ tau
 @@@LINK=Tau1
 </>
 Tau
-@@@LINK=Tau1
+@@@LINK=Tau2
 </>
 tau
-@@@LINK=Tau1
+@@@LINK=Tau2
 </>
 Tau
-@@@LINK=Tau1
+@@@LINK=Tau3
 </>
 tau
-@@@LINK=Tau1
+@@@LINK=Tau3
 </>
 Tau1
 <div class="body_info">
@@ -1641,7 +1639,7 @@ taube
 </>
 Taube
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047908"></a><div class="item_normal" id="id_00047908"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Tau<span class="kg_wake">･</span>be</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00070040.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">t<span class="mj_tie">áu</span>bə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">pigeon</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Täubchen</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">鸟</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">鸽子</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">狩</span><span class="kg_senmon_box_par">〗</span></span>雌性巴托<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00047908_Y001"></a><div class="mean_yoreiyaku" id="id_00047908_Y001"><span class="yorei_box"><span class="scope_yorei">Die <span class="kg_midasisoto">～</span> girrt <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">gurrt</span><span class="kg_iikae_box_par">）</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鸽子咕咕叫。</span></span></span></div><a name="00047908_Y002"></a><div class="mean_yoreiyaku" id="id_00047908_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Tauben</span> züchten <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">halten</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">养鸽子。</span></span></span></div><a name="00047908_Y003"></a><div class="mean_yoreiyaku" id="id_00047908_Y003"><span class="yorei_box"><span class="scope_yorei">Die gebratenen <span class="mj_em_ita">Tauben</span> fliegen einem nicht ins Maul.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚语</span><span class="kg_senmon_box_par">〗</span></span>从棚里掉下来的团子<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>可不行啊<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>变成烤鸟的鸽子，可不会飞进嘴里来。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Falke</span></span>（在政策等方面）鸽派<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><div class="yoreiyaku_box"><a name="00047908_Y004"></a><div class="mean_yoreiyaku" id="id_00047908_Y004"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天</span><span class="kg_senmon_box_par">〗</span></span>是托座。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">亲爱的人（对女性的称呼）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">美丽的姑娘<span class="kg_yakugo_period">。</span></span></span><span class="hukugo_box"><span class="kg_hukugo_box">复合</span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Haus<span class="kg_wake">･</span>taube</span></span><span class="yakugo_box"><span class="mean_yakugo">家鸽<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Wild<span class="kg_wake">･</span>taube</span></span><span class="yakugo_box"><span class="mean_yakugo">诺巴托<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047909"></a><div class="item_normal" id="id_00047909"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tau<span class="kg_wake">･</span>b<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">t<span class="mj_tie">áu</span>bə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">听不见（距离远）的人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 taubenblau
@@ -1688,10 +1686,10 @@ Tauber
 @@@LINK=Tauber1
 </>
 tauber
-@@@LINK=dieTauber
+@@@LINK=Tauber1
 </>
 tauber
-@@@LINK=dieTauber
+@@@LINK=Täuber
 </>
 Tauber1
 <div class="body_info">
@@ -1846,10 +1844,10 @@ tauen
 @@@LINK=tauen1
 </>
 tauen
-@@@LINK=tauen1
+@@@LINK=tauen2
 </>
 tauen
-@@@LINK=tauen1
+@@@LINK=tauen3
 </>
 tauen1
 <div class="body_info">
@@ -2098,9 +2096,7 @@ tauschen
 </div>
 </>
 tauschen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00047972"></a><div class="item_normal" id="id_00047972"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>tau<span class="kg_wake">･</span>schen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00070049.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">t<span class="mj_tie">áu</span>ʃ(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka6" class="link">変化 6</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">exchange</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">交换</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00047972_Y001"></a><div class="mean_yoreiyaku" id="id_00047972_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> gegen <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>交换<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>。</span></span></span></div><a name="00047972_Y002"></a><div class="mean_yoreiyaku" id="id_00047972_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span></span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［与<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>］交换。</span></span></span></div><a name="00047972_Y003"></a><div class="mean_yoreiyaku" id="id_00047972_Y003"><span class="yorei_box"><span class="scope_yorei">Blicke <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">交换眼色。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00047972_Y004"></a><div class="mean_yoreiyaku" id="id_00047972_Y004"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>没有宾语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Wollen wir <span class="kg_midasisoto">～</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（座位什么的）要不要换一下？</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_2"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">tauschen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）相互交换<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span>（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>与）（地位、角色等）交换<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00047972_Y005"></a><div class="mean_yoreiyaku" id="id_00047972_Y005"><span class="yorei_box"><span class="scope_yorei">mit den Plätzen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">彼此交换座位。</span></span></span></div><a name="00047972_Y006"></a><div class="mean_yoreiyaku" id="id_00047972_Y006"><span class="yorei_box"><span class="scope_yorei">Ich möchte mit niemandem <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我不想把我现在的处境让给任何人。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=täuschen
 </>
 tauschend
 @@@LINK=täuschend
@@ -2475,12 +2471,10 @@ Tb
 </div>
 </>
 Tb
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048022"></a><div class="item_normal" id="id_00048022"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tb<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">teːbéː</span></span><span class="kg_hatuon_par">］</span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tbc</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">teːbeː<span class="mj_tie">ts</span>éː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">结核病<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">T</span>u<span class="mj_em_gothicbold">b</span>erkulose<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Tb1
 </>
 tb
-@@@LINK=Tb
+@@@LINK=Tb1
 </>
 Tb1
 <div class="body_info">
@@ -2700,7 +2694,7 @@ TEE
 </div>
 </>
 tee
-@@@LINK=TEE
+@@@LINK=Tee
 </>
 Tee
 <div class="body_info">
@@ -3311,7 +3305,7 @@ Telefonanschluss
 </div>
 </>
 telefonanschluss
-@@@LINK=Telefonanschluss
+@@@LINK=Telefonanschluß
 </>
 telefonanschluß
 @@@LINK=Telefonanschluß
@@ -3911,7 +3905,7 @@ Temperguss
 </div>
 </>
 temperguss
-@@@LINK=Temperguss
+@@@LINK=Temperguß
 </>
 temperguß
 @@@LINK=Temperguß

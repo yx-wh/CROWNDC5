@@ -1273,7 +1273,7 @@ ungesäumt
 </>
 ungesäumt
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051380"></a><div class="item_normal" id="id_00051380"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_midasigo_gokosei">=</span>ge<span class="kg_wake">･</span>säumt<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́nɡəz<span class="mj_tie">ɔy</span>mt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">服</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">没有边缘装饰的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051381"></a><div class="item_normal" id="id_00051381"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_midasigo_gokosei">=</span>ge<span class="kg_wake">･</span>säumt<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́nɡəz<span class="mj_tie">ɔy</span>mt</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无谓语用法<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">即刻的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">即刻的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 ungesüßt
@@ -1855,7 +1855,7 @@ Uni
 @@@LINK=Uni1
 </>
 Uni
-@@@LINK=Uni1
+@@@LINK=Uni2
 </>
 Uni1
 <div class="body_info">
@@ -3300,7 +3300,7 @@ unser
 @@@LINK=unser1
 </>
 unser
-@@@LINK=unser1
+@@@LINK=unser2
 </>
 unser1
 <div class="body_info">
@@ -4097,7 +4097,7 @@ unterfahren
 @@@LINK=unterfahren1
 </>
 unterfahren
-@@@LINK=unterfahren1
+@@@LINK=unterfahren2
 </>
 unterfahren1
 <div class="body_info">
@@ -4124,10 +4124,10 @@ Unterfangen
 </div>
 </>
 unterfangen
-@@@LINK=Unterfangen
+@@@LINK=unterfangen1
 </>
 unterfangen
-@@@LINK=Unterfangen
+@@@LINK=unterfangen2
 </>
 unterfangen1
 <div class="body_info">

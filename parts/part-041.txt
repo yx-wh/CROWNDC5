@@ -513,10 +513,10 @@ heroin
 @@@LINK=Heroin1
 </>
 Heroin
-@@@LINK=Heroin1
+@@@LINK=Heroin2
 </>
 heroin
-@@@LINK=Heroin1
+@@@LINK=Heroin2
 </>
 Heroin1
 <div class="body_info">
@@ -1283,7 +1283,7 @@ herunterbekommen
 @@@LINK=herunterbekommen1
 </>
 herunterbekommen
-@@@LINK=herunterbekommen1
+@@@LINK=herunterbekommen2
 </>
 herunterbekommen1
 <div class="body_info">
@@ -2356,10 +2356,10 @@ hesse
 @@@LINK=Hesse1
 </>
 Hesse
-@@@LINK=Hesse1
+@@@LINK=Hesse2
 </>
 hesse
-@@@LINK=Hesse1
+@@@LINK=Hesse2
 </>
 Hesse1
 <div class="body_info">
@@ -2592,7 +2592,7 @@ Heuer
 @@@LINK=Heuer1
 </>
 Heuer
-@@@LINK=Heuer1
+@@@LINK=Heuer2
 </>
 Heuer1
 <div class="body_info">
@@ -2816,7 +2816,7 @@ Hexenprozess
 </div>
 </>
 hexenprozess
-@@@LINK=Hexenprozess
+@@@LINK=Hexenprozeß
 </>
 hexenprozeß
 @@@LINK=Hexenprozeß
@@ -2843,7 +2843,7 @@ Hexenschuss
 </div>
 </>
 hexenschuss
-@@@LINK=Hexenschuss
+@@@LINK=Hexenschuß
 </>
 hexenschuß
 @@@LINK=Hexenschuß
@@ -2920,7 +2920,7 @@ hg．
 @@@LINK=Hg.
 </>
 hg．
-@@@LINK=Hg.
+@@@LINK=hg.
 </>
 h, H
 @@@LINK=h
@@ -3497,7 +3497,7 @@ Hilfsverb
 </div>
 </>
 hilfsverb
-@@@LINK=Hilfsverb
+@@@LINK=语法助动词
 </>
 Hilfsverb des Futurs
 @@@LINK=语法将来时助动词
@@ -4232,7 +4232,7 @@ hinbekommen
 @@@LINK=hinbekommen1
 </>
 hinbekommen
-@@@LINK=hinbekommen1
+@@@LINK=hinbekommen2
 </>
 hinbekommen1
 <div class="body_info">

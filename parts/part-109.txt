@@ -75,7 +75,7 @@ wöge
 </>
 wöge
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00057607"></a><div class="item_normal" id="id_00057607"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">wö<span class="kg_wake">･</span>ge<span class="kg_hw_hnum">1</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">二虚</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://wagen()" class="link">wägen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00057608"></a><div class="item_normal" id="id_00057608"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">wö<span class="kg_wake">･</span>ge<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">二虚</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://wiegen1" class="link">wiegen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 wölben
@@ -523,7 +523,7 @@ X
 </div>
 </>
 x
-@@@LINK=X
+@@@LINK=x, X
 </>
 x-achse
 @@@LINK=x-Achse
@@ -802,7 +802,7 @@ Y
 </div>
 </>
 y
-@@@LINK=Y
+@@@LINK=y, Y
 </>
 y.
 <div class="body_info">
@@ -1201,9 +1201,7 @@ zahlbar
 </div>
 </>
 zahlbar
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058182"></a><div class="item_normal" id="id_00058182"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zahl<span class="kg_midasigo_gokosei">=</span>bar</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212165.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>baːr</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">商</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（指定支付方式及时间）应当支付的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058182_Y001"></a><div class="mean_yoreiyaku" id="id_00058182_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> an den Überbringer</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">由持参人支付的。</span></span></span></div><a name="00058182_Y002"></a><div class="mean_yoreiyaku" id="id_00058182_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> in drei Monatsraten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">3个月分期付款的。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=zählbar
 </>
 zahlbrett
 @@@LINK=Zahlbrett
@@ -1214,12 +1212,10 @@ Zahlbrett
 </div>
 </>
 Zahlbrett
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058184"></a><div class="item_normal" id="id_00058184"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Zahl<span class="kg_midasigo_gokosei">=</span>brett</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>áːlbrɛt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>er</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（在餐厅等处，顾客放钱用的托盘<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Zählbrett
 </>
 zahlbrett
-@@@LINK=Zahlbrett
+@@@LINK=Zählbrett
 </>
 zahlebig
 @@@LINK=zählebig
@@ -1230,9 +1226,7 @@ zahlen
 </div>
 </>
 zahlen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058187"></a><div class="item_normal" id="id_00058187"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>zah<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080403.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>áːlən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">pay</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">bezahlen</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（费用、债务等）<span class="mj_em_gothicbold">支付</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">支付。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://bezahlen" class="link">bezahlen<span class="kg_logo_sanko">参考</span></a></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058187_Y001"></a><div class="mean_yoreiyaku" id="id_00058187_Y001"><span class="yorei_box"><span class="scope_yorei">die Gebühren <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">支付费用（手续费）。</span></span></span></div><a name="00058187_Y002"></a><div class="mean_yoreiyaku" id="id_00058187_Y002"><span class="yorei_box"><span class="scope_yorei">100 Euro für <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>支付100欧元。</span></span></span></div><a name="00058187_Y003"></a><div class="mean_yoreiyaku" id="id_00058187_Y003"><span class="yorei_box"><span class="scope_yorei">Löhne <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">支付工资。</span></span></span></div><a name="00058187_Y004"></a><div class="mean_yoreiyaku" id="id_00058187_Y004"><span class="yorei_box"><span class="scope_yorei">eine Strafe von 10 Euro <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">支付10欧元的罚款。</span></span></span></div><a name="00058187_Y005"></a><div class="mean_yoreiyaku" id="id_00058187_Y005"><span class="yorei_box"><span class="scope_yorei">einen Betrag <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">in</span><span class="kg_shoryaku_box_par">］</span></span> bar <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">in Raten</span><span class="kg_iikae_sep">/</span><span class="mj_iikae">mit einem Scheck</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">以现金（分期付款<span class="kg_slash_sep">/</span>支票）支付金额。</span></span></span></div><a name="00058187_Y006"></a><div class="mean_yoreiyaku" id="id_00058187_Y006"><span class="yorei_box"><span class="scope_yorei">Was <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Wie viel</span><span class="kg_iikae_box_par">）</span></span> habe ich zu <span class="kg_midasisoto">～</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">得付多少钱呢？</span></span></span></div><a name="00058187_Y007"></a><div class="mean_yoreiyaku" id="id_00058187_Y007"><span class="yorei_box"><span class="scope_yorei">Dafür hat er einen hohen Preis <span class="kg_midasisoto">～</span> müssen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>比<span class="kg_hosokusetumei_par">｠</span></span>那对他来说代价不菲。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">支付（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）价款<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058187_Y008"></a><div class="mean_yoreiyaku" id="id_00058187_Y008"><span class="yorei_box"><span class="scope_yorei">das Taxi <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">eine Reparatur</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>支付出租车费（修理费）。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_3"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">zahlen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">支付</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058187_Y009"></a><div class="mean_yoreiyaku" id="id_00058187_Y009"><span class="yorei_box"><span class="scope_yorei">Herr Ober, <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">bitte</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">ich möchte <span class="kg_midasisoto">～</span></span><span class="kg_iikae_box_par">）</span></span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">服务员，麻烦结一下账。</span></span></span></div><a name="00058187_Y010"></a><div class="mean_yoreiyaku" id="id_00058187_Y010"><span class="yorei_box"><span class="scope_yorei">Er <span class="mj_em_ita">zahlt</span> immer pünktlich.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他总是（按照约定的日期）按时付清。</span></span></span></div><a name="00058187_Y011"></a><div class="mean_yoreiyaku" id="id_00058187_Y011"><span class="yorei_box"><span class="scope_yorei">Die Firma <span class="mj_em_ita">zahlt</span> miserabel.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那家公司的工资糟透了。</span></span></span></div><a name="00058187_Y012"></a><div class="mean_yoreiyaku" id="id_00058187_Y012"><span class="yorei_box"><span class="scope_yorei">Ich <span class="mj_em_ita">zahle</span> immer noch an meinem Auto.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我到现在还在还车贷。</span></span></span></div><a name="00058187_Y013"></a><div class="mean_yoreiyaku" id="id_00058187_Y013"><span class="yorei_box"><span class="scope_yorei">Für seinen Leichtsinn musste er mit einem gebrochenen Bein <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">由于自己轻率，他落得一条腿骨折的下场。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=zählen
 </>
 zahlencode
 @@@LINK=Zahlencode
@@ -1327,7 +1321,7 @@ Zahlenschloss
 </div>
 </>
 zahlenschloss
-@@@LINK=Zahlenschloss
+@@@LINK=Zahlenschloß
 </>
 zahlenschloß
 @@@LINK=Zahlenschloß
@@ -1381,12 +1375,10 @@ Zahler
 </div>
 </>
 Zahler
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058204"></a><div class="item_normal" id="id_00058204"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Zah<span class="kg_wake">･</span>ler</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>áːlɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Zahlerin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">付款人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Zähler
 </>
 zahler
-@@@LINK=Zahler
+@@@LINK=Zähler
 </>
 zahlgrenze
 @@@LINK=Zahlgrenze
@@ -1466,12 +1458,10 @@ Zahlung
 </div>
 </>
 Zahlung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058216"></a><div class="item_normal" id="id_00058216"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Zah<span class="kg_wake">･</span>lung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080406.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>áːlᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">payment</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">支付</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">支付金额<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058216_Y001"></a><div class="mean_yoreiyaku" id="id_00058216_Y001"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span> in Monatsraten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">按月付款。</span></span></span></div><a name="00058216_Y002"></a><div class="mean_yoreiyaku" id="id_00058216_Y002"><span class="yorei_box"><span class="scope_yorei">an <span class="kg_midasisoto">～</span><span class="mj_em_ita">s</span> statt</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">商</span><span class="kg_senmon_box_par">〗</span></span>代替付款。</span></span></span></div><a name="00058216_Y003"></a><div class="mean_yoreiyaku" id="id_00058216_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> in <span class="kg_midasisoto">～</span> geben <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">nehmen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>拿去折价换购（折价换购）。</span></span></span></div><a name="00058216_Y004"></a><div class="mean_yoreiyaku" id="id_00058216_Y004"><span class="yorei_box"><span class="scope_yorei">Die <span class="kg_midasisoto">～</span> erfolgte in Euro.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">付款是用欧元进行的。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Zählung
 </>
 zahlung
-@@@LINK=Zahlung
+@@@LINK=Zählung
 </>
 zahlungsanweisung
 @@@LINK=Zahlungsanweisung
@@ -1614,7 +1604,7 @@ Zahlwort
 </div>
 </>
 zahlwort
-@@@LINK=Zahlwort
+@@@LINK=语法数词
 </>
 zahlzeichen
 @@@LINK=Zahlzeichen
@@ -1732,9 +1722,7 @@ zahnen
 </div>
 </>
 zahnen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058253"></a><div class="item_normal" id="id_00058253"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zah<span class="kg_wake">･</span>nen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>áːnən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">牙齿（乳牙）长出来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00058253_Y001"></a><div class="mean_yoreiyaku" id="id_00058253_Y001"><span class="yorei_box"><span class="scope_yorei">Das Baby <span class="mj_em_ita">zahnt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">宝宝长牙了。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=zähnen
 </>
 zahnersatz
 @@@LINK=Zahnersatz
@@ -2140,12 +2128,10 @@ Zankerei
 </div>
 </>
 Zankerei
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00058302"></a><div class="item_normal" id="id_00058302"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Zan<span class="kg_wake">･</span>ke<span class="kg_wake">･</span>rei</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>aŋkər<span class="mj_tie">ái</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>多个罕见<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（没完没了的）口角<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">争吵<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Zänkerei
 </>
 zankerei
-@@@LINK=Zankerei
+@@@LINK=Zänkerei
 </>
 zankisch
 @@@LINK=zänkisch
@@ -3191,7 +3177,7 @@ Zeichensetzung
 </div>
 </>
 zeichensetzung
-@@@LINK=Zeichensetzung
+@@@LINK=语法标点法
 </>
 zeichensprache
 @@@LINK=Zeichensprache
@@ -3499,7 +3485,7 @@ Zeitenfolge
 </div>
 </>
 zeitenfolge
-@@@LINK=Zeitenfolge
+@@@LINK=语法时态呼应
 </>
 zeitenwende
 @@@LINK=Zeitenwende
@@ -3686,10 +3672,10 @@ zeitlang
 @@@LINK=Zeitlang1
 </>
 Zeitlang
-@@@LINK=Zeitlang1
+@@@LINK=Zeitlang2
 </>
 zeitlang
-@@@LINK=Zeitlang1
+@@@LINK=Zeitlang2
 </>
 Zeitlang1
 <div class="body_info">

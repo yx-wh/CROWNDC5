@@ -357,7 +357,7 @@ widerfahren
 @@@LINK=widerfahren1
 </>
 widerfahren
-@@@LINK=widerfahren1
+@@@LINK=widerfahren2
 </>
 widerfahren1
 <div class="body_info">
@@ -476,7 +476,7 @@ widerraten
 @@@LINK=widerraten1
 </>
 widerraten
-@@@LINK=widerraten1
+@@@LINK=widerraten2
 </>
 widerraten1
 <div class="body_info">
@@ -544,7 +544,7 @@ widerrufen
 @@@LINK=widerrufen1
 </>
 widerrufen
-@@@LINK=widerrufen1
+@@@LINK=widerrufen2
 </>
 widerrufen1
 <div class="body_info">
@@ -978,7 +978,7 @@ wiederbekommen
 @@@LINK=wiederbekommen1
 </>
 wiederbekommen
-@@@LINK=wiederbekommen1
+@@@LINK=wiederbekommen2
 </>
 wiederbekommen1
 <div class="body_info">
@@ -1175,7 +1175,7 @@ wiederholen
 @@@LINK=wiederholen1
 </>
 wiederholen
-@@@LINK=wiederholen1
+@@@LINK=wiederholen2
 </>
 wiederholen1
 <div class="body_info">
@@ -1437,7 +1437,7 @@ wiegen
 @@@LINK=wiegen1
 </>
 wiegen
-@@@LINK=wiegen1
+@@@LINK=wiegen2
 </>
 wiegen1
 <div class="body_info">
@@ -2270,7 +2270,7 @@ winden
 @@@LINK=winden1
 </>
 winden
-@@@LINK=winden1
+@@@LINK=winden2
 </>
 winden1
 <div class="body_info">
@@ -2884,7 +2884,7 @@ Winterschlussverkauf
 </div>
 </>
 winterschlussverkauf
-@@@LINK=Winterschlussverkauf
+@@@LINK=Winterschlußverkauf
 </>
 winterschlußverkauf
 @@@LINK=Winterschlußverkauf
@@ -3872,7 +3872,7 @@ wissbegierde
 @@@LINK=Wissbegier
 </>
 wissbegierde
-@@@LINK=Wissbegier
+@@@LINK=Wißbegierde
 </>
 wissbegierig
 <div class="body_info">

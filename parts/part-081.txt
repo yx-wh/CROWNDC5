@@ -56,10 +56,10 @@ schupo
 @@@LINK=Schupo1
 </>
 Schupo
-@@@LINK=Schupo1
+@@@LINK=Schupo2
 </>
 schupo
-@@@LINK=Schupo1
+@@@LINK=Schupo2
 </>
 Schupo1
 <div class="body_info">
@@ -219,7 +219,7 @@ Schuss
 </div>
 </>
 schuss
-@@@LINK=Schuss
+@@@LINK=Schuß
 </>
 schussbereich
 @@@LINK=Schussbereich
@@ -253,16 +253,14 @@ schussel
 </>
 Schussel
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042738"></a><div class="item_normal" id="id_00042738"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schus<span class="kg_wake">･</span>sel<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃᴜ́s(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>軽蔑的に<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">そそっかしい男<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042739"></a><div class="item_normal" id="id_00042739"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schus<span class="kg_wake">･</span>sel<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃᴜ́s(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">そそっかしい女<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 Schussel
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042738"></a><div class="item_normal" id="id_00042738"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schus<span class="kg_wake">･</span>sel<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃᴜ́s(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>軽蔑的に<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">そそっかしい男<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schüssel
 </>
 schussel
-@@@LINK=Schussel
+@@@LINK=Schüssel
 </>
 Schussel2
 @@@LINK=Schussel
@@ -919,10 +917,10 @@ schwabe
 @@@LINK=Schwabe1
 </>
 Schwabe
-@@@LINK=Schwabe1
+@@@LINK=Schwabe2
 </>
 schwabe
-@@@LINK=Schwabe1
+@@@LINK=Schwabe2
 </>
 Schwabe1
 <div class="body_info">
@@ -1109,7 +1107,7 @@ Schwaden
 @@@LINK=Schwaden2
 </>
 schwaden
-@@@LINK=Schwade
+@@@LINK=Schwaden2
 </>
 Schwaden2
 <div class="body_info">
@@ -1149,12 +1147,10 @@ Schwager
 </div>
 </>
 Schwager
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042859"></a><div class="item_normal" id="id_00042859"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Schwa<span class="kg_wake">･</span>ger</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060334.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃváːɡɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Schwäger</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvɛ́ːɡɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">brother-in-law</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Schwägerin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">义兄（弟）</span>（姉妹の夫, または配偶者の兄弟）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（昔, 呼びかけとして）邮便马车の御者<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schwäger
 </>
 schwager
-@@@LINK=Schwager
+@@@LINK=Schwäger
 </>
 Schwagerin
 @@@LINK=Schwägerin
@@ -1526,12 +1522,10 @@ Schwarze
 </div>
 </>
 Schwarze
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042922"></a><div class="item_normal" id="id_00042922"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schwar<span class="kg_wake">･</span>z<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvár<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><span class="kg_daigogi">Ⅰ</span><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词変化: <span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">黒人<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">髪の黒い人<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">カトリック政党の党员（支持者）<span class="kg_yakugo_period">.</span></span></span></div></div><div class="mean_daigogi"><span class="kg_daigogi">Ⅱ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词変化: <span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>奥地利<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">ブラックコーヒー<span class="kg_yakugo_period">.</span></span></span></div></div><div class="mean_daigogi"><span class="kg_daigogi">Ⅲ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词変化: <span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅱ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">黒いもの<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（特に标的の中央の）黒点<span class="kg_yakugo_period">。</span></span></span><div class="group_seiku"><a name="00042922_S001"></a><div class="item_sub_seiku" id="id_00042922_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">ins Schwarze treffen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span> 黒点に命中する（させる）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span> 図星を指す<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">核心（急所）を突く<span class="kg_yakugo_period">.</span></span></span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Schwärze
 </>
 schwarze
-@@@LINK=Schwarze
+@@@LINK=Schwärze
 </>
 schwarzen
 @@@LINK=schwärzen
@@ -1865,9 +1859,7 @@ schwatzen
 </div>
 </>
 schwatzen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042964"></a><div class="item_normal" id="id_00042964"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>schwat<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060344.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvá<span class="mj_tie">ts</span>(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（楽しく）<span class="mj_em_gothicbold">おしゃべりをする</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">雑谈をする<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00042964_Y001"></a><div class="mean_yoreiyaku" id="id_00042964_Y001"><span class="yorei_box"><span class="scope_yorei">mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>とおしゃべりをする.</span></span></span></div><a name="00042964_Y002"></a><div class="mean_yoreiyaku" id="id_00042964_Y002"><span class="yorei_box"><span class="scope_yorei">von <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>のうわさ话をする.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">くだらないことをしゃべる<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（授业中に）私语する<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">秘密を漏らす<span class="kg_yakugo_period">.</span></span></span></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">schwatzen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（くだらないことを）しゃべる<span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
-</div>
+@@@LINK=schwätzen
 </>
 Schwatzer
 @@@LINK=Schwätzer
@@ -3599,9 +3591,7 @@ schwul
 </div>
 </>
 schwul
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00043196"></a><div class="item_normal" id="id_00043196"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">schwul</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211114.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvuːl</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（男性について）ホモセクシュアルの<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（行动・感覚などが）ホモっぽい<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ホモ的な<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>付加语として<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">ホモのための<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ホモ専用の<span class="kg_yakugo_period">.</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">レズビアンの<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>schwül<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=schwül
 </>
 schwule
 @@@LINK=Schwule
@@ -3612,12 +3602,10 @@ Schwule
 </div>
 </>
 Schwule
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00043198"></a><div class="item_normal" id="id_00043198"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schwu<span class="kg_wake">･</span>l<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvúːlə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词変化: <span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>女性形まれ<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">同性爱者<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ホモセクシュアル<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Schwüle
 </>
 schwule
-@@@LINK=Schwule
+@@@LINK=Schwüle
 </>
 schwulst
 @@@LINK=Schwulst
@@ -3633,9 +3621,7 @@ schwulstig
 </div>
 </>
 schwulstig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00043201"></a><div class="item_normal" id="id_00043201"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">schwuls<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃvᴜ́lstɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（颜などが）むくんだ<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">肿<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>れぼったい<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=schwülstig
 </>
 schwummerig
 @@@LINK=schwummerig, schwummrig

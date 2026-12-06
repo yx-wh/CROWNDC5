@@ -1091,7 +1091,7 @@ Warnschuss
 </div>
 </>
 warnschuss
-@@@LINK=Warnschuss
+@@@LINK=Warnschuß
 </>
 warnschuß
 @@@LINK=Warnschuß
@@ -2058,9 +2058,7 @@ wassern
 </div>
 </>
 wassern
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00056197"></a><div class="item_normal" id="id_00056197"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">was<span class="kg_wake">･</span>sern</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">vásɐn</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka10" class="link">変化 10</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h<span class="kg_sihai_comma">,</span></span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（飞机等）着水<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=wässern
 </>
 wassernot
 @@@LINK=Wassernot
@@ -2153,7 +2151,7 @@ Wasserschloss
 </div>
 </>
 wasserschloss
-@@@LINK=Wasserschloss
+@@@LINK=Wasserschloß
 </>
 wasserschloß
 @@@LINK=Wasserschloß
@@ -2430,10 +2428,10 @@ watt
 @@@LINK=Watt1
 </>
 Watt
-@@@LINK=Watt1
+@@@LINK=Watt2
 </>
 watt
-@@@LINK=Watt1
+@@@LINK=Watt2
 </>
 Watt1
 <div class="body_info">
@@ -2569,16 +2567,16 @@ weber
 @@@LINK=Weber1
 </>
 Weber
-@@@LINK=Weber1
+@@@LINK=Weber2
 </>
 weber
-@@@LINK=Weber1
+@@@LINK=Weber2
 </>
 Weber
-@@@LINK=Weber1
+@@@LINK=Weber3
 </>
 weber
-@@@LINK=Weber1
+@@@LINK=Weber3
 </>
 Weber1
 <div class="body_info">
@@ -2985,7 +2983,7 @@ wegbekommen
 @@@LINK=wegbekommen1
 </>
 wegbekommen
-@@@LINK=wegbekommen1
+@@@LINK=wegbekommen2
 </>
 wegbekommen1
 <div class="body_info">
@@ -3527,7 +3525,7 @@ Wehe
 @@@LINK=Wehe1
 </>
 Wehe
-@@@LINK=Wehe1
+@@@LINK=Wehe2
 </>
 Wehe1
 <div class="body_info">
@@ -3598,10 +3596,10 @@ wehr
 @@@LINK=Wehr1
 </>
 Wehr
-@@@LINK=Wehr1
+@@@LINK=Wehr2
 </>
 wehr
-@@@LINK=Wehr1
+@@@LINK=Wehr2
 </>
 Wehr1
 <div class="body_info">
@@ -3836,10 +3834,10 @@ weiche
 @@@LINK=Weiche1
 </>
 Weiche
-@@@LINK=Weiche1
+@@@LINK=Weiche2
 </>
 weiche
-@@@LINK=Weiche1
+@@@LINK=Weiche2
 </>
 Weiche1
 <div class="body_info">
@@ -3863,7 +3861,7 @@ weichen
 @@@LINK=weichen1
 </>
 weichen
-@@@LINK=weichen1
+@@@LINK=weichen2
 </>
 weichen1
 <div class="body_info">
@@ -3997,10 +3995,10 @@ weide
 @@@LINK=Weide1
 </>
 Weide
-@@@LINK=Weide1
+@@@LINK=Weide2
 </>
 weide
-@@@LINK=Weide1
+@@@LINK=Weide2
 </>
 Weide1
 <div class="body_info">

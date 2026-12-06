@@ -357,7 +357,7 @@ Semikolon
 </div>
 </>
 semikolon
-@@@LINK=Semikolon
+@@@LINK=语法分号
 </>
 seminar
 @@@LINK=Seminar
@@ -804,7 +804,7 @@ Senne
 @@@LINK=Senne2
 </>
 senne
-@@@LINK=Senn
+@@@LINK=Senne2
 </>
 Senne2
 <div class="body_info">
@@ -1187,10 +1187,10 @@ sequester
 @@@LINK=Sequester1
 </>
 Sequester
-@@@LINK=Sequester1
+@@@LINK=Sequester2
 </>
 sequester
-@@@LINK=Sequester1
+@@@LINK=Sequester2
 </>
 Sequester1
 <div class="body_info">
@@ -1432,10 +1432,10 @@ service
 @@@LINK=Service1
 </>
 Service
-@@@LINK=Service1
+@@@LINK=Service2
 </>
 service
-@@@LINK=Service1
+@@@LINK=Service2
 </>
 Service1
 <div class="body_info">
@@ -2052,7 +2052,7 @@ Showbusiness
 </div>
 </>
 showbusiness
-@@@LINK=Showbusiness
+@@@LINK=Showbusineß
 </>
 showbusineß
 @@@LINK=Showbusineß
@@ -2304,7 +2304,7 @@ Sicherheitsschloss
 </div>
 </>
 sicherheitsschloss
-@@@LINK=Sicherheitsschloss
+@@@LINK=Sicherheitsschloß
 </>
 sicherheitsschloß
 @@@LINK=Sicherheitsschloß
@@ -2468,22 +2468,22 @@ sie
 @@@LINK=Sie1
 </>
 sie
-@@@LINK=Sie1
+@@@LINK=sie1
 </>
 Sie
-@@@LINK=Sie1
+@@@LINK=Sie2
 </>
 sie
-@@@LINK=Sie1
+@@@LINK=Sie2
 </>
 sie
-@@@LINK=Sie1
+@@@LINK=sie2
 </>
 Sie
-@@@LINK=Sie1
+@@@LINK=Sie3
 </>
 sie
-@@@LINK=Sie1
+@@@LINK=Sie3
 </>
 Sie1
 <div class="body_info">
@@ -2535,10 +2535,10 @@ Sieben
 </div>
 </>
 sieben
-@@@LINK=Sieben
+@@@LINK=sieben1
 </>
 sieben
-@@@LINK=Sieben
+@@@LINK=sieben2
 </>
 sieben1
 <div class="body_info">
@@ -3221,7 +3221,7 @@ Silbe
 </div>
 </>
 silbe
-@@@LINK=Silbe
+@@@LINK=语法音节
 </>
 silbenmass
 @@@LINK=Silbenmaß
@@ -3254,7 +3254,7 @@ Silbentrennung
 </div>
 </>
 silbentrennung
-@@@LINK=Silbentrennung
+@@@LINK=语法音节划分法
 </>
 silber
 @@@LINK=Silber
@@ -3940,16 +3940,16 @@ single
 @@@LINK=Single1
 </>
 Single
-@@@LINK=Single1
+@@@LINK=Single2
 </>
 single
-@@@LINK=Single1
+@@@LINK=Single2
 </>
 Single
-@@@LINK=Single1
+@@@LINK=Single3
 </>
 single
-@@@LINK=Single1
+@@@LINK=Single3
 </>
 Single1
 <div class="body_info">
@@ -4007,7 +4007,7 @@ Singularetantum
 </div>
 </>
 singularetantum
-@@@LINK=Singularetantum
+@@@LINK=语法单数名词
 </>
 singularisch
 <div class="body_info">

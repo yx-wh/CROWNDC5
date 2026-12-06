@@ -272,16 +272,16 @@ Flexion
 </div>
 </>
 flexion
-@@@LINK=Flexion
+@@@LINK=语法屈折
 </>
 flexion
-@@@LINK=Flexion
+@@@LINK=语法词形变化
 </>
 flicht
 @@@LINK=er flicht1
 </>
 flicht
-@@@LINK=er flicht1
+@@@LINK=flicht2
 </>
 flicht2
 <div class="body_info">
@@ -804,10 +804,10 @@ flor
 @@@LINK=Flor1
 </>
 Flor
-@@@LINK=Flor1
+@@@LINK=Flor2
 </>
 flor
-@@@LINK=Flor1
+@@@LINK=Flor2
 </>
 Flor1
 <div class="body_info">
@@ -826,10 +826,10 @@ flora
 @@@LINK=Flora1
 </>
 Flora
-@@@LINK=Flora1
+@@@LINK=Flora2
 </>
 flora
-@@@LINK=Flora1
+@@@LINK=Flora2
 </>
 Flora1
 <div class="body_info">
@@ -1071,10 +1071,10 @@ flucht
 @@@LINK=Flucht1
 </>
 Flucht
-@@@LINK=Flucht1
+@@@LINK=Flucht2
 </>
 flucht
-@@@LINK=Flucht1
+@@@LINK=Flucht2
 </>
 Flucht1
 <div class="body_info">
@@ -1698,10 +1698,10 @@ flur
 @@@LINK=Flur1
 </>
 Flur
-@@@LINK=Flur1
+@@@LINK=Flur2
 </>
 flur
-@@@LINK=Flur1
+@@@LINK=Flur2
 </>
 Flur1
 <div class="body_info">
@@ -1738,7 +1738,7 @@ Fluss
 </div>
 </>
 fluss
-@@@LINK=Fluss
+@@@LINK=Fluß
 </>
 flussabwarts
 @@@LINK=flussabwärts
@@ -1779,7 +1779,7 @@ flusschen
 @@@LINK=Flüsschen
 </>
 flusschen
-@@@LINK=Flüsschen
+@@@LINK=Flüßchen
 </>
 flussdiagramm
 @@@LINK=Flussdiagramm
@@ -2575,12 +2575,10 @@ Fon
 </div>
 </>
 Fon
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015970"></a><div class="item_normal" id="id_00015970"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Fon</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">foːn</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://Phon" class="link">Phon</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Fön
 </>
 fon
-@@@LINK=Fon
+@@@LINK=Fön
 </>
 fond
 @@@LINK=Fond
@@ -2671,12 +2669,10 @@ Fontane
 </div>
 </>
 Fontane
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015983"></a><div class="item_normal" id="id_00015983"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Fon<span class="kg_wake">･</span>ta<span class="kg_wake">･</span>ne</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔntáːnə</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>人名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">丰塔内（特奥多尔～，1819—1898，德国作家）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Fontäne
 </>
 fontane
-@@@LINK=Fontane
+@@@LINK=Fontäne
 </>
 Fontäne
 <div class="body_info">
@@ -2745,9 +2741,7 @@ fordern
 </div>
 </>
 fordern
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015995"></a><div class="item_normal" id="id_00015995"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>for<span class="kg_wake">･</span>dern</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030319.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdɐn</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka10" class="link">変化 10</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">demand</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">verlangen</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">要求</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015995_Y001"></a><div class="mean_yoreiyaku" id="id_00015995_Y001"><span class="yorei_box"><span class="scope_yorei">Einlass <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请求入场许可。</span></span></span></div><a name="00015995_Y002"></a><div class="mean_yoreiyaku" id="id_00015995_Y002"><span class="yorei_box"><span class="scope_yorei">von <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> Rechenschaft <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">要求<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>作出说明。</span></span></span></div><a name="00015995_Y003"></a><div class="mean_yoreiyaku" id="id_00015995_Y003"><span class="yorei_box"><span class="scope_yorei">Der Unfall hat viele Opfer <span class="mj_em_ita">gefordert</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那起事故造成了大量遇难者。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）需要（要求）劳力<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015995_Y004"></a><div class="mean_yoreiyaku" id="id_00015995_Y004"><span class="yorei_box"><span class="scope_yorei">Familie und Beruf <span class="mj_em_ita">fordern</span> ihn sehr.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在家庭和工作方面，他被折腾得团团转。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>）要求出面<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015995_Y005"></a><div class="mean_yoreiyaku" id="id_00015995_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> vor Gericht<sup>4</sup> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">将<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>传唤至法庭。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>）挑战<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015995_Y006"></a><div class="mean_yoreiyaku" id="id_00015995_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">zum Duell</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>提出决斗。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>vorder<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=fördern
 </>
 forderung
 @@@LINK=Forderung
@@ -2758,12 +2752,10 @@ Forderung
 </div>
 </>
 Forderung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015997"></a><div class="item_normal" id="id_00015997"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>For<span class="kg_wake">･</span>de<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030321.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdərᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">demand</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">要求</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">请求<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015997_Y001"></a><div class="mean_yoreiyaku" id="id_00015997_Y001"><span class="yorei_box"><span class="scope_yorei">Lohn<span class="mj_em_ita">forderung</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">要求加薪。</span></span></span></div><a name="00015997_Y002"></a><div class="mean_yoreiyaku" id="id_00015997_Y002"><span class="yorei_box"><span class="scope_yorei">Rück<span class="mj_em_ita">forderung</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">返还请求。</span></span></span></div><a name="00015997_Y003"></a><div class="mean_yoreiyaku" id="id_00015997_Y003"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span> des Tages</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">日常的要求（歌德），眼下应当做的事。</span></span></span></div><a name="00015997_Y004"></a><div class="mean_yoreiyaku" id="id_00015997_Y004"><span class="yorei_box"><span class="scope_yorei">eine <span class="kg_midasisoto">～</span> anerkennen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">zurückweisen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">认可要求（拒绝要求）。</span></span></span></div><a name="00015997_Y005"></a><div class="mean_yoreiyaku" id="id_00015997_Y005"><span class="yorei_box"><span class="scope_yorei">hohe <span class="kg_midasisoto">～</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="mj_em_ita">Forderungen</span></span><span class="kg_iikae_box_par">）</span></span> an <span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> stellen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>提出很高的要求。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="yoreiyaku_box"><a name="00015997_Y006"></a><div class="mean_yoreiyaku" id="id_00015997_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> vor Gericht<sup>4</sup></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">传唤至法庭。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">挑战<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">决斗邀约<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">商</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">借贷<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">应收账款<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">法</span><span class="kg_senmon_box_par">〗</span></span>债权<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00015997_Y007"></a><div class="mean_yoreiyaku" id="id_00015997_Y007"><span class="yorei_box"><span class="scope_yorei">die ausstehende <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">未收回的应收账款。</span></span></span></div><a name="00015997_Y008"></a><div class="mean_yoreiyaku" id="id_00015997_Y008"><span class="yorei_box"><span class="scope_yorei">eine <span class="kg_midasisoto">～</span> an <span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>享有债权。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Förderung
 </>
 forderung
-@@@LINK=Forderung
+@@@LINK=Förderung
 </>
 forelle
 @@@LINK=Forelle
@@ -3690,10 +3682,10 @@ foto
 @@@LINK=Foto1
 </>
 Foto
-@@@LINK=Foto1
+@@@LINK=Foto2
 </>
 foto
-@@@LINK=Foto1
+@@@LINK=Foto2
 </>
 foto-
 <div class="body_info">
@@ -3900,12 +3892,10 @@ Frachter
 </div>
 </>
 Frachter
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00016172"></a><div class="item_normal" id="id_00016172"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Frach<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fráxtɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">货船<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Frächter
 </>
 frachter
-@@@LINK=Frachter
+@@@LINK=Frächter
 </>
 frachtfrei
 <div class="body_info">
@@ -3991,7 +3981,7 @@ Fragesatz
 </div>
 </>
 fragesatz
-@@@LINK=Fragesatz
+@@@LINK=语法疑问句
 </>
 fragesteller
 @@@LINK=Fragesteller

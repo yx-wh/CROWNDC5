@@ -729,7 +729,7 @@ Kindesmisshandlung
 </div>
 </>
 kindesmisshandlung
-@@@LINK=Kindesmisshandlung
+@@@LINK=Kindesmißhandlung
 </>
 kindesmißhandlung
 @@@LINK=Kindesmißhandlung
@@ -1519,10 +1519,10 @@ kiwi
 @@@LINK=Kiwi1
 </>
 Kiwi
-@@@LINK=Kiwi1
+@@@LINK=Kiwi2
 </>
 kiwi
-@@@LINK=Kiwi1
+@@@LINK=Kiwi2
 </>
 Kiwi1
 <div class="body_info">
@@ -1538,7 +1538,7 @@ k.J.
 @@@LINK=k.J.1
 </>
 k.J.
-@@@LINK=k.J.1
+@@@LINK=k.J.2
 </>
 k.J.1
 <div class="body_info">
@@ -1617,9 +1617,7 @@ klaffen
 </div>
 </>
 klaffen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026358"></a><div class="item_normal" id="id_00026358"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">klaf<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00202191.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kláf(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（裂缝或伤口之类）（豁然）张开着<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=kläffen
 </>
 klafter
 @@@LINK=Klafter
@@ -2645,10 +2643,10 @@ klee
 @@@LINK=Klee1
 </>
 Klee
-@@@LINK=Klee1
+@@@LINK=Klee2
 </>
 klee
-@@@LINK=Klee1
+@@@LINK=Klee2
 </>
 Klee1
 <div class="body_info">
@@ -3140,7 +3138,7 @@ Kleinschreibung
 </div>
 </>
 kleinschreibung
-@@@LINK=Kleinschreibung
+@@@LINK=语法小写书写
 </>
 kleinstaat
 @@@LINK=Kleinstaat
@@ -3939,12 +3937,10 @@ Kloster
 </div>
 </>
 Kloster
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026684"></a><div class="item_normal" id="id_00026684"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Klos<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040462.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">klóːstɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Klöster</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">klǿːstɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">cloister</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">修道院</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">僧院<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">尼僧院<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00026684_Y001"></a><div class="mean_yoreiyaku" id="id_00026684_Y001"><span class="yorei_box"><span class="scope_yorei">ins <span class="kg_midasisoto">～</span> gehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">成为僧（尼）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">厕所<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">封闭的空间<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=Klöster
 </>
 kloster
-@@@LINK=Kloster
+@@@LINK=Klöster
 </>
 klosterbruder
 @@@LINK=Klosterbruder
@@ -4033,10 +4029,10 @@ kluft
 @@@LINK=Kluft1
 </>
 Kluft
-@@@LINK=Kluft1
+@@@LINK=Kluft2
 </>
 kluft
-@@@LINK=Kluft1
+@@@LINK=Kluft2
 </>
 Kluft1
 <div class="body_info">

@@ -1,5 +1,5 @@
 temporalbestimmung
-@@@LINK=Temporalbestimmung
+@@@LINK=语法时间状语
 </>
 temporalsatz
 @@@LINK=Temporalsatz
@@ -10,7 +10,7 @@ Temporalsatz
 </div>
 </>
 temporalsatz
-@@@LINK=Temporalsatz
+@@@LINK=语法时间从句
 </>
 temporar
 @@@LINK=temporär
@@ -48,7 +48,7 @@ Tempus
 </div>
 </>
 tempus
-@@@LINK=Tempus
+@@@LINK=语法时态
 </>
 Tempusformen des Konjunktivs
 @@@LINK=语法虚拟式的时态
@@ -205,10 +205,10 @@ tenor
 @@@LINK=Tenor1
 </>
 Tenor
-@@@LINK=Tenor1
+@@@LINK=Tenor2
 </>
 tenor
-@@@LINK=Tenor1
+@@@LINK=Tenor2
 </>
 Tenor1
 <div class="body_info">
@@ -1110,7 +1110,7 @@ TH
 </div>
 </>
 th
-@@@LINK=TH
+@@@LINK=Th
 </>
 Th
 <div class="body_info">
@@ -2749,7 +2749,7 @@ Tintenfass
 </div>
 </>
 tintenfass
-@@@LINK=Tintenfass
+@@@LINK=Tintenfaß
 </>
 tintenfaß
 @@@LINK=Tintenfaß
@@ -2838,7 +2838,7 @@ tippen
 @@@LINK=tippen1
 </>
 tippen
-@@@LINK=tippen1
+@@@LINK=tippen2
 </>
 tippen1
 <div class="body_info">
@@ -3150,10 +3150,10 @@ titan
 @@@LINK=Titan1
 </>
 Titan
-@@@LINK=Titan1
+@@@LINK=Titan2
 </>
 titan
-@@@LINK=Titan1
+@@@LINK=Titan2
 </>
 Titan1
 <div class="body_info">
@@ -3317,7 +3317,7 @@ TL
 </div>
 </>
 tl
-@@@LINK=TL
+@@@LINK=Tl
 </>
 Tl
 <div class="body_info">
@@ -3428,12 +3428,10 @@ Tochter
 </div>
 </>
 Tochter
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048650"></a><div class="item_normal" id="id_00048650"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>Toch<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00070113.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">tɔ́xtɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Töchter</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">tœ́çtɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">daughter</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Töchterchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Töchterlein</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Sohn</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">姑娘</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00048650_Y001"></a><div class="mean_yoreiyaku" id="id_00048650_Y001"><span class="yorei_box"><span class="scope_yorei">die älteste <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">einzige</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">长女（独生女）。</span></span></span></div><a name="00048650_Y002"></a><div class="mean_yoreiyaku" id="id_00048650_Y002"><span class="yorei_box"><span class="scope_yorei">Grüßen Sie Ihre Frau <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Ihr Fräulein</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请代我向小姐问好。</span></span></span></div><a name="00048650_Y003"></a><div class="mean_yoreiyaku" id="id_00048650_Y003"><span class="yorei_box"><span class="scope_yorei">Sie ist ganz die <span class="kg_midasisoto">～</span> ihres Vaters.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">她给了父亲两个瓜<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div><a name="00048650_Y004"></a><div class="mean_yoreiyaku" id="id_00048650_Y004"><span class="yorei_box"><span class="scope_yorei">eine <span class="kg_midasisoto">～</span> der Freude</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span>妓女<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>瑞士<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（尤其是有工作的）未婚女性<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00048650_Y005"></a><div class="mean_yoreiyaku" id="id_00048650_Y005"><span class="yorei_box"><span class="scope_yorei">Laden<span class="mj_em_ita">tochter</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">女店员。</span></span></span></div><a name="00048650_Y006"></a><div class="mean_yoreiyaku" id="id_00048650_Y006"><span class="yorei_box"><span class="scope_yorei">Saal<span class="mj_em_ita">tochter</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">女服务员。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Tochtergesellschaft</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>子公司<span class="kg_yakugo_period">。</span></span></span><span class="hukugo_box"><span class="kg_hukugo_box">复合</span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Adoptiv<span class="kg_wake">･</span>tochter</span></span><span class="yakugo_box"><span class="mean_yakugo">养女<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Enkel<span class="kg_wake">･</span>tochter</span></span><span class="yakugo_box"><span class="mean_yakugo">孙女<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Haus<span class="kg_wake">･</span>tochter</span></span><span class="yakugo_box"><span class="mean_yakugo">学习做家务的女儿<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Königs<span class="kg_wake">･</span>tochter</span></span><span class="yakugo_box"><span class="mean_yakugo">公主<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div>
-</div>
+@@@LINK=Töchter
 </>
 tochter
-@@@LINK=Tochter
+@@@LINK=Töchter
 </>
 Tochterchen
 @@@LINK=Töchterchen
@@ -3588,7 +3586,7 @@ Todesschuss
 </div>
 </>
 todesschuss
-@@@LINK=Todesschuss
+@@@LINK=Todesschuß
 </>
 todesschuß
 @@@LINK=Todesschuß

@@ -449,7 +449,7 @@ zurückbegeben
 </>
 zurückbegeben
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059729"></a><div class="item_normal" id="id_00059729"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<img src="bunri.png" alt="|" class="ico_bunri">be<span class="kg_wake">･</span>ge<span class="kg_wake">･</span>ben<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́kbəɡeː<span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka62" class="link">変化 62</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">返回<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">回去<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059730"></a><div class="item_normal" id="id_00059730"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<span class="kg_wake">･</span>be<span class="kg_wake">･</span>ge<span class="kg_wake">･</span>ben<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://zurückbegeben" class="link">zurückbegeben<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 zurückbegleiten
@@ -464,7 +464,7 @@ zurückbehalten
 </>
 zurückbehalten
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059732"></a><div class="item_normal" id="id_00059732"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<img src="bunri.png" alt="|" class="ico_bunri">be<span class="kg_wake">･</span>hal<span class="kg_wake">･</span>ten<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́kbəhalt(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka78" class="link">変化 78</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">先不松开手<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">留在手边<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（遭受后遗症等）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059733"></a><div class="item_normal" id="id_00059733"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<span class="kg_wake">･</span>be<span class="kg_wake">･</span>hal<span class="kg_wake">･</span>ten<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://zurückbehalten" class="link">zurückbehalten<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 zurückbekommen
@@ -474,7 +474,7 @@ zurückbekommen
 </>
 zurückbekommen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059734"></a><div class="item_normal" id="id_00059734"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>zu<span class="kg_wake">･</span>rück<img src="bunri.png" alt="|" class="ico_bunri">be<span class="kg_wake">･</span>kom<span class="kg_wake">･</span>men<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2807.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́kbəkɔmən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="mj_dosihenka">bekam…zurück</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bəkaːm…<span class="mj_tie">ts</span>urʏ́k</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="mj_dosihenka">zurückbekommen</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́kbəkɔmən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka88" class="link">変化 88</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（把借出去的东西、被盗的东西等）<span class="mj_em_gothicbold">取回</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">请对方归还</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（作为找零）收到<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（回到原位置）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059735"></a><div class="item_normal" id="id_00059735"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<span class="kg_wake">･</span>be<span class="kg_wake">･</span>kom<span class="kg_wake">･</span>men<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://zurückbekommen" class="link">zurückbekommen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 zurückbeordern
@@ -559,7 +559,7 @@ zurückerhalten
 </>
 zurückerhalten
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059751"></a><div class="item_normal" id="id_00059751"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<img src="bunri.png" alt="|" class="ico_bunri">er<span class="kg_wake">･</span>hal<span class="kg_wake">･</span>ten<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́k<span class="kg_haretuon">|</span>ɛɐ̆halt(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka78" class="link">変化 78</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（把借出去的东西等）让人还回来<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059752"></a><div class="item_normal" id="id_00059752"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<span class="kg_wake">･</span>er<span class="kg_wake">･</span>hal<span class="kg_wake">･</span>ten<span class="kg_hw_hnum">2</span></span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://zurückerhalten" class="link">zurückerhalten<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 zurückerinnern
@@ -1376,7 +1376,7 @@ Zusammenfluss
 </div>
 </>
 zusammenfluss
-@@@LINK=Zusammenfluss
+@@@LINK=Zusammenfluß
 </>
 zusammenfluß
 @@@LINK=Zusammenfluß
@@ -1972,7 +1972,7 @@ Zusammenschluss
 </div>
 </>
 zusammenschluss
-@@@LINK=Zusammenschluss
+@@@LINK=Zusammenschluß
 </>
 zusammenschluß
 @@@LINK=Zusammenschluß
@@ -2027,7 +2027,7 @@ Zusammenschreibung
 </div>
 </>
 zusammenschreibung
-@@@LINK=Zusammenschreibung
+@@@LINK=语法连写
 </>
 zusammenschrumpfen
 <div class="body_info">
@@ -2074,7 +2074,7 @@ Zusammensetzung
 </div>
 </>
 zusammensetzung
-@@@LINK=Zusammensetzung
+@@@LINK=语法复合词
 </>
 zusammensinken
 <div class="body_info">
@@ -2462,7 +2462,7 @@ Zuschuss
 </div>
 </>
 zuschuss
-@@@LINK=Zuschuss
+@@@LINK=Zuschuß
 </>
 zuschustern
 <div class="body_info">
@@ -2633,7 +2633,7 @@ Zustandspassiv
 </div>
 </>
 zustandspassiv
-@@@LINK=Zustandspassiv
+@@@LINK=语法状态被动
 </>
 zustattengekommen
 <div class="body_info">
@@ -3148,9 +3148,7 @@ zuzahlen
 </div>
 </>
 zuzahlen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060194"></a><div class="item_normal" id="id_00060194"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">zah<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212304.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úː<span class="mj_tie">ts</span>aːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（额外）再付一笔钱<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=zuzählen
 </>
 zuzahlung
 @@@LINK=Zuzahlung
@@ -3938,10 +3936,10 @@ zweig
 @@@LINK=Zweig1
 </>
 Zweig
-@@@LINK=Zweig1
+@@@LINK=Zweig2
 </>
 zweig
-@@@LINK=Zweig1
+@@@LINK=Zweig2
 </>
 Zweig1
 <div class="body_info">

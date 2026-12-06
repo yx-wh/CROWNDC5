@@ -161,9 +161,7 @@ lahmen
 </div>
 </>
 lahmen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028710"></a><div class="item_normal" id="id_00028710"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">lah<span class="kg_wake">･</span>men</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210028.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">láːmən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">肢体残疾<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">萎<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>着<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=lähmen
 </>
 lahmheit
 @@@LINK=Lahmheit
@@ -345,10 +343,10 @@ lama
 @@@LINK=Lama1
 </>
 Lama
-@@@LINK=Lama1
+@@@LINK=Lama2
 </>
 lama
-@@@LINK=Lama1
+@@@LINK=Lama2
 </>
 Lama1
 <div class="body_info">
@@ -1337,9 +1335,7 @@ langen
 </div>
 </>
 langen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028865"></a><div class="item_normal" id="id_00028865"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>lan<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040634.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">láŋən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">ausreichen</span></span>）<span class="mj_em_gothicbold">到达</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">达到<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00028865_Y001"></a><div class="mean_yoreiyaku" id="id_00028865_Y001"><span class="yorei_box"><span class="scope_yorei">Der Rock <span class="mj_em_ita">langt</span> ihr gerade bis zum Knie.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那条裙子正好到她的膝盖<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">伸出手</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">够得着<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00028865_Y002"></a><div class="mean_yoreiyaku" id="id_00028865_Y002"><span class="yorei_box"><span class="scope_yorei">nach der Flasche <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">朝瓶子伸出手。</span></span></span></div><a name="00028865_Y003"></a><div class="mean_yoreiyaku" id="id_00028865_Y003"><span class="yorei_box"><span class="scope_yorei">in die Tasche <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把手伸进口袋里。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">genügen</span></span>）<span class="mj_em_gothicbold">足够</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">足够<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00028865_Y004"></a><div class="mean_yoreiyaku" id="id_00028865_Y004"><span class="yorei_box"><span class="scope_yorei">Mit dem Brot <span class="mj_em_ita">langen</span> wir bis morgen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">有这个面包的话，能撑到明天。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以非人称方式<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="yoreiyaku_box"><a name="00028865_Y005"></a><div class="mean_yoreiyaku" id="id_00028865_Y005"><span class="yorei_box"><span class="scope_yorei">Jetzt <span class="mj_em_ita">langt</span> es <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">mir</span><span class="kg_shoryaku_box_par">］</span></span> aber!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">够了（别这样了）。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">langen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">拿在手里<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">抓住<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">我给你拿下来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00028865_Y006"></a><div class="mean_yoreiyaku" id="id_00028865_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> eine <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>一记耳光。</span></span></span></div><a name="00028865_Y007"></a><div class="mean_yoreiyaku" id="id_00028865_Y007"><span class="yorei_box"><span class="scope_yorei">Ich werde ihn mir schon <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我要好好训斥他一顿！</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=längen
 </>
 Langeneinheit
 @@@LINK=Längeneinheit
@@ -1905,7 +1901,7 @@ lassen
 @@@LINK=lassen1
 </>
 lassen
-@@@LINK=lassen1
+@@@LINK=lassen2
 </>
 lassen1
 <div class="body_info">
@@ -1941,7 +1937,7 @@ lasst
 @@@LINK=du,erlässt
 </>
 lasst
-@@@LINK=du,erlässt
+@@@LINK=läßt
 </>
 last
 @@@LINK=Last
@@ -2000,10 +1996,10 @@ laster
 @@@LINK=Laster1
 </>
 Laster
-@@@LINK=Laster1
+@@@LINK=Laster2
 </>
 laster
-@@@LINK=Laster1
+@@@LINK=Laster2
 </>
 Laster1
 <div class="body_info">
@@ -2503,7 +2499,7 @@ laufenlassen
 @@@LINK=laufenlassen1
 </>
 laufenlassen
-@@@LINK=laufenlassen1
+@@@LINK=laufenlassen2
 </>
 laufenlassen1
 <div class="body_info">
@@ -2581,7 +2577,7 @@ Laufpass
 </div>
 </>
 laufpass
-@@@LINK=Laufpass
+@@@LINK=Laufpaß
 </>
 laufpaß
 @@@LINK=Laufpaß
@@ -2797,10 +2793,10 @@ Laut
 </div>
 </>
 laut
-@@@LINK=Laut
+@@@LINK=laut1
 </>
 laut
-@@@LINK=Laut
+@@@LINK=laut2
 </>
 laut1
 <div class="body_info">
@@ -2831,9 +2827,7 @@ lauten
 </div>
 </>
 lauten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029081"></a><div class="item_normal" id="id_00029081"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>lau<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040664.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">l<span class="mj_tie">áu</span>t(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（…和）<span class="mj_em_gothicbold">写着</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（…这样的）内容<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00029081_Y001"></a><div class="mean_yoreiyaku" id="id_00029081_Y001"><span class="yorei_box"><span class="scope_yorei">das Gesetz <span class="mj_em_ita">lautet</span>: …</span><span class="kg_yorei_sep">/</span><span class="scope_yorei">das Gesetz <span class="mj_em_ita">lautet</span> dahin, dass…</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在法律上，规定为…。</span></span></span></div><a name="00029081_Y002"></a><div class="mean_yoreiyaku" id="id_00029081_Y002"><span class="yorei_box"><span class="scope_yorei">der Brief <span class="mj_em_ita">lautet</span> wie folgt: …</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">信的内容如下……</span></span></span></div><a name="00029081_Y003"></a><div class="mean_yoreiyaku" id="id_00029081_Y003"><span class="yorei_box"><span class="scope_yorei">Wie <span class="mj_em_ita">lautet</span> der Text <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">sein Name</span><span class="kg_iikae_box_par">）</span></span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">文本里是怎么写的？（他的名字叫什么？）</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>auf <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">是（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>（叫作）<span class="mj_em_gothicbold">内容</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）正在被指定<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00029081_Y004"></a><div class="mean_yoreiyaku" id="id_00029081_Y004"><span class="yorei_box"><span class="scope_yorei">Das Urteil <span class="mj_em_ita">lautet</span> auf 3 Jahre Gefängnis.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">判决为监禁3年。</span></span></span></div><a name="00029081_Y005"></a><div class="mean_yoreiyaku" id="id_00029081_Y005"><span class="yorei_box"><span class="scope_yorei">auf <span class="kg_pattern">j<span class="kg_pattern_num">2</span></span> Namen<sup>4</sup> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（证明书等）以<span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>的名义签发；（公司等）以<span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>的名义登记。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">发出（…的）声音<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（…里）听起来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00029081_Y006"></a><div class="mean_yoreiyaku" id="id_00029081_Y006"><span class="yorei_box"><span class="scope_yorei">Der ärztliche Befund <span class="mj_em_ita">lautete</span> besorgniserregend.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">医生的诊断令人担忧。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">lauten</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">发音<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00029081_Y007"></a><div class="mean_yoreiyaku" id="id_00029081_Y007"><span class="yorei_box"><span class="scope_yorei">ein Wort falsch <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把单词读错了。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=läuten
 </>
 lautenspieler
 @@@LINK=Lautenspieler
@@ -2847,7 +2841,7 @@ lauter
 @@@LINK=lauter1
 </>
 lauter
-@@@LINK=lauter1
+@@@LINK=lauter2
 </>
 lauter1
 <div class="body_info">
@@ -3937,7 +3931,7 @@ lecken
 @@@LINK=lecken1
 </>
 lecken
-@@@LINK=lecken1
+@@@LINK=lecken2
 </>
 lecken1
 <div class="body_info">

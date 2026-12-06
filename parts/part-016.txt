@@ -74,7 +74,7 @@ Dativ
 </div>
 </>
 dativ
-@@@LINK=Dativ
+@@@LINK=语法3格
 </>
 dativobjekt
 @@@LINK=Dativobjekt
@@ -85,7 +85,7 @@ Dativobjekt
 </div>
 </>
 dativobjekt
-@@@LINK=Dativobjekt
+@@@LINK=语法3格宾语
 </>
 dato
 <div class="body_info">
@@ -139,7 +139,7 @@ Datum
 </div>
 </>
 datum
-@@@LINK=Datum
+@@@LINK=语法日期
 </>
 datumsgrenze
 @@@LINK=Datumsgrenze
@@ -260,7 +260,7 @@ dauern
 @@@LINK=dauern1
 </>
 dauern
-@@@LINK=dauern1
+@@@LINK=dauern2
 </>
 dauern1
 <div class="body_info">
@@ -680,7 +680,7 @@ DB
 </div>
 </>
 db
-@@@LINK=DB
+@@@LINK=dB
 </>
 dB
 <div class="body_info">
@@ -1341,7 +1341,7 @@ dein
 @@@LINK=dein1
 </>
 dein
-@@@LINK=dein1
+@@@LINK=dein2
 </>
 dein1
 <div class="body_info">
@@ -1371,7 +1371,7 @@ deiner
 @@@LINK=deiner1
 </>
 deiner
-@@@LINK=deiner1
+@@@LINK=deiner2
 </>
 deiner1
 <div class="body_info">
@@ -1569,7 +1569,7 @@ Deklination
 </div>
 </>
 deklination
-@@@LINK=Deklination
+@@@LINK=语法变格
 </>
 Deklination des Adjektivs
 @@@LINK=语法形容词的变格
@@ -1713,10 +1713,10 @@ delfin
 @@@LINK=Delfin1
 </>
 Delfin
-@@@LINK=Delfin1
+@@@LINK=Delfin2
 </>
 delfin
-@@@LINK=Delfin1
+@@@LINK=Delfin2
 </>
 Delfin1
 <div class="body_info">
@@ -1817,10 +1817,10 @@ delphin
 @@@LINK=Delphin1
 </>
 Delphin
-@@@LINK=Delphin1
+@@@LINK=Delphin2
 </>
 delphin
-@@@LINK=Delphin1
+@@@LINK=Delphin2
 </>
 Delphin1
 <div class="body_info">
@@ -2161,7 +2161,7 @@ Demonstrativpronomen
 @@@LINK=语法指示代词
 </>
 demonstrativpronomen
-@@@LINK=Demonstrativ
+@@@LINK=语法指示代词
 </>
 demonstrieren
 <div class="body_info">
@@ -2303,7 +2303,7 @@ Den Haag
 </>
 Den Haag
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009453"></a><div class="item_normal" id="id_00009453"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Den Haag</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">deːn háːk</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">［海牙］（荷兰王宫所在地，实质上的首都）<span class="kg_yakugo_period">.</span></span></span><span class="mean_hosetu"><span class="kg_hosetu">◆</span>在德语中是 der Haag。</span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020424"></a><div class="item_normal" id="id_00020424"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Den Haag</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">deːn háːk</span></span><span class="kg_hatuon_par">］</span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="teikansi_box"><span class="hw_teikansi">der</span></span> Haag</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">deːɐ̆ háːk</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">海牙<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">海牙（荷兰王宫及政府机构的所在地，实质上的首都）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 denhaag
@@ -3325,7 +3325,7 @@ derjura
 </>
 derJura
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025132"></a><div class="item_normal" id="id_00025132"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="teikansi_box"><span class="hw_teikansi">der</span></span> Ju<span class="kg_wake">･</span>ra<span class="kg_hw_hnum">3</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">júːra</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">汝拉州（瑞士西北部的一个州，首府德尔蒙）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025133"></a><div class="item_normal" id="id_00025133"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="teikansi_box"><span class="hw_teikansi">der</span></span> Ju<span class="kg_wake">･</span>ra<span class="kg_hw_hnum">4</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">júːra</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">侏罗山脉（构成法国与瑞士的边界）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 der Jura4
@@ -3385,7 +3385,7 @@ derKongo
 </div>
 </>
 derkongo
-@@@LINK=derKongo
+@@@LINK=Kongo
 </>
 der Kongo1
 @@@LINK=derKongo
@@ -3870,7 +3870,7 @@ des
 @@@LINK=des1
 </>
 des
-@@@LINK=des1
+@@@LINK=des2, Des
 </>
 des1
 <div class="body_info">

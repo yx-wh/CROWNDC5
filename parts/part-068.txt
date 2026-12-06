@@ -449,7 +449,7 @@ Pfalz
 @@@LINK=Pfalz1
 </>
 pfalz
-@@@LINK=diePfalz
+@@@LINK=Pfalz1
 </>
 Pfalz1
 <div class="body_info">
@@ -756,7 +756,7 @@ Pfeffernuss
 </div>
 </>
 pfeffernuss
-@@@LINK=Pfeffernuss
+@@@LINK=Pfeffernuß
 </>
 pfeffernuß
 @@@LINK=Pfeffernuß
@@ -1171,9 +1171,7 @@ pflastern
 </div>
 </>
 pflastern
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036167"></a><div class="item_normal" id="id_00036167"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">pflas<span class="kg_wake">･</span>tern</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210530.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">pf</span>lástɐn</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka10" class="link">変化 10</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">铺设<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）贴创可贴<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00036167_Y001"></a><div class="mean_yoreiyaku" id="id_00036167_Y001"><span class="yorei_box"><span class="scope_yorei">eine Wunde <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在伤口上贴创可贴。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=pflästern
 </>
 pflasterstein
 @@@LINK=Pflasterstein
@@ -1200,12 +1198,10 @@ Pflasterung
 </div>
 </>
 Pflasterung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036171"></a><div class="item_normal" id="id_00036171"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pflas<span class="kg_wake">･</span>te<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">pf</span>lástərᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">铺装<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Pflästerung
 </>
 pflasterung
-@@@LINK=Pflasterung
+@@@LINK=Pflästerung
 </>
 pflaume
 @@@LINK=Pflaume
@@ -1650,10 +1646,10 @@ Pfropfen
 </div>
 </>
 pfropfen
-@@@LINK=Pfropfen
+@@@LINK=pfropfen1
 </>
 pfropfen
-@@@LINK=Pfropfen
+@@@LINK=pfropfen2
 </>
 pfropfen1
 <div class="body_info">
@@ -1715,12 +1711,10 @@ Pfuhl
 </div>
 </>
 Pfuhl
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036234"></a><div class="item_normal" id="id_00036234"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pfuhl</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">pf</span>uːl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（脏的）小池塘<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（不洁的）水洼<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（如恶德之类的）泥潭<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>方言<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">下肥<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">水肥<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Pfühl
 </>
 pfuhl
-@@@LINK=Pfuhl
+@@@LINK=Pfühl
 </>
 pfui
 <div class="body_info">
@@ -2800,10 +2794,10 @@ pickel
 @@@LINK=Pickel1
 </>
 Pickel
-@@@LINK=Pickel1
+@@@LINK=Pickel2
 </>
 pickel
-@@@LINK=Pickel1
+@@@LINK=Pickel2
 </>
 Pickel1
 <div class="body_info">
@@ -3015,10 +3009,10 @@ pik
 @@@LINK=Pik1
 </>
 Pik
-@@@LINK=Pik1
+@@@LINK=Pik2
 </>
 pik
-@@@LINK=Pik1
+@@@LINK=Pik2
 </>
 Pik1
 <div class="body_info">
@@ -3815,7 +3809,7 @@ Plan
 @@@LINK=Plan1
 </>
 Plan
-@@@LINK=Plan1
+@@@LINK=Plan2
 </>
 Plan1
 <div class="body_info">
@@ -3844,12 +3838,10 @@ Plane
 </div>
 </>
 Plane
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036510"></a><div class="item_normal" id="id_00036510"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pla<span class="kg_wake">･</span>ne</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210554.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">pláːnə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（卡车等的）篷布<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">防水膜<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Pläne
 </>
 plane
-@@@LINK=Plane
+@@@LINK=Pläne
 </>
 planen
 <div class="body_info">

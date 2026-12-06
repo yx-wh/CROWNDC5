@@ -61,10 +61,10 @@ ton
 @@@LINK=Ton1
 </>
 Ton
-@@@LINK=Ton1
+@@@LINK=Ton2
 </>
 ton
-@@@LINK=Ton1
+@@@LINK=Ton2
 </>
 Ton1
 <div class="body_info">
@@ -627,10 +627,10 @@ tor
 @@@LINK=Tor1
 </>
 Tor
-@@@LINK=Tor1
+@@@LINK=Tor2
 </>
 tor
-@@@LINK=Tor1
+@@@LINK=Tor2
 </>
 Tor1
 <div class="body_info">
@@ -659,7 +659,7 @@ Toresschluss
 </div>
 </>
 toresschluss
-@@@LINK=Toresschluss
+@@@LINK=Toresschluß
 </>
 toresschluß
 @@@LINK=Toresschluß
@@ -866,7 +866,7 @@ Torschlusspanik
 </div>
 </>
 torschlusspanik
-@@@LINK=Torschlusspanik
+@@@LINK=Torschlußpanik
 </>
 torschlußpanik
 @@@LINK=Torschlußpanik
@@ -3038,10 +3038,10 @@ treff
 @@@LINK=Treff1
 </>
 Treff
-@@@LINK=Treff1
+@@@LINK=Treff2
 </>
 treff
-@@@LINK=Treff1
+@@@LINK=Treff2
 </>
 Treff1
 <div class="body_info">

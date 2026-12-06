@@ -79,7 +79,7 @@ hineinbekommen
 @@@LINK=hineinbekommen1
 </>
 hineinbekommen
-@@@LINK=hineinbekommen1
+@@@LINK=hineinbekommen2
 </>
 hineinbekommen1
 <div class="body_info">
@@ -201,7 +201,7 @@ hineingeraten
 @@@LINK=hineingeraten1
 </>
 hineingeraten
-@@@LINK=hineingeraten1
+@@@LINK=hineingeraten2
 </>
 hineingeraten1
 <div class="body_info">
@@ -469,7 +469,7 @@ hing
 @@@LINK=hing1
 </>
 hing
-@@@LINK=hing1
+@@@LINK=hing2
 </>
 hing1
 <div class="body_info">
@@ -501,7 +501,7 @@ hinge
 @@@LINK=hinge1
 </>
 hinge
-@@@LINK=hinge1
+@@@LINK=hinge2
 </>
 hinge1
 <div class="body_info">
@@ -1079,15 +1079,13 @@ hinterbrachte
 </div>
 </>
 hinterbrachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022639"></a><div class="item_normal" id="id_00022639"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hin<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>brach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://hinterbringen2" class="link">hinterbringen<span class="hnum_box"><span class="mj_hnum">2</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=hinterbrächte
 </>
 hinterbringen
 @@@LINK=hinterbringen1
 </>
 hinterbringen
-@@@LINK=hinterbringen1
+@@@LINK=hinterbringen2
 </>
 hinterbringen1
 <div class="body_info">
@@ -1220,7 +1218,7 @@ hintergehen
 @@@LINK=hintergehen1
 </>
 hintergehen
-@@@LINK=hintergehen1
+@@@LINK=hintergehen2
 </>
 hintergehen1
 <div class="body_info">
@@ -1378,7 +1376,7 @@ hinterlassen
 @@@LINK=hinterlassen1
 </>
 hinterlassen
-@@@LINK=hinterlassen1
+@@@LINK=hinterlassen2
 </>
 hinterlassen1
 <div class="body_info">
@@ -1653,7 +1651,7 @@ hinterziehen
 @@@LINK=hinterziehen1
 </>
 hinterziehen
-@@@LINK=hinterziehen1
+@@@LINK=hinterziehen2
 </>
 hinterziehen1
 <div class="body_info">
@@ -2705,7 +2703,7 @@ hm
 @@@LINK=hm1
 </>
 hm
-@@@LINK=hm1
+@@@LINK=hm2
 </>
 hm1
 <div class="body_info">
@@ -2936,10 +2934,10 @@ hochdruck
 @@@LINK=Hochdruck1
 </>
 Hochdruck
-@@@LINK=Hochdruck1
+@@@LINK=Hochdruck2
 </>
 hochdruck
-@@@LINK=Hochdruck1
+@@@LINK=Hochdruck2
 </>
 Hochdruck1
 <div class="body_info">
@@ -3147,7 +3145,7 @@ Hochgenuss
 </div>
 </>
 hochgenuss
-@@@LINK=Hochgenuss
+@@@LINK=Hochgenuß
 </>
 hochgenuß
 @@@LINK=Hochgenuß
@@ -3650,9 +3648,7 @@ hochsteigen
 </div>
 </>
 hochsteigen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023004"></a><div class="item_normal" id="id_00023004"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hoch<img src="bunri.png" alt="|" class="ico_bunri">stei<span class="kg_wake">･</span>gen<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hóːxʃt<span class="mj_tie">ai</span><span class="mj_em_ita">ɡ</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka174" class="link">変化 174</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（爬梯子等）攀登<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023004_Y001"></a><div class="mean_yoreiyaku" id="id_00023004_Y001"><span class="yorei_box"><span class="scope_yorei">die Treppe <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">登上台阶。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（火箭等）上升<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">上升<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（喜怒之情或眼泪等）涌<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>起<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023004_Y002"></a><div class="mean_yoreiyaku" id="id_00023004_Y002"><span class="yorei_box"><span class="scope_yorei">Ich fühlte den Zorn langsam in mir <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我感到怒火渐渐在心中涌起。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=höchsteigen
 </>
 hochstemmen
 <div class="body_info">
@@ -3875,10 +3871,10 @@ hochzeit
 @@@LINK=Hochzeit1
 </>
 Hochzeit
-@@@LINK=Hochzeit1
+@@@LINK=Hochzeit2
 </>
 hochzeit
-@@@LINK=Hochzeit1
+@@@LINK=Hochzeit2
 </>
 Hochzeit1
 <div class="body_info">
@@ -3941,12 +3937,10 @@ Hocker
 </div>
 </>
 Hocker
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023048"></a><div class="item_normal" id="id_00023048"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Ho<span class="kg_wake">･</span>cker</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1190.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">hɔ́kɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">没有靠背的椅子</span><span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">凳子 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Schlafzimmer" class="link">Schlafzimmer<span class="kg_sansho_comma">,</span></a></span><span class="scope_sansho"><a href="bword://Stuhl" class="link">Stuhl<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023048_Y001"></a><div class="mean_yoreiyaku" id="id_00023048_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> vom <span class="kg_midasisoto">～</span> reißen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">hauen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>让<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>惊叹不已（着迷）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（在酒馆之类的地方）长时间坐着不动的（久坐不动<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>的）人<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">考古</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">屈葬人骨<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Höcker
 </>
 hocker
-@@@LINK=Hocker
+@@@LINK=Höcker
 </>
 hockerig
 @@@LINK=höckerig

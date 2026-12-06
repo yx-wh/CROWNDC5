@@ -2,7 +2,7 @@ beschlafen
 @@@LINK=beschlafen1
 </>
 beschlafen
-@@@LINK=beschlafen1
+@@@LINK=beschlafen2
 </>
 beschlafen1
 <div class="body_info">
@@ -32,7 +32,7 @@ beschlagen
 @@@LINK=beschlagen1
 </>
 beschlagen
-@@@LINK=beschlagen1
+@@@LINK=beschlagen2
 </>
 beschlagen1
 <div class="body_info">
@@ -152,7 +152,7 @@ Beschluss
 </div>
 </>
 beschluss
-@@@LINK=Beschluss
+@@@LINK=Beschluß
 </>
 beschlussfahig
 @@@LINK=beschlussfähig
@@ -413,7 +413,7 @@ Beschuss
 </div>
 </>
 beschuss
-@@@LINK=Beschuss
+@@@LINK=Beschuß
 </>
 beschutten
 @@@LINK=beschütten
@@ -525,9 +525,7 @@ beschworen
 </div>
 </>
 beschworen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00006110"></a><div class="item_normal" id="id_00006110"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>schwo<span class="kg_wake">･</span>ren</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://beschworen" class="link">beschwören</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=beschwören
 </>
 Beschworer
 @@@LINK=Beschwörer
@@ -676,7 +674,7 @@ besehen
 @@@LINK=besehen1
 </>
 besehen
-@@@LINK=besehen1
+@@@LINK=besehen2
 </>
 besehen1
 <div class="body_info">
@@ -970,7 +968,7 @@ besonnen
 @@@LINK=besonnen1
 </>
 besonnen
-@@@LINK=besonnen1
+@@@LINK=besonnen2
 </>
 besonnen1
 <div class="body_info">
@@ -1317,9 +1315,7 @@ bestauben
 </div>
 </>
 bestauben
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00006221"></a><div class="item_normal" id="id_00006221"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>stau<span class="kg_wake">･</span>ben</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bəʃt<span class="mj_tie">áu</span><span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">弄得满是灰尘<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">bestauben</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">变得满是灰尘<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+@@@LINK=bestäuben
 </>
 Bestaubung
 @@@LINK=Bestäubung
@@ -1650,7 +1646,7 @@ Bestimmungswort
 </div>
 </>
 bestimmungswort
-@@@LINK=Bestimmungswort
+@@@LINK=语法词限定
 </>
 bestirnt
 <div class="body_info">
@@ -1687,7 +1683,7 @@ bestossen
 @@@LINK=bestoßen1
 </>
 bestossen
-@@@LINK=bestoßen1
+@@@LINK=bestoßen2
 </>
 bestosst
 @@@LINK=du,erbestößt
@@ -1696,7 +1692,7 @@ bestoßen
 @@@LINK=bestoßen1
 </>
 bestoßen
-@@@LINK=bestoßen1
+@@@LINK=bestoßen2
 </>
 bestoßen1
 <div class="body_info">
@@ -2292,10 +2288,10 @@ Betragen
 </div>
 </>
 betragen
-@@@LINK=Betragen
+@@@LINK=betragen1
 </>
 betragen
-@@@LINK=Betragen
+@@@LINK=betragen2
 </>
 betragen1
 <div class="body_info">
@@ -2379,7 +2375,7 @@ betreten
 @@@LINK=betreten1
 </>
 betreten
-@@@LINK=betreten1
+@@@LINK=betreten2
 </>
 betreten1
 <div class="body_info">
@@ -2649,7 +2645,7 @@ betritt
 @@@LINK=betritt2
 </>
 betritt
-@@@LINK=betritt2
+@@@LINK=er betritt1
 </>
 betritt2
 <div class="body_info">
@@ -3039,10 +3035,10 @@ bettuch
 @@@LINK=Bettuch1
 </>
 Bettuch
-@@@LINK=Bettuch1
+@@@LINK=Bettuch2
 </>
 bettuch
-@@@LINK=Bettuch1
+@@@LINK=Bettuch2
 </>
 Bettuch1
 <div class="body_info">
@@ -3232,10 +3228,10 @@ beute
 @@@LINK=Beute1
 </>
 Beute
-@@@LINK=Beute1
+@@@LINK=Beute2
 </>
 beute
-@@@LINK=Beute1
+@@@LINK=Beute2
 </>
 Beute1
 <div class="body_info">
@@ -3437,7 +3433,7 @@ bewachsen
 @@@LINK=bewachsen1
 </>
 bewachsen
-@@@LINK=bewachsen1
+@@@LINK=bewachsen2
 </>
 bewachsen1
 <div class="body_info">
@@ -3484,9 +3480,7 @@ bewahren
 </div>
 </>
 bewahren
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00006515"></a><div class="item_normal" id="id_00006515"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>be<span class="kg_wake">･</span>wah<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020116.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bəváːrən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">protect</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">behüten</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> vor <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span> 从<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）<span class="mj_em_gothicbold">保护</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00006515_Y001"></a><div class="mean_yoreiyaku" id="id_00006515_Y001"><span class="yorei_box"><span class="scope_yorei">Gott <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Der Himmel</span><span class="kg_iikae_box_par">）</span></span> <span class="mj_em_ita">bewahre</span><sup>I</sup> mich davor!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">求求了，别让我遭那种事啊。</span></span></span></div><a name="00006515_Y002"></a><div class="mean_yoreiyaku" id="id_00006515_Y002"><span class="yorei_box"><span class="scope_yorei">Gott <span class="mj_em_ita">bewahre</span><sup>I</sup>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>绝对没有那种事，简直荒唐！<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>愿神保护我（我们），使那样的事不会发生。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">keep</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">aufbewahren</span></span></span><span class="kg_betukei_box_par">）</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（保管物品）<span class="mj_em_gothicbold">保管</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">储存<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">藏在内心<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00006515_Y003"></a><div class="mean_yoreiyaku" id="id_00006515_Y003"><span class="yorei_box"><span class="scope_yorei">ein Geheimnis <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保守秘密。</span></span></span></div><a name="00006515_Y004"></a><div class="mean_yoreiyaku" id="id_00006515_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> im Gedächtnis <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>记在心里。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">keep</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">erhalten<span class="hnum_box"><span class="mj_hnum">1</span></span></span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">保持</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">维持（保持）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">不丢失<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00006515_Y005"></a><div class="mean_yoreiyaku" id="id_00006515_Y005"><span class="yorei_box"><span class="scope_yorei">Fassung <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保持镇定。</span></span></span></div><a name="00006515_Y006"></a><div class="mean_yoreiyaku" id="id_00006515_Y006"><span class="yorei_box"><span class="scope_yorei">über <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> Stillschweigen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>保持沉默。</span></span></span></div><a name="00006515_Y007"></a><div class="mean_yoreiyaku" id="id_00006515_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> die Treue <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>保持信义（贞节）。</span></span></span></div><a name="00006515_Y008"></a><div class="mean_yoreiyaku" id="id_00006515_Y008"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> das Interesse an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不会对<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>失去兴趣。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00006515_Y009"></a><div class="mean_yoreiyaku" id="id_00006515_Y009"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>递归地<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> <span class="mj_em_ita">seine</span> Jugend <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保持（自己的）青春。</span></span></span></div><a name="00006515_Y010"></a><div class="mean_yoreiyaku" id="id_00006515_Y010"><span class="yorei_box"><span class="scope_yorei">Dieser Brauch hat sich bis heute <span class="mj_em_ita">bewahrt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这一习俗一直延续至今。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=bewähren
 </>
 bewahrheiten
 <div class="body_info">
@@ -3505,12 +3499,10 @@ Bewahrung
 </div>
 </>
 Bewahrung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00006519"></a><div class="item_normal" id="id_00006519"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Be<span class="kg_wake">･</span>wah<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bəváːrᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>多个罕见<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">保持<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">保全<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（对保护设施的）强制收容<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Bewährung
 </>
 bewahrung
-@@@LINK=Bewahrung
+@@@LINK=Bewährung
 </>
 Bewahrungsfrist
 @@@LINK=Bewährungsfrist
@@ -3596,7 +3588,7 @@ bewegen
 @@@LINK=bewegen1
 </>
 bewegen
-@@@LINK=bewegen1
+@@@LINK=bewegen2
 </>
 bewegen1
 <div class="body_info">
@@ -4085,7 +4077,7 @@ Bewusstsein
 </div>
 </>
 bewusstsein
-@@@LINK=Bewusstsein
+@@@LINK=Bewußtsein
 </>
 bewusstseinsspaltung
 @@@LINK=Bewusstseinsspaltung

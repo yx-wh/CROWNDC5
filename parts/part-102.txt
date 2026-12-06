@@ -64,7 +64,7 @@ verstossen
 @@@LINK=verstoßen1
 </>
 verstossen
-@@@LINK=verstoßen1
+@@@LINK=verstoßen2
 </>
 verstosst
 @@@LINK=du,erverstößt
@@ -81,7 +81,7 @@ verstoßen
 @@@LINK=verstoßen1
 </>
 verstoßen
-@@@LINK=verstoßen1
+@@@LINK=verstoßen2
 </>
 verstoßen1
 <div class="body_info">
@@ -740,7 +740,7 @@ vertragen
 @@@LINK=vertragen1
 </>
 vertragen
-@@@LINK=vertragen1
+@@@LINK=vertragen2
 </>
 vertragen1
 <div class="body_info">
@@ -758,9 +758,7 @@ vertraglich
 </div>
 </>
 vertraglich
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054332"></a><div class="item_normal" id="id_00054332"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>trag<span class="kg_midasigo_gokosei">=</span>lich</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211944.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆tráːklɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无谓语用法<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">根据契约（条约、协定等）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">合同上的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verträglich
 </>
 Vertraglichkeit
 @@@LINK=Verträglichkeit
@@ -777,7 +775,7 @@ Vertragsabschluss
 </div>
 </>
 vertragsabschluss
-@@@LINK=Vertragsabschluss
+@@@LINK=Vertragsabschluß
 </>
 vertragsabschluß
 @@@LINK=Vertragsabschluß
@@ -1047,7 +1045,7 @@ vertreten
 @@@LINK=vertreten1
 </>
 vertreten
-@@@LINK=vertreten1
+@@@LINK=vertreten2
 </>
 vertreten1
 <div class="body_info">
@@ -1125,7 +1123,7 @@ vertritt
 @@@LINK=er vertritt1
 </>
 vertritt
-@@@LINK=er vertritt1
+@@@LINK=vertritt2
 </>
 vertritt2
 <div class="body_info">
@@ -1405,10 +1403,10 @@ verwachsen
 @@@LINK=verwachsen1
 </>
 verwachsen
-@@@LINK=verwachsen1
+@@@LINK=verwachsen2
 </>
 verwachsen
-@@@LINK=verwachsen1
+@@@LINK=verwachsen3
 </>
 verwachsen1
 <div class="body_info">
@@ -2037,9 +2035,7 @@ verwohnen
 </div>
 </>
 verwohnen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054524"></a><div class="item_normal" id="id_00054524"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>woh<span class="kg_wake">･</span>nen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆vóːnən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">abwohnen</span></span>）把住宅或房间用旧<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">把住处搞得乱七八糟<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verwöhnen
 </>
 verwohnt
 @@@LINK=verwöhnt
@@ -2093,7 +2089,7 @@ verwunden
 @@@LINK=verwunden1
 </>
 verwunden
-@@@LINK=verwunden1
+@@@LINK=verwunden2
 </>
 verwunden1
 <div class="body_info">
@@ -2145,9 +2141,7 @@ verwunschen
 </div>
 </>
 verwunschen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054542"></a><div class="item_normal" id="id_00054542"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>wun<span class="kg_wake">･</span>schen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆vᴜ́nʃ(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">被施了魔法的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054542_Y001"></a><div class="mean_yoreiyaku" id="id_00054542_Y001"><span class="yorei_box"><span class="scope_yorei">wie <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">仿佛中了魔法一般。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=verwünschen
 </>
 verwunscht
 @@@LINK=verwünscht
@@ -2351,7 +2345,7 @@ verzetteln
 @@@LINK=verzetteln1
 </>
 verzetteln
-@@@LINK=verzetteln1
+@@@LINK=verzetteln2
 </>
 verzetteln1
 <div class="body_info">
@@ -2390,7 +2384,7 @@ verziehen
 @@@LINK=verziehen1
 </>
 verziehen
-@@@LINK=verziehen1
+@@@LINK=verziehen2
 </>
 verziehen1
 <div class="body_info">
@@ -2419,7 +2413,7 @@ verzinken
 @@@LINK=verzinken1
 </>
 verzinken
-@@@LINK=verzinken1
+@@@LINK=verzinken2
 </>
 verzinken1
 <div class="body_info">
@@ -2846,7 +2840,7 @@ Vexierschloss
 </div>
 </>
 vexierschloss
-@@@LINK=Vexierschloss
+@@@LINK=Vexierschloß
 </>
 vexierschloß
 @@@LINK=Vexierschloß
@@ -4085,10 +4079,10 @@ viola
 @@@LINK=Viola1
 </>
 Viola
-@@@LINK=Viola1
+@@@LINK=Viola2
 </>
 viola
-@@@LINK=Viola1
+@@@LINK=Viola2
 </>
 Viola1
 <div class="body_info">

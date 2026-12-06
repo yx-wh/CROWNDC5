@@ -476,7 +476,7 @@ entwachsen
 @@@LINK=entwachsen1
 </>
 entwachsen
-@@@LINK=entwachsen1
+@@@LINK=entwachsen2
 </>
 entwachsen1
 <div class="body_info">
@@ -1314,10 +1314,10 @@ Er
 @@@LINK=Er1
 </>
 Er
-@@@LINK=Er1
+@@@LINK=Er2
 </>
 Er
-@@@LINK=Er1
+@@@LINK=Er3
 </>
 er-
 <div class="body_info">
@@ -1451,10 +1451,10 @@ erbe
 @@@LINK=Erbe1
 </>
 Erbe
-@@@LINK=Erbe1
+@@@LINK=Erbe2
 </>
 erbe
-@@@LINK=Erbe1
+@@@LINK=Erbe2
 </>
 Erbe1
 <div class="body_info">
@@ -1849,7 +1849,7 @@ erblast
 @@@LINK=du,erbläst
 </>
 erblast
-@@@LINK=du,erbläst
+@@@LINK=Erblast
 </>
 Erblast
 <div class="body_info">
@@ -1868,7 +1868,7 @@ erblich
 @@@LINK=erblich1
 </>
 erblich
-@@@LINK=erblich1
+@@@LINK=erblich2
 </>
 erblich1
 <div class="body_info">
@@ -1964,9 +1964,7 @@ erbrachte
 </div>
 </>
 erbrachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013347"></a><div class="item_normal" id="id_00013347"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>brach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erbringen" class="link">erbringen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=erbrächte
 </>
 er brat
 @@@LINK=erbrät
@@ -2004,7 +2002,7 @@ erbricht
 @@@LINK=er bricht
 </>
 erbricht
-@@@LINK=er bricht
+@@@LINK=er erbricht
 </>
 erbringen
 <div class="body_info">
@@ -2169,9 +2167,7 @@ erdachte
 </div>
 </>
 erdachte
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013369"></a><div class="item_normal" id="id_00013369"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>dach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erdenken" class="link">erdenken</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=erdächte
 </>
 erdanziehung
 @@@LINK=Erdanziehung
@@ -2352,7 +2348,7 @@ Erdgeschoss
 </div>
 </>
 erdgeschoss
-@@@LINK=Erdgeschoss
+@@@LINK=Erdgeschoß
 </>
 erdgeschoß
 @@@LINK=Erdgeschoß
@@ -2451,7 +2447,7 @@ Erdnuss
 </div>
 </>
 erdnuss
-@@@LINK=Erdnuss
+@@@LINK=Erdnuß
 </>
 erdnussbutter
 @@@LINK=Erdnussbutter
@@ -3179,7 +3175,7 @@ erfahren
 @@@LINK=erfahren1
 </>
 erfahren
-@@@LINK=erfahren1
+@@@LINK=erfahren2
 </>
 erfahren1
 <div class="body_info">
@@ -3201,7 +3197,7 @@ erfahrt
 @@@LINK=ererfährt
 </>
 erfahrt
-@@@LINK=ererfährt
+@@@LINK=erfährt
 </>
 erfahrung
 @@@LINK=Erfahrung
@@ -3285,10 +3281,10 @@ erficht
 @@@LINK=er erficht1
 </>
 erficht
-@@@LINK=er erficht1
+@@@LINK=er ficht1
 </>
 erficht
-@@@LINK=er erficht1
+@@@LINK=erficht2
 </>
 er ficht1
 <div class="body_info">
@@ -3669,7 +3665,7 @@ erganzung
 @@@LINK=Ergänzung
 </>
 erganzung
-@@@LINK=Ergänzung
+@@@LINK=语法补足语
 </>
 Erganzungsband
 @@@LINK=Ergänzungsband
@@ -3684,7 +3680,7 @@ erganzungsfrage
 @@@LINK=Ergänzungsfrage
 </>
 erganzungsfrage
-@@@LINK=Ergänzungsfrage
+@@@LINK=语法补充疑问句
 </>
 Erganzungswinkel
 @@@LINK=Ergänzungswinkel
@@ -3706,7 +3702,7 @@ ergeben
 @@@LINK=ergeben1
 </>
 ergeben
-@@@LINK=ergeben1
+@@@LINK=ergeben2
 </>
 ergeben1
 <div class="body_info">
@@ -3801,7 +3797,7 @@ ergibt
 @@@LINK=er ergibt
 </>
 ergibt
-@@@LINK=er ergibt
+@@@LINK=er gibt
 </>
 ergiebig
 <div class="body_info">
@@ -3956,7 +3952,7 @@ Erguss
 </div>
 </>
 erguss
-@@@LINK=Erguss
+@@@LINK=Erguß
 </>
 erguß
 @@@LINK=Erguß
@@ -3982,9 +3978,7 @@ Ergänzung
 </div>
 </>
 Ergänzung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013518"></a><div class="item_normal" id="id_00013518"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Er<span class="kg_wake">･</span>gän<span class="kg_wake">･</span>zung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030042.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɛɐ̆ɡɛ́n<span class="mj_tie">ts</span>ᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_hanboin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">补充</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">补充</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">补全<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">补遗<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">补语。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法补足语
 </>
 Ergänzungsband
 <div class="body_info">
@@ -3997,9 +3991,7 @@ Ergänzungsfrage
 </div>
 </>
 Ergänzungsfrage
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013520"></a><div class="item_normal" id="id_00013520"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Er<span class="kg_wake">･</span>gän<span class="kg_wake">･</span>zungs<span class="kg_midasigo_gokosei">=</span>fra<span class="kg_wake">･</span>ge</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fraːɡə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Entscheidungsfrage</span></span>）<span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span>补充疑问句。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法补充疑问句
 </>
 Ergänzungswinkel
 <div class="body_info">
@@ -4044,7 +4036,7 @@ erhalt
 @@@LINK=ererhält
 </>
 erhalt
-@@@LINK=ererhält
+@@@LINK=Erhalt
 </>
 Erhalt
 <div class="body_info">
@@ -4052,13 +4044,13 @@ Erhalt
 </div>
 </>
 erhalt
-@@@LINK=ererhält
+@@@LINK=erhält
 </>
 erhalten
 @@@LINK=erhalten1
 </>
 erhalten
-@@@LINK=erhalten1
+@@@LINK=erhalten2
 </>
 erhalten1
 <div class="body_info">

@@ -831,7 +831,7 @@ Plural
 </div>
 </>
 plural
-@@@LINK=Plural
+@@@LINK=语法复数
 </>
 pluraletantum
 @@@LINK=Pluraletantum
@@ -842,7 +842,7 @@ Pluraletantum
 </div>
 </>
 pluraletantum
-@@@LINK=Pluraletantum
+@@@LINK=语法复数名词
 </>
 pluralismus
 @@@LINK=Pluralismus
@@ -907,7 +907,7 @@ Plusquamperfekt
 </div>
 </>
 plusquamperfekt
-@@@LINK=Plusquamperfekt
+@@@LINK=语法过去完成时
 </>
 pluszeichen
 @@@LINK=Pluszeichen
@@ -1127,10 +1127,10 @@ po
 @@@LINK=Po1
 </>
 Po
-@@@LINK=Po1
+@@@LINK=Po2
 </>
 po
-@@@LINK=Po1
+@@@LINK=Po2
 </>
 Po1
 <div class="body_info">
@@ -2114,7 +2114,7 @@ pomadig
 @@@LINK=pomadig1
 </>
 pomadig
-@@@LINK=pomadig1
+@@@LINK=pomadig2
 </>
 pomadig1
 <div class="body_info">
@@ -2718,10 +2718,10 @@ Positiv
 @@@LINK=Positiv1
 </>
 Positiv
-@@@LINK=Positiv1
+@@@LINK=Positiv2
 </>
 Positiv
-@@@LINK=Positiv1
+@@@LINK=语法原级
 </>
 Positiv1
 <div class="body_info">
@@ -2790,7 +2790,7 @@ Possessivpronomen
 </div>
 </>
 possessivpronomen
-@@@LINK=Possessivpronomen
+@@@LINK=语法物主代词
 </>
 possierlich
 <div class="body_info">
@@ -3344,7 +3344,7 @@ PR
 </div>
 </>
 pr
-@@@LINK=PR
+@@@LINK=Pr
 </>
 Pr
 <div class="body_info">
@@ -3419,7 +3419,7 @@ pradikat
 @@@LINK=Prädikat
 </>
 pradikat
-@@@LINK=Prädikat
+@@@LINK=语法谓语
 </>
 Pradikativ
 @@@LINK=Prädikativ
@@ -3437,7 +3437,7 @@ pradikativsatz
 @@@LINK=Prädikativsatz
 </>
 pradikativsatz
-@@@LINK=Prädikativsatz
+@@@LINK=语法谓语句
 </>
 Pradikativum
 @@@LINK=Prädikativum
@@ -3446,7 +3446,7 @@ pradikativum
 @@@LINK=Prädikativum
 </>
 pradikativum
-@@@LINK=Prädikativum
+@@@LINK=语法谓语内容词
 </>
 pradikatsadjektiv
 @@@LINK=语法谓语形容词
@@ -3461,7 +3461,7 @@ pradikatsnomen
 @@@LINK=Prädikatsnomen
 </>
 pradikatsnomen
-@@@LINK=Prädikatsnomen
+@@@LINK=语法谓语名词
 </>
 pradikatsnominativ
 @@@LINK=语法谓语1格
@@ -3491,7 +3491,7 @@ prafix
 @@@LINK=Präfix
 </>
 prafix
-@@@LINK=Präfix
+@@@LINK=语法前缀
 </>
 prag
 @@@LINK=Prag
@@ -3685,7 +3685,7 @@ Praline
 </div>
 </>
 praline
-@@@LINK=Praline
+@@@LINK=Praliné
 </>
 pralinee
 @@@LINK=Praliné
@@ -3789,7 +3789,7 @@ praposition
 @@@LINK=Präposition
 </>
 praposition
-@@@LINK=Präposition
+@@@LINK=语法介词
 </>
 Prapositionalkasus
 @@@LINK=Präpositionalkasus
@@ -3804,7 +3804,7 @@ prapositionalobjekt
 @@@LINK=Präpositionalobjekt
 </>
 prapositionalobjekt
-@@@LINK=Präpositionalobjekt
+@@@LINK=语法介词格宾语
 </>
 Prapositionalphrase
 @@@LINK=Präpositionalphrase
@@ -3813,7 +3813,7 @@ prapositionalphrase
 @@@LINK=Präpositionalphrase
 </>
 prapositionalphrase
-@@@LINK=Präpositionalphrase
+@@@LINK=语法介词短语
 </>
 prapositionmitdativoderakkusativ
 @@@LINK=语法支配3・4格的介词
@@ -3831,7 +3831,7 @@ prasens
 @@@LINK=Präsens
 </>
 prasens
-@@@LINK=Präsens
+@@@LINK=语法现在时
 </>
 Prasent
 @@@LINK=Präsent

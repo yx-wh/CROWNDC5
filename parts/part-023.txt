@@ -178,9 +178,7 @@ elf
 </div>
 </>
 Elf
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012502"></a><div class="item_normal" id="id_00012502"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Elf<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛlf</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">El<span class="kg_wake">･</span>fe</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛ́lfə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">精灵（出现在日耳曼神话中的小妖精）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Elf1
 </>
 Elf1
 <div class="body_info">
@@ -411,7 +409,7 @@ elsass
 @@@LINK=dasElsass
 </>
 elsass
-@@@LINK=dasElsass
+@@@LINK=Elsaß
 </>
 Elsasser
 @@@LINK=Elsässer
@@ -918,7 +916,7 @@ empfangen
 @@@LINK=empfangen1
 </>
 empfangen
-@@@LINK=empfangen1
+@@@LINK=empfangen2
 </>
 empfangen1
 <div class="body_info">
@@ -1232,7 +1230,7 @@ Emphasesatz
 </div>
 </>
 emphasesatz
-@@@LINK=Emphasesatz
+@@@LINK=语法强调结构
 </>
 emphatisch
 <div class="body_info">
@@ -1459,10 +1457,10 @@ ende
 @@@LINK=Ende1
 </>
 Ende
-@@@LINK=Ende1
+@@@LINK=Ende2
 </>
 ende
-@@@LINK=Ende1
+@@@LINK=Ende2
 </>
 Ende1
 <div class="body_info">
@@ -1699,10 +1697,10 @@ Endung
 </div>
 </>
 endung
-@@@LINK=Endung
+@@@LINK=语法后缀
 </>
 endung
-@@@LINK=Endung
+@@@LINK=语法词尾
 </>
 endverbraucher
 @@@LINK=Endverbraucher
@@ -1966,10 +1964,10 @@ Englisch
 </div>
 </>
 englisch
-@@@LINK=Englisch
+@@@LINK=englisch1
 </>
 englisch
-@@@LINK=Englisch
+@@@LINK=englisch2
 </>
 englisch1
 <div class="body_info">
@@ -2011,7 +2009,7 @@ Engpass
 </div>
 </>
 engpass
-@@@LINK=Engpass
+@@@LINK=Engpaß
 </>
 engpaß
 @@@LINK=Engpaß
@@ -2421,7 +2419,7 @@ entfahren
 @@@LINK=entfahren1
 </>
 entfahren
-@@@LINK=entfahren1
+@@@LINK=entfahren2
 </>
 entfahren1
 <div class="body_info">
@@ -2443,7 +2441,7 @@ entfallen
 @@@LINK=entfallen1
 </>
 entfallen
-@@@LINK=entfallen1
+@@@LINK=entfallen2
 </>
 entfallen1
 <div class="body_info">
@@ -2567,7 +2565,7 @@ entflicht
 @@@LINK=entflicht2
 </>
 entflicht
-@@@LINK=entflicht2
+@@@LINK=er entflicht1
 </>
 entflicht2
 <div class="body_info">
@@ -2928,7 +2926,7 @@ entgilt
 @@@LINK=entgilt2
 </>
 entgilt
-@@@LINK=entgilt2
+@@@LINK=er entgilt1
 </>
 entgilt2
 <div class="body_info">
@@ -3032,7 +3030,7 @@ enthalten
 @@@LINK=enthalten1
 </>
 enthalten
-@@@LINK=enthalten1
+@@@LINK=enthalten2
 </>
 enthalten1
 <div class="body_info">
@@ -3241,7 +3239,7 @@ entkommen
 @@@LINK=entkommen1
 </>
 entkommen
-@@@LINK=entkommen1
+@@@LINK=entkommen2
 </>
 entkommen1
 <div class="body_info">
@@ -3275,7 +3273,7 @@ entladen
 @@@LINK=entladen1
 </>
 entladen
-@@@LINK=entladen1
+@@@LINK=entladen2
 </>
 entladen1
 <div class="body_info">
@@ -3307,7 +3305,7 @@ entlassen
 @@@LINK=entlassen1
 </>
 entlassen
-@@@LINK=entlassen1
+@@@LINK=entlassen2
 </>
 entlassen1
 <div class="body_info">
@@ -3355,7 +3353,7 @@ entlaufen
 @@@LINK=entlaufen1
 </>
 entlaufen
-@@@LINK=entlaufen1
+@@@LINK=entlaufen2
 </>
 entlaufen1
 <div class="body_info">
@@ -3681,7 +3679,7 @@ entraten
 @@@LINK=entraten1
 </>
 entraten
-@@@LINK=entraten1
+@@@LINK=entraten2
 </>
 entraten1
 <div class="body_info">
@@ -3879,7 +3877,7 @@ entsalzen
 @@@LINK=entsalzen()1
 </>
 entsalzen
-@@@LINK=entsalzen()1
+@@@LINK=entsalzen2
 </>
 entsalzen()
 @@@LINK=entsalzen()1
@@ -3959,7 +3957,7 @@ Entscheidungsfrage
 </div>
 </>
 entscheidungsfrage
-@@@LINK=Entscheidungsfrage
+@@@LINK=语法是非疑问句
 </>
 entscheidungsgrund
 @@@LINK=Entscheidungsgrund
@@ -4012,7 +4010,7 @@ entschlafen
 @@@LINK=entschlafen1
 </>
 entschlafen
-@@@LINK=entschlafen1
+@@@LINK=entschlafen2
 </>
 entschlafen1
 <div class="body_info">
@@ -4102,7 +4100,7 @@ Entschluss
 </div>
 </>
 entschluss
-@@@LINK=Entschluss
+@@@LINK=Entschluß
 </>
 entschlusseln
 @@@LINK=entschlüsseln

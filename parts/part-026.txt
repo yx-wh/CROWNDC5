@@ -267,7 +267,7 @@ erwirbt
 @@@LINK=er erwirbt
 </>
 erwirbt
-@@@LINK=er erwirbt
+@@@LINK=er wirbt
 </>
 er wird
 <div class="body_info">
@@ -968,16 +968,16 @@ Es
 @@@LINK=Es2
 </>
 es
-@@@LINK=es1
-</>
-es
-@@@LINK=es1
-</>
-Es
 @@@LINK=Es2
 </>
 es
-@@@LINK=es1
+@@@LINK=es2, Es1
+</>
+Es
+@@@LINK=Es3
+</>
+es
+@@@LINK=Es3
 </>
 es1
 <div class="body_info">
@@ -1215,7 +1215,7 @@ Essen
 @@@LINK=Essen1
 </>
 Essen
-@@@LINK=Essen1
+@@@LINK=Essen2
 </>
 Essen1
 <div class="body_info">
@@ -1679,7 +1679,7 @@ EU
 </div>
 </>
 eu
-@@@LINK=EU
+@@@LINK=Eu
 </>
 Eu
 <div class="body_info">
@@ -1722,16 +1722,16 @@ euer
 @@@LINK=Euer1
 </>
 euer
-@@@LINK=Euer1
+@@@LINK=euer1
 </>
 Euer
-@@@LINK=Euer1
+@@@LINK=Euer2
 </>
 euer
-@@@LINK=Euer1
+@@@LINK=Euer2
 </>
 euer
-@@@LINK=Euer1
+@@@LINK=euer2
 </>
 Euer1
 <div class="body_info">
@@ -1917,7 +1917,7 @@ Eurailpass
 </div>
 </>
 eurailpass
-@@@LINK=Eurailpass
+@@@LINK=Eurailpaß
 </>
 eurailpaß
 @@@LINK=Eurailpaß
@@ -2092,10 +2092,10 @@ europa
 @@@LINK=Europa1
 </>
 Europa
-@@@LINK=Europa1
+@@@LINK=Europa2
 </>
 europa
-@@@LINK=Europa1
+@@@LINK=Europa2
 </>
 Europa1
 <div class="body_info">
@@ -3110,12 +3110,10 @@ Export
 </div>
 </>
 Export
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014420"></a><div class="item_normal" id="id_00014420"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ex<span class="kg_wake">･</span>port<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛkspɔ́rt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ex<span class="kg_wake">･</span>port<span class="kg_midasigo_gokosei">=</span>bier</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛkspɔ́rtbiːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">种类：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（用于出口，或高端型）出口啤酒<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Export1
 </>
 export
-@@@LINK=Export
+@@@LINK=Export1
 </>
 Export1
 <div class="body_info">
@@ -3438,7 +3436,7 @@ Exzess
 </div>
 </>
 exzess
-@@@LINK=Exzess
+@@@LINK=Exzeß
 </>
 exzessiv
 <div class="body_info">
@@ -3484,7 +3482,7 @@ e．h．
 @@@LINK=E.h.
 </>
 e．h．
-@@@LINK=E.h.
+@@@LINK=e.h.
 </>
 e．-st．
 @@@LINK=E.-St.
@@ -3510,7 +3508,7 @@ f
 </>
 f
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014471"></a><div class="item_normal" id="id_00014471"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">f</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rtə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">强音<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">f</span>orte<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014470"></a><div class="item_normal" id="id_00014470"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">f</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">F</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0784.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɛf</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">F<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00014470_Y001"></a><div class="mean_yoreiyaku" id="id_00014470_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">F</span> wie Friedrich</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">弗里德里希的Ef（国内用）。</span></span></span></div><a name="00014470_Y002"></a><div class="mean_yoreiyaku" id="id_00014470_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">F</span> wie Florida</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">佛罗里达的Ef（国际用）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">ヘ音<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00014470_Y003"></a><div class="mean_yoreiyaku" id="id_00014470_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">f</span>-Moll</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">ヘ短调。</span></span></span></div><a name="00014470_Y004"></a><div class="mean_yoreiyaku" id="id_00014470_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">F</span>-Dur</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">E大调。</span></span></span></div></div><span class="mean_tuduri"><span class="kg_tuduri">拼写</span>小调用小写字母表示，大调用大写字母表示。</span></div></div></div></div>
 </div>
 </>
 F.
@@ -4032,12 +4030,10 @@ Faden
 </div>
 </>
 Faden
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014542"></a><div class="item_normal" id="id_00014542"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Fa<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030165.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fáːd(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Fäden</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛ́ːd(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">thread</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Fädchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Fädlein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">丝</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">捻<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>丝<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">纤维<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00014542_Y001"></a><div class="mean_yoreiyaku" id="id_00014542_Y001"><span class="yorei_box"><span class="scope_yorei">seidener <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">蚕丝。</span></span></span></div><a name="00014542_Y002"></a><div class="mean_yoreiyaku" id="id_00014542_Y002"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> spinnen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">纺线。</span></span></span></div><a name="00014542_Y003"></a><div class="mean_yoreiyaku" id="id_00014542_Y003"><span class="yorei_box"><span class="scope_yorei">an einem <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">dünnen</span><span class="kg_shoryaku_sep">/</span><span class="mj_shoryaku">seidenen</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span> hängen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">已是千钧一发（风前灯火<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>）了。</span></span></span></div><a name="00014542_Y004"></a><div class="mean_yoreiyaku" id="id_00014542_Y004"><span class="yorei_box"><span class="scope_yorei">Alle <span class="mj_em_ita">Fäden</span> laufen in seiner Hand <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">bei ihm</span><span class="kg_iikae_box_par">）</span></span> zusammen.</span><span class="kg_yorei_sep">/</span><span class="scope_yorei">Er hat <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">hält</span><span class="kg_iikae_box_par">）</span></span> alle <span class="mj_em_ita">Fäden</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">fest</span><span class="kg_shoryaku_box_par">］</span></span> in der Hand.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">一切都是他在操纵（驱动）。</span></span></span></div><a name="00014542_Y005"></a><div class="mean_yoreiyaku" id="id_00014542_Y005"><span class="yorei_box"><span class="scope_yorei">keinen trockenen <span class="kg_midasisoto">～</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">mehr</span><span class="kg_shoryaku_box_par">］</span></span> am Leibe haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">湿透了。</span></span></span></div><a name="00014542_Y006"></a><div class="mean_yoreiyaku" id="id_00014542_Y006"><span class="yorei_box"><span class="scope_yorei">keinen guten <span class="kg_midasisoto">～</span> an <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> lassen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>把<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）狠狠贬损一番。</span></span></span></div><a name="00014542_Y007"></a><div class="mean_yoreiyaku" id="id_00014542_Y007"><span class="yorei_box"><span class="scope_yorei">keinen guten <span class="kg_midasisoto">～</span> miteinander spinnen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数主语形式<span class="kg_hosokusetumei_par">｠</span></span>关系不好。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">丝状物<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">蜘蛛丝<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">头发<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（光、烟等的）一道<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">黏糊糊的东西拉出的丝<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（如甜豌豆等的）筋<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（气味等的）微弱流动<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">电</span><span class="kg_senmon_box_par">〗</span></span>线条<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">灯丝<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00014542_Y008"></a><div class="mean_yoreiyaku" id="id_00014542_Y008"><span class="yorei_box"><span class="scope_yorei">ein <span class="kg_midasisoto">～</span> weißen Rauches</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">一道白烟。</span></span></span></div><a name="00014542_Y009"></a><div class="mean_yoreiyaku" id="id_00014542_Y009"><span class="yorei_box"><span class="scope_yorei">Der Sirup zieht <span class="mj_em_ita">Fäden</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（熬浓了的）糖浆拉丝。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">联系<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">脉络<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">筋道<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00014542_Y010"></a><div class="mean_yoreiyaku" id="id_00014542_Y010"><span class="yorei_box"><span class="scope_yorei">der rote <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（一以贯之的）主题，动机。</span></span></span></div><a name="00014542_Y011"></a><div class="mean_yoreiyaku" id="id_00014542_Y011"><span class="yorei_box"><span class="scope_yorei">den <span class="kg_midasisoto">～</span> verlieren</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">就搞不清话题的来龙去脉了。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>单位：<span class="kg_hinsi">复</span><span class="title_sub_betuhukusu"><span class="hukusu_box"><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">海</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">寻<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（约1.83米）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Fäden
 </>
 faden
-@@@LINK=Faden
+@@@LINK=Fäden
 </>
 fadendunn
 @@@LINK=fadendünn

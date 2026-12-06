@@ -368,9 +368,7 @@ abspulen
 </div>
 </>
 abspulen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000696"></a><div class="item_normal" id="id_00000696"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ab<img src="bunri.png" alt="|" class="ico_bunri">spu<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ápʃpuːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（将丝线、绳索等从卷轴中）放出<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">逐渐解开<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（放映电影）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=abspülen
 </>
 abspülen
 <div class="body_info">
@@ -616,7 +614,7 @@ Abstraktum
 </div>
 </>
 abstraktum
-@@@LINK=Abstraktum
+@@@LINK=语法抽象名词
 </>
 abstreichen
 <div class="body_info">
@@ -718,7 +716,7 @@ Abszess
 </div>
 </>
 abszess
-@@@LINK=Abszess
+@@@LINK=Abszeß
 </>
 abszeß
 @@@LINK=Abszeß
@@ -798,10 +796,10 @@ abteilung
 @@@LINK=Abteilung1
 </>
 Abteilung
-@@@LINK=Abteilung1
+@@@LINK=Abteilung2
 </>
 abteilung
-@@@LINK=Abteilung1
+@@@LINK=Abteilung2
 </>
 Abteilung1
 <div class="body_info">
@@ -1068,10 +1066,10 @@ abwasch
 @@@LINK=Abwasch1
 </>
 Abwasch
-@@@LINK=Abwasch1
+@@@LINK=Abwasch2
 </>
 abwasch
-@@@LINK=Abwasch1
+@@@LINK=Abwasch2
 </>
 Abwasch1
 <div class="body_info">
@@ -1211,7 +1209,7 @@ abweichen
 @@@LINK=abweichen1
 </>
 abweichen
-@@@LINK=abweichen1
+@@@LINK=abweichen2
 </>
 abweichen1
 <div class="body_info">
@@ -1421,9 +1419,7 @@ abzahlen
 </div>
 </>
 abzahlen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000846"></a><div class="item_normal" id="id_00000846"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ab<img src="bunri.png" alt="|" class="ico_bunri">zah<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200121.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">áp<span class="mj_tie">ts</span>aːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［的价款］）分期支付<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=abzählen
 </>
 abzahlung
 @@@LINK=Abzahlung
@@ -1741,22 +1737,22 @@ acht
 @@@LINK=Acht1
 </>
 acht
-@@@LINK=Acht1
+@@@LINK=acht1
 </>
 Acht
-@@@LINK=Acht1
+@@@LINK=Acht2
 </>
 acht
-@@@LINK=Acht1
+@@@LINK=Acht2
 </>
 acht
-@@@LINK=Acht1
+@@@LINK=acht2
 </>
 Acht
-@@@LINK=Acht1
+@@@LINK=Acht3
 </>
 acht
-@@@LINK=Acht1
+@@@LINK=Acht3
 </>
 Acht1
 <div class="body_info">
@@ -1841,9 +1837,7 @@ achten
 </div>
 </>
 achten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000898"></a><div class="item_normal" id="id_00000898"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>ach<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00010093.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">áxt(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">respect</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">verachten</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">尊重（尊敬）</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">重视<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000898_Y001"></a><div class="mean_yoreiyaku" id="id_00000898_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> hoch <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">gering</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">非常尊敬（轻视）<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>。</span></span></span></div><a name="00000898_Y002"></a><div class="mean_yoreiyaku" id="id_00000898_Y002"><span class="yorei_box"><span class="scope_yorei">das Gesetz <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">遵守法律。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00000898_Y003"></a><div class="mean_yoreiyaku" id="id_00000898_Y003"><span class="yorei_box"><span class="scope_yorei">eine <span class="mj_em_ita">geachtete</span> Firma <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Persönlichkeit</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">口碑好的公司（有声望者）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">berücksichtigen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span><span class="mj_em_gothicbold">顾虑</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">注意<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000898_Y004"></a><div class="mean_yoreiyaku" id="id_00000898_Y004"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>伴随否定性词语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Er <span class="mj_em_ita">achtete</span> nicht die Gefahr.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他不顾危险。</span></span></span></div><a name="00000898_Y005"></a><div class="mean_yoreiyaku" id="id_00000898_Y005"><span class="yorei_box"><span class="scope_yorei">ohne die Kälte zu <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不顾寒冷。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> （A） für <span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> （B）<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（把 A 看作 B）认为<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">视为<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000898_Y006"></a><div class="mean_yoreiyaku" id="id_00000898_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span></span><span class="kg_iikae_box_par">）</span></span> für nichts <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）没什么想法。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_2"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">achten</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>auf <span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span> 于）<span class="mj_em_gothicbold">留意</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">顾虑（注意）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000898_Y007"></a><div class="mean_yoreiyaku" id="id_00000898_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Achte</span> bitte auf das Baby!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请看着宝宝。</span></span></span></div><a name="00000898_Y008"></a><div class="mean_yoreiyaku" id="id_00000898_Y008"><span class="yorei_box"><span class="scope_yorei">auf die Worte des Lehrers <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">好好听先生的话。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00000898_Y009"></a><div class="mean_yoreiyaku" id="id_00000898_Y009"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>古时也有第二格支配<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Man <span class="mj_em_ita">achtete</span> unser<sup>2</sup> nicht.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">人们没有留意我们。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=ächten
 </>
 achtens
 <div class="body_info">
@@ -1979,7 +1973,7 @@ Achtung
 </div>
 </>
 achtung
-@@@LINK=Achtung
+@@@LINK=Ächtung
 </>
 achtunggebietend
 <div class="body_info">
@@ -2043,7 +2037,7 @@ Acker
 </div>
 </>
 acker
-@@@LINK=Acker
+@@@LINK=Äcker
 </>
 ackerbau
 @@@LINK=Ackerbau
@@ -2300,7 +2294,7 @@ Aderlass
 </div>
 </>
 aderlass
-@@@LINK=Aderlass
+@@@LINK=Aderlaß
 </>
 aderlaß
 @@@LINK=Aderlaß
@@ -2341,7 +2335,7 @@ Adhortativsatz
 </div>
 </>
 adhortativsatz
-@@@LINK=Adhortativsatz
+@@@LINK=语法劝诱句
 </>
 Adhäsion
 <div class="body_info">
@@ -2365,7 +2359,7 @@ Adjektiv
 </div>
 </>
 adjektiv
-@@@LINK=Adjektiv
+@@@LINK=语法形容词
 </>
 adjustieren
 <div class="body_info">
@@ -2548,7 +2542,7 @@ Adressbuch
 </div>
 </>
 adressbuch
-@@@LINK=Adressbuch
+@@@LINK=Adreßbuch
 </>
 adresse
 @@@LINK=Adresse
@@ -2641,7 +2635,7 @@ Adverb
 </div>
 </>
 adverb
-@@@LINK=Adverb
+@@@LINK=语法副词
 </>
 adverbial
 <div class="body_info">
@@ -2657,7 +2651,7 @@ Adverbialbestimmung
 </div>
 </>
 adverbialbestimmung
-@@@LINK=Adverbialbestimmung
+@@@LINK=语法状语
 </>
 adverbialsatz
 @@@LINK=Adverbialsatz
@@ -2668,7 +2662,7 @@ Adverbialsatz
 </div>
 </>
 adverbialsatz
-@@@LINK=Adverbialsatz
+@@@LINK=语法情境句
 </>
 adversativsatz
 @@@LINK=Adversativsatz
@@ -2679,7 +2673,7 @@ Adversativsatz
 </div>
 </>
 adversativsatz
-@@@LINK=Adversativsatz
+@@@LINK=语法转折句
 </>
 advokat
 @@@LINK=Advokat
@@ -2904,13 +2898,13 @@ AG
 @@@LINK=AG1
 </>
 ag
-@@@LINK=Ag
-</>
-AG
 @@@LINK=AG1
 </>
+AG
+@@@LINK=AG2
+</>
 ag
-@@@LINK=Ag
+@@@LINK=AG2
 </>
 AG1
 <div class="body_info">
@@ -3086,10 +3080,10 @@ agitprop
 @@@LINK=Agitprop1
 </>
 Agitprop
-@@@LINK=Agitprop1
+@@@LINK=Agitprop2
 </>
 agitprop
-@@@LINK=Agitprop1
+@@@LINK=Agitprop2
 </>
 Agitprop1
 <div class="body_info">
@@ -3185,9 +3179,7 @@ ah
 </div>
 </>
 ah
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00001080"></a><div class="item_normal" id="id_00001080"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>ah</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00010107.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">aː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">a</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">叹</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">啊</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">哎哟（表示惊讶、喜悦等的呼喊）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00001080_Y001"></a><div class="mean_yoreiyaku" id="id_00001080_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Ah</span> so!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（表示认同）啊，是这样啊。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=äh
 </>
 aha
 <div class="body_info">
@@ -3224,7 +3216,7 @@ ahd．
 @@@LINK=Ahd.
 </>
 ahd．
-@@@LINK=Ahd.
+@@@LINK=ahd.
 </>
 ahle
 @@@LINK=Ahle
@@ -3370,10 +3362,10 @@ air
 @@@LINK=Air1
 </>
 Air
-@@@LINK=Air1
+@@@LINK=Air2
 </>
 air
-@@@LINK=Air1
+@@@LINK=Air2
 </>
 Air1
 <div class="body_info">
@@ -3579,7 +3571,7 @@ Akkusativ
 </div>
 </>
 akkusativ
-@@@LINK=Akkusativ
+@@@LINK=语法4格
 </>
 akkusativobjekt
 @@@LINK=Akkusativobjekt
@@ -3590,7 +3582,7 @@ Akkusativobjekt
 </div>
 </>
 akkusativobjekt
-@@@LINK=Akkusativobjekt
+@@@LINK=语法4格宾语
 </>
 akk．
 @@@LINK=Akk.
@@ -3804,7 +3796,7 @@ Aktionsart
 </div>
 </>
 aktionsart
-@@@LINK=Aktionsart
+@@@LINK=语法动作方式
 </>
 aktionsradius
 @@@LINK=Aktionsradius
@@ -3828,10 +3820,10 @@ Aktiv
 @@@LINK=Aktiv1
 </>
 Aktiv
-@@@LINK=Aktiv1
+@@@LINK=Aktiv2
 </>
 Aktiv
-@@@LINK=Aktiv1
+@@@LINK=语法主动
 </>
 Aktiv1
 <div class="body_info">
@@ -3989,7 +3981,7 @@ Akzent
 </div>
 </>
 akzent
-@@@LINK=Akzent
+@@@LINK=语法重音
 </>
 akzentfrei
 <div class="body_info">

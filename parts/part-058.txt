@@ -20,7 +20,7 @@ mangeln
 @@@LINK=mangeln1
 </>
 mangeln
-@@@LINK=mangeln1
+@@@LINK=mangeln2
 </>
 mangeln1
 <div class="body_info">
@@ -217,10 +217,10 @@ mann
 @@@LINK=Mann1
 </>
 Mann
-@@@LINK=Mann1
+@@@LINK=Mann2
 </>
 mann
-@@@LINK=Mann1
+@@@LINK=Mann2
 </>
 Mann1
 <div class="body_info">
@@ -488,12 +488,10 @@ Mantel
 </div>
 </>
 Mantel
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030825"></a><div class="item_normal" id="id_00030825"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Man<span class="kg_wake">･</span>tel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050035.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">mánt(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Mäntel</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mɛ́nt(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">coat</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Mäntelchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Mäntelein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">外套</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">超出<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">外套<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">斗篷<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">长袍<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00030825_Y001"></a><div class="mean_yoreiyaku" id="id_00030825_Y001"><span class="yorei_box"><span class="scope_yorei">der Herren<span class="mj_em_ita">mantel</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">男士大衣。</span></span></span></div><a name="00030825_Y002"></a><div class="mean_yoreiyaku" id="id_00030825_Y002"><span class="yorei_box"><span class="scope_yorei">den <span class="kg_midasisoto">～</span> anziehen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">ausziehen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">穿外套（脱外套）。</span></span></span></div><a name="00030825_Y003"></a><div class="mean_yoreiyaku" id="id_00030825_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> in den <span class="kg_midasisoto">～</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">aus dem <span class="kg_midasisoto">～</span></span><span class="kg_iikae_box_par">）</span></span> helfen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>穿上外套（脱掉外套）。</span></span></span></div><a name="00030825_Y004"></a><div class="mean_yoreiyaku" id="id_00030825_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> mit dem <span class="kg_midasisoto">～</span> der christlichen Nächstenliebe bedecken <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">zudecken</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>睁一只眼闭一只眼，不予责备。</span></span></span></div><a name="00030825_Y005"></a><div class="mean_yoreiyaku" id="id_00030825_Y005"><span class="yorei_box"><span class="scope_yorei">den <span class="kg_midasisoto">～</span> nach dem Wind hängen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">drehen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>顺应大势，是<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>投机性的。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">工</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">外被<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">封面<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">被覆<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">夹克<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（铸造的）上模<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（轮胎的）外胎<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（弹丸的）被甲<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">数</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（角柱、圆柱等的）侧面<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">动</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（软体动物的）外套膜<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">商</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（除利札外）原券<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">覆盖物<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+@@@LINK=Mäntel
 </>
 mantel
-@@@LINK=Mantel
+@@@LINK=Mäntel
 </>
 Mantelchen
 @@@LINK=Mäntelchen
@@ -524,10 +522,10 @@ manual
 @@@LINK=Manual1
 </>
 Manual
-@@@LINK=Manual1
+@@@LINK=Manual2
 </>
 manual
-@@@LINK=Manual1
+@@@LINK=Manual2
 </>
 Manual1
 <div class="body_info">
@@ -976,16 +974,16 @@ mark
 @@@LINK=Mark1
 </>
 Mark
-@@@LINK=Mark1
+@@@LINK=Mark2
 </>
 mark
-@@@LINK=Mark1
+@@@LINK=Mark2
 </>
 Mark
-@@@LINK=Mark1
+@@@LINK=Mark3
 </>
 mark
-@@@LINK=Mark1
+@@@LINK=Mark3
 </>
 Mark1
 <div class="body_info">
@@ -1446,10 +1444,10 @@ mars
 @@@LINK=Mars1
 </>
 Mars
-@@@LINK=Mars1
+@@@LINK=Mars2
 </>
 mars
-@@@LINK=Mars1
+@@@LINK=Mars2
 </>
 Mars1
 <div class="body_info">
@@ -1470,7 +1468,7 @@ Marsch
 @@@LINK=Marsch1
 </>
 Marsch
-@@@LINK=Marsch1
+@@@LINK=Marsch2
 </>
 Marsch1
 <div class="body_info">
@@ -1673,12 +1671,10 @@ Martyrer
 </div>
 </>
 Martyrer
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030976"></a><div class="item_normal" id="id_00030976"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mar<span class="kg_wake">･</span>ty<span class="kg_wake">･</span>rer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mártyrɐ</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://Martyrer" class="link">Märtyrer</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Märtyrer
 </>
 martyrer
-@@@LINK=Martyrer
+@@@LINK=Märtyrer
 </>
 martyrertod
 @@@LINK=Martyrertod
@@ -1689,12 +1685,10 @@ Martyrertod
 </div>
 </>
 Martyrertod
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030978"></a><div class="item_normal" id="id_00030978"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mar<span class="kg_wake">･</span>ty<span class="kg_wake">･</span>rer<span class="kg_midasigo_gokosei">=</span>tod</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mártyrɐtoː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://Martyrertod" class="link">Märtyrertod</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Märtyrertod
 </>
 martyrertod
-@@@LINK=Martyrertod
+@@@LINK=Märtyrertod
 </>
 martyrertum
 @@@LINK=Martyrertum
@@ -1705,12 +1699,10 @@ Martyrertum
 </div>
 </>
 Martyrertum
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00030980"></a><div class="item_normal" id="id_00030980"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mar<span class="kg_wake">･</span>ty<span class="kg_wake">･</span>rer<span class="kg_wake">･</span>tum</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mártyrɐtuːm</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://Martyrertum" class="link">Märtyrertum</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=Märtyrertum
 </>
 martyrertum
-@@@LINK=Martyrertum
+@@@LINK=Märtyrertum
 </>
 martyrium
 @@@LINK=Martyrium
@@ -2087,10 +2079,10 @@ mass
 @@@LINK=Maß
 </>
 mass
-@@@LINK=Maß
+@@@LINK=maß
 </>
 mass
-@@@LINK=Maß
+@@@LINK=Maß1
 </>
 massage
 @@@LINK=Massage
@@ -2136,7 +2128,7 @@ Masse
 </div>
 </>
 masse
-@@@LINK=Masse
+@@@LINK=mäße
 </>
 masseinheit
 @@@LINK=Maßeinheit
@@ -2314,7 +2306,7 @@ massieren
 @@@LINK=massieren1
 </>
 massieren
-@@@LINK=massieren1
+@@@LINK=massieren2
 </>
 massieren1
 <div class="body_info">
@@ -2404,10 +2396,10 @@ mast
 @@@LINK=Mast1
 </>
 Mast
-@@@LINK=Mast1
+@@@LINK=Mast2
 </>
 mast
-@@@LINK=Mast1
+@@@LINK=Mast2
 </>
 Mast1
 <div class="body_info">
@@ -2754,10 +2746,10 @@ matte
 @@@LINK=Matte1
 </>
 Matte
-@@@LINK=Matte1
+@@@LINK=Matte2
 </>
 matte
-@@@LINK=Matte1
+@@@LINK=Matte2
 </>
 Matte1
 <div class="body_info">
@@ -3409,9 +3401,7 @@ maß
 </div>
 </>
 Maß
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031033"></a><div class="item_normal" id="id_00031033"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Maß<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">maːs</span></span><span class="kg_hatuon_par">］</span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mass</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mas</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">单位：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>南德·奥地利<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">1升啤酒<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00031033_Y001"></a><div class="mean_yoreiyaku" id="id_00031033_Y001"><span class="yorei_box"><span class="scope_yorei">zwei <span class="mj_em_ita">Maß</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">Bier</span><span class="kg_shoryaku_box_par">］</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">啤酒2升。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=Maß1
 </>
 Maß1
 <div class="body_info">

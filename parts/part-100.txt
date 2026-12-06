@@ -61,7 +61,7 @@ verficht
 @@@LINK=er verficht1
 </>
 verficht
-@@@LINK=er verficht1
+@@@LINK=verficht2
 </>
 verficht2
 <div class="body_info">
@@ -141,7 +141,7 @@ verflicht
 @@@LINK=er verflicht1
 </>
 verflicht
-@@@LINK=er verflicht1
+@@@LINK=verflicht2
 </>
 verflicht2
 <div class="body_info">
@@ -665,7 +665,7 @@ vergeben
 @@@LINK=vergeben1
 </>
 vergeben
-@@@LINK=vergeben1
+@@@LINK=vergeben2
 </>
 vergeben1
 <div class="body_info">
@@ -767,7 +767,7 @@ vergessen
 @@@LINK=vergessen1
 </>
 vergessen
-@@@LINK=vergessen1
+@@@LINK=vergessen2
 </>
 vergessen1
 <div class="body_info">
@@ -885,7 +885,7 @@ vergilt
 @@@LINK=er vergilt1
 </>
 vergilt
-@@@LINK=er vergilt1
+@@@LINK=vergilt2
 </>
 vergilt2
 <div class="body_info">
@@ -919,13 +919,13 @@ Vergissmeinnicht
 </div>
 </>
 vergissmeinnicht
-@@@LINK=Vergissmeinnicht
+@@@LINK=Vergißmeinnicht
 </>
 vergisst
 @@@LINK=du,ervergisst
 </>
 vergisst
-@@@LINK=du,ervergisst
+@@@LINK=vergißt
 </>
 vergittern
 <div class="body_info">
@@ -996,7 +996,7 @@ Vergleichssatz
 </div>
 </>
 vergleichssatz
-@@@LINK=Vergleichssatz
+@@@LINK=语法比较句
 </>
 vergleichsverfahren
 @@@LINK=Vergleichsverfahren
@@ -1216,7 +1216,7 @@ vergraben
 @@@LINK=vergraben1
 </>
 vergraben
-@@@LINK=vergraben1
+@@@LINK=vergraben2
 </>
 vergraben1
 <div class="body_info">
@@ -1515,10 +1515,10 @@ Verhalten
 </div>
 </>
 verhalten
-@@@LINK=Verhalten
+@@@LINK=verhalten1
 </>
 verhalten
-@@@LINK=Verhalten
+@@@LINK=verhalten2
 </>
 verhalten1
 <div class="body_info">
@@ -1646,9 +1646,7 @@ verhangen
 </div>
 </>
 verhangen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00053212"></a><div class="item_normal" id="id_00053212"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>han<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆háŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（天空）阴着<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=verhängen
 </>
 Verhangnis
 @@@LINK=Verhängnis
@@ -2988,7 +2986,7 @@ verkohlen
 @@@LINK=verkohlen1
 </>
 verkohlen
-@@@LINK=verkohlen1
+@@@LINK=verkohlen2
 </>
 verkohlen1
 <div class="body_info">
@@ -3307,7 +3305,7 @@ verladen
 @@@LINK=verladen1
 </>
 verladen
-@@@LINK=verladen1
+@@@LINK=verladen2
 </>
 verladen1
 <div class="body_info">
@@ -3444,13 +3442,13 @@ Verlass
 </div>
 </>
 verlass
-@@@LINK=Verlass
+@@@LINK=Verlaß
 </>
 verlassen
 @@@LINK=verlassen1
 </>
 verlassen
-@@@LINK=verlassen1
+@@@LINK=verlassen2
 </>
 verlassen1
 <div class="body_info">
@@ -3552,7 +3550,7 @@ verlegen
 @@@LINK=verlegen1
 </>
 verlegen
-@@@LINK=verlegen1
+@@@LINK=verlegen2
 </>
 verlegen1
 <div class="body_info">
@@ -3641,7 +3639,7 @@ verlesen
 @@@LINK=verlesen1
 </>
 verlesen
-@@@LINK=verlesen1
+@@@LINK=verlesen2
 </>
 verlesen1
 <div class="body_info">

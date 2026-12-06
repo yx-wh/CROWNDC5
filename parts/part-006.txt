@@ -171,7 +171,7 @@ Ausguss
 </div>
 </>
 ausguss
-@@@LINK=Ausguss
+@@@LINK=Ausguß
 </>
 ausguß
 @@@LINK=Ausguß
@@ -632,7 +632,7 @@ auslanderhass
 @@@LINK=Ausländerhass
 </>
 auslanderhass
-@@@LINK=Ausländerhass
+@@@LINK=Ausländerhaß
 </>
 Auslanderhaß
 @@@LINK=Ausländerhaß
@@ -714,7 +714,7 @@ Auslass
 </div>
 </>
 auslass
-@@@LINK=Auslass
+@@@LINK=Auslaß
 </>
 auslassen
 <div class="body_info">
@@ -738,7 +738,7 @@ Auslassungspunkte
 </div>
 </>
 auslassungspunkte
-@@@LINK=Auslassungspunkte
+@@@LINK=语法省略号
 </>
 auslassungszeichen
 @@@LINK=Auslassungszeichen
@@ -799,9 +799,7 @@ auslauten
 </div>
 </>
 auslauten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00003823"></a><div class="item_normal" id="id_00003823"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">aus<img src="bunri.png" alt="|" class="ico_bunri">lau<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sl<span class="mj_tie">au</span>t(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>auf <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（词语或音节）（以<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）结束<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00003823_Y001"></a><div class="mean_yoreiyaku" id="id_00003823_Y001"><span class="yorei_box"><span class="scope_yorei">“Haus” <span class="mj_em_ita">lautet</span> auf “s” <span class="mj_em_ita">aus</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">Haus这个词以s结尾。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00003823_Y002"></a><div class="mean_yoreiyaku" id="id_00003823_Y002"><span class="yorei_box"><span class="scope_yorei">ein <span class="mj_em_ita">auslautender</span> Konsonant</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">末尾辅音。</span></span></span></div></div></div></div></div></div>
-</div>
+@@@LINK=ausläuten
 </>
 Auslautverhartung
 @@@LINK=Auslautverhärtung
@@ -961,9 +959,7 @@ auslosen
 </div>
 </>
 auslosen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00003848"></a><div class="item_normal" id="id_00003848"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">aus<img src="bunri.png" alt="|" class="ico_bunri">lo<span class="kg_wake">･</span>sen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sloː<span class="mj_em_ita">z</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka7" class="link">変化 7</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">用抽签决定<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+@@@LINK=auslösen
 </>
 Ausloser
 @@@LINK=Auslöser
@@ -1622,7 +1618,7 @@ Ausrufesatz
 </div>
 </>
 ausrufesatz
-@@@LINK=Ausrufesatz
+@@@LINK=语法感叹句
 </>
 ausrufezeichen
 @@@LINK=Ausrufezeichen
@@ -1633,12 +1629,10 @@ Ausrufezeichen
 </div>
 </>
 Ausrufezeichen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00003944"></a><div class="item_normal" id="id_00003944"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Aus<span class="kg_wake">･</span>ru<span class="kg_wake">･</span>fe<span class="kg_midasigo_gokosei">=</span>zei<span class="kg_wake">･</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="mj_tie">ts</span><span class="mj_tie">ai</span>ç(ə)n</span></span><span class="kg_hatuon_par">］</span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Aus<span class="kg_wake">･</span>ru<span class="kg_wake">･</span>fungs<span class="kg_midasigo_gokosei">=</span>zei<span class="kg_wake">･</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sruːfᴜŋs<span class="mj_tie">ts</span><span class="mj_tie">ai</span>ç(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">感叹号（！）。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+@@@LINK=语法感叹号
 </>
 ausrufezeichen
-@@@LINK=Ausrufezeichen
+@@@LINK=语法感叹号
 </>
 Ausrufezeichen, Ausrufungszeichen
 @@@LINK=Ausrufezeichen
@@ -1744,7 +1738,7 @@ Aussagesatz
 </div>
 </>
 aussagesatz
-@@@LINK=Aussagesatz
+@@@LINK=语法陈述句
 </>
 aussageweise
 @@@LINK=Aussageweise
@@ -1978,7 +1972,7 @@ Ausschluss
 </div>
 </>
 ausschluss
-@@@LINK=Ausschluss
+@@@LINK=Ausschluß
 </>
 ausschluß
 @@@LINK=Ausschluß
@@ -2078,7 +2072,7 @@ Ausschuss
 </div>
 </>
 ausschuss
-@@@LINK=Ausschuss
+@@@LINK=Ausschuß
 </>
 ausschuss-sitzung
 @@@LINK=Ausschusssitzung
@@ -2286,7 +2280,7 @@ ausser
 @@@LINK=außer
 </>
 ausser
-@@@LINK=außer
+@@@LINK=äußer
 </>
 ausser-
 @@@LINK=außer-
@@ -2514,7 +2508,7 @@ Aussprache
 </div>
 </>
 aussprache
-@@@LINK=Aussprache
+@@@LINK=语法发音
 </>
 Ausspracheworterbuch
 @@@LINK=Aussprachewörterbuch
@@ -2728,7 +2722,7 @@ aussteuern
 @@@LINK=aussteuern1
 </>
 aussteuern
-@@@LINK=aussteuern1
+@@@LINK=aussteuern2
 </>
 aussteuern1
 <div class="body_info">
@@ -3472,9 +3466,7 @@ auszahlen
 </div>
 </>
 auszahlen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004234"></a><div class="item_normal" id="id_00004234"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>aus<img src="bunri.png" alt="|" class="ico_bunri">zah<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0136.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>s<span class="mj_tie">ts</span>aːlən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（支付工资等）<span class="mj_em_gothicbold">支付</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004234_Y001"></a><div class="mean_yoreiyaku" id="id_00004234_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="mj_em_ita">sein</span> Erbteil <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>支付该人的继承份额。</span></span></span></div><a name="00004234_Y002"></a><div class="mean_yoreiyaku" id="id_00004234_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> lassen</span><span class="kg_yorei_sep">/</span><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="mj_em_ita">ausgezahlt</span> bekommen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">收到<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的付款。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>に）支付应当支付的金额（通过支付来解决问题）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004234_Y003"></a><div class="mean_yoreiyaku" id="id_00004234_Y003"><span class="yorei_box"><span class="scope_yorei">einen Arbeiter <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向劳动者全额支付工资（支付完工资后解雇）。</span></span></span></div><a name="00004234_Y004"></a><div class="mean_yoreiyaku" id="id_00004234_Y004"><span class="yorei_box"><span class="scope_yorei">einen Miterben <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向共同继承人支付一定金额，以买断继承权。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">auszahlen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">相互吸引<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">划算<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…有挑战性<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004234_Y005"></a><div class="mean_yoreiyaku" id="id_00004234_Y005"><span class="yorei_box"><span class="scope_yorei">Eine solche Arbeit <span class="mj_em_ita">zahlt</span> <span class="mj_em_ita">sich</span> nicht <span class="mj_em_ita">aus</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那种活儿不划算。</span></span></span></div></div></div></div></div></div></div>
-</div>
+@@@LINK=auszählen
 </>
 auszahlung
 @@@LINK=Auszahlung
