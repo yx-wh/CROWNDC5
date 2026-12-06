@@ -1,0 +1,1482 @@
+@keyframes highlight {
+	10% {
+		/* 開始から0%-10%間の変化 */
+		background-color:#55FFFF;
+	}
+	80% {
+		/* 開始から10%-80%間の変化 */
+		background-color:#55FFFF;
+	}
+	100% {
+		/* 開始から80%-100%間の変化 */
+		background-color:transparent;
+	}
+}
+/* --- ISOLATED MAIN STYLES (.body_info) --- */
+.body_info .anchorhighlight {
+	animation:highlight 1.5s none;
+}.body_info .FindItem {
+    font-style: normal;
+	padding:3px 0;
+	background-color:#FFCC66;
+}.body_info.dark .FindItem {
+    font-style: normal;
+	padding:3px 0;
+	background-color:#ff8800;
+}.body_info .FindItem2 {
+    font-style: normal;
+	padding:3px 0;
+	background-color:#87cefa;
+}.body_info.dark .FindItem2 {
+    font-style: normal;
+	padding:3px 0;
+	background-color:#009dff;
+}.body_info {
+	color:#000000;
+	background-color:#ffffff;
+	font-size:12pt;
+    font-family:"Myfont", "Myipa", serif;
+	line-height:1.5em;
+    font-feature-settings:"palt";
+    margin:10px 10px 8px 15px;
+}.body_info .div_zero {
+  height: 5px;
+}.body_info a {
+	text-decoration:none;
+}.body_info a[href] {
+	color:#0064FF;
+    --body_color:#0064FF;
+}.body_info sup, .body_info sub {
+    font-style:normal;
+    font-weight:normal;
+    margin-left:0.1em;
+}.body_info img {
+    filter:invert(0%);
+}.body_info .title {
+    display:inline-block;
+}.body_info .kg_title_sep:after {
+    content:"\a";
+    white-space:pre;
+}.body_info .midasigo_box {
+    font-size:1.1em;
+}.body_info .kg_midasigo_sep {
+    margin-right:0.5em;
+}.body_info .hw_midasigo {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .hw_pri_1 {
+    color:red;
+}.body_info .hw_pri_2 {
+    color:red;
+}.body_info .hw_pri_3 {
+    color:red;
+}.body_info .kg_hw_pri_1 {
+    color:red;
+    font-weight:normal;
+}.body_info .kg_hw_pri_2 {
+    display:inline-block;
+    width:0.5em;
+    writing-mode:vertical-rl;
+    color:red;
+    font-weight:normal;
+}.body_info .kg_hw_pri_3 {
+    display:inline-block;
+    width:0.5em;
+    writing-mode:vertical-rl;
+    color:red;
+    font-weight:normal;
+}.body_info .kg_hw_kisoku {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .kg_hw_hukisoku {
+    font-size:0.7em;
+    vertical-align:super;
+    font-style:normal;
+}.body_info .kg_hw_hnum {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .kg_hw_kisoku + .kg_hw_hnum, .body_info .kg_hw_hukisoku + .kg_hw_hnum {
+    margin-left:0.2em;
+}.body_info .hw_ninsho {
+    font-style:italic;
+    font-weight:normal;
+    margin-right:0.2em;
+}.body_info .hw_teikansi {
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_teikansi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_bunri {
+    display:inline-block;
+    position:relative;
+    white-space:nowrap;
+    width:0.5em;
+}.body_info .kg_bunri:after {
+    content:"・";
+    display:inline-block;
+    position:absolute;
+    left:-0.1em;
+}.body_info .kg_midasigo_gokosei {
+    display:inline-block;
+    font-style:normal;
+    transform:skewY(-20deg) scale(0.9);
+}.body_info .mj_kakugobi {
+    font-style:italic;
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+    margin-right:0.2em;
+}.body_info .mean_daigogi_inline {
+    display:inline;
+}.body_info .kg_daigogi {
+    font-weight:bold;
+}.body_info .mean_gogi {
+    margin-top:0.5em;
+    margin-left:0.25em;
+}.body_info .mean_gogi_inline {
+    margin-top:0.5em;
+    margin-left:0.25em;
+}.body_info .mean_gogi_inline .kg_gogi:first-child, .body_info .kg_gogi:has(+ div) {
+    float: left;
+}.body_info .kg_gogi_num {
+    display:inline-block;
+    background-color:#000000;
+    border-radius:1.0em;
+    color:#ffffff;
+    line-height:1.0em;
+    padding:0.1em 0.15em;
+    letter-spacing:-0.1em;
+    transform:scale(0.8);
+}.body_info .mean_hukugi {
+    margin-left:1.0em;
+}.body_info .mean_hukugi_inline {
+    margin-left:1.0em;
+}.body_info .kg_hukugi {
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_hukugi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_saigi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .item_sub_betuhinsi {
+    margin-top:0.5em;
+    margin-left:0.5em;
+}.body_info .title_sub_betuhinsi {
+    margin-left:-0.5em;
+}.body_info .shw_betuhinsi {
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+}.body_info .item_sub_pri_1 .shw_betuhinsi, .body_info .item_sub_pri_2 .shw_betuhinsi, .body_info .item_sub_pri_3 .shw_betuhinsi {
+    color:red;
+}.body_info .hatuon_box {
+    margin-left:0.25em;
+    display:inline-block;
+}.body_info .kg_hatuon_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_hatuon {
+    font-weight:normal;
+    font-style:normal;
+    font-family:"Myipa", "Myfont", serif;
+}.body_info .mj_tie {
+    display:inline-block;
+    padding-bottom:0.15em;
+    white-space:nowrap;
+    border-left:0.05em solid #ffffff;
+    border-right:0.05em solid #ffffff;
+    border-bottom:1px solid #000000;
+    border-radius:0.4em;
+    line-height:1.0em;
+}.body_info .kg_hatuon_ryaku {
+    margin:0 0.1em;
+}.body_info .kana_box {
+    margin-left:0.2em;
+}.body_info .scope_kana {
+    margin-left:0.2em;
+}.body_info .kg_kana_ryaku_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_kana_siin {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .mj_kana_hanboin {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .mj_kana_onsetukaku {
+    font-weight:bold;
+}.body_info .hinsi_box_block {
+    display:block;
+    margin-left:1.0em;
+}.body_info .item_sub_yoten .hinsi_box_block {
+    display:inline;
+    margin-left:0;
+}.body_info .item_sub_yoten span+.hinsi_box_block:before {
+    content:"\a";
+    white-space:pre;
+}.body_info .kg_hinsi {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_sihai_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_junhinsi_sub_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .dosihenka_box {
+    margin-left:0.5em;
+    display:block;
+}.body_info .kg_dosihenka_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_dosihenka {
+    display:inline-block;
+    font-family:"Mygothic", sans-serif;
+    border:1px solid #000000;
+    border-radius:0.5em;
+    line-height:1.0em;
+    padding:0.1em 0.15em;
+    white-space:nowrap;
+    transform:scale(0.8);
+}.body_info .kg_dosihenka_num {
+    white-space:nowrap;
+}.body_info .kg_dosihenka_num_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_dosihenka_sub_box_semicolon:after {
+    content:"\a";
+    white-space:pre;
+}.body_info .mj_henkateikan {
+    font-style:italic;
+    margin-right:0.2em;
+}.body_info .mj_dosihenka {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_meisihenka_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_meisihenka {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_kiteigobu {
+    display:inline-block;
+    transform:scaleX(0.6);
+}.body_info .kg_midasisoto {
+    display:inline-block;
+    transform:scaleX(0.6);
+}.body_info .hw_hukusu {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_hukusu_hosoku_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_hikakuhenka_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_hikakuhenka_sub_box_num {
+    white-space:nowrap;
+}.body_info .kg_hikakuhenka_sub_box_num_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_hikakuhenka {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_daimeisihenka_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_daimeisihenka {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .mj_daimeisihenka_lightbold {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_betukei_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_eigo_box {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .kg_danseikei_box {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .mj_danseikei {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .kg_joseikei_box {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .mj_joseikei {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .kg_shukushokei_box {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .kg_kyu_box {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .kg_yoreiyaku_kaisi {
+    float:left;
+}.body_info .kg_yoreiyaku_bunrui {
+    display:none;
+}.body_info .mean_yoreiyaku {
+    margin-left:1.0em;
+}.body_info .kg_yorei_sep {
+    margin:0 0.2em;
+}.body_info .kg_yoyaku_sub_box {
+    white-space:nowrap;
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_yoyaku_sub_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .scope_yoyaku {
+    margin-left:0.5em;
+}.body_info .kg_yoyaku_kubun {
+    margin:0 0.25em 0 0.5em;
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    white-space:nowrap;
+}.body_info .kg_yoyaku_kubun_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mean_hosetu_block {
+    display:block;
+    padding-left:0.5em;
+}.body_info .kg_hosetu {
+    display:inline-block;
+    transform:scaleX(0.7);
+}.body_info .mean_hosetu .kg_hosetu, .body_info .mean_hosetu_block .kg_hosetu {
+    margin-right:0.5em;
+}.body_info .kg_hosetu_num {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .mean_hosetu .kg_hosetu_num, .body_info .mean_hosetu_block .kg_hosetu_num {
+    margin-left:-0.5em;
+    margin-right:0.5em;
+}.body_info .mean_shosaikaisetu_block {
+    display:block;
+    margin-left:0.5em;
+}.body_info .kg_shosaikaisetu {
+    display:inline-block;
+    transform:scaleX(0.7);
+}.body_info .mean_shosaikaisetu .kg_shosaikaisetu, .body_info .mean_shosaikaisetu_block .kg_shosaikaisetu {
+    margin-right:0.5em;
+}.body_info .kg_shosaikaisetu_num {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .mean_shosaikaisetu .kg_shosaikaisetu_num, .body_info .mean_shosaikaisetu_block .kg_shosaikaisetu_num {
+    margin-left:-0.5em;
+    margin-right:0.5em;
+}.body_info .group_yoten {
+    border:1px solid red;
+    margin:1.0em 0 0.5em 0;
+    padding:0.5em;
+}.body_info .logo_group_yoten {
+    position:relative;
+    top:0.5em;
+    text-align:right;
+    margin-bottom:-1.3em;
+}.body_info .kg_logo_group_yoten {
+    display:inline-block;
+    padding:0 0.2em;
+    border:1px solid #000000;
+    border-radius:0.2em;
+    background-color:#ffffff;
+    font-family:"Mygothic", sans-serif;
+    white-space:nowrap;
+    z-index:100;
+    transform:scale(0.7);
+}.body_info .kg_yoten_gogi {
+    color:red;
+    margin-right:0.5em;
+}.body_info .kg_yoten_gogi + .yoreiyaku_box, .body_info .kg_yoten_gogi + .yoreiyaku_box .mean_yoreiyaku:first-of-type {
+    display:inline;
+    margin-left:0;
+}.body_info .mean_henka_table {
+    display:table;
+    margin:0.2em 1.0em;
+    background-color:lavenderblush;
+    border-collapse:collapse;
+    border:1px solid red;
+}.body_info.dark .mean_henka_table {
+    background-color:#551122;
+    border-color:#550000;
+}.body_info .mean_henka_tr {
+    display:table-row;
+}.body_info .mean_henka_tr_block {
+    display:table-row;
+}.body_info .mean_henka_tr_border_bold {
+    display:table-row;
+}.body_info .mean_henka_tr_border_light {
+    display:table-row;
+    padding:0 0.5em;
+    border-top:1px solid #000000;
+}.body_info .mean_henka_tr_empty {
+    display:table-row;
+}.body_info .mean_henka_td {
+    display:table-cell;
+    padding:0.2em 0.5em;
+}.body_info .group_kanrengo {
+    display:table;
+    margin:0.2em 1.0em;
+    border-collapse:collapse;
+    border:1px solid red;
+}.body_info .group_kanrengo_pic {
+    margin:0.2em 1.0em;
+    padding:0 0.5em;
+    border-collapse:collapse;
+    border:1px solid red;
+}.body_info .group_kanrengo_table {
+    display:table;
+    margin:0.2em 1.0em;
+    border-collapse:collapse;
+    border:1px solid red;
+}.body_info .mean_kanrengo_midasi {
+    font-family:"Mygothic", sans-serif;
+}.body_info .mean_kanrengo_komidasi {
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_kanrengo_hukugi {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .kg_kanrengo_hukugi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .img_kanrengo {
+    max-width:75%;
+}.body_info .item_sub_seiku {
+    margin-left:0.5em;
+}.body_info .shw_seiku_midasi {
+    font-weight:bold;
+    font-style:italic;
+    font-family:"Mygothic", sans-serif;
+    margin-right:0.2em;
+}.body_info .kg_span_seiku_gogi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .hukugo_box {
+    display:block;
+    margin-left:0.5em;
+}.body_info .kg_hukugo_box {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.body_info .mean_hukugo + .mean_hukugo {
+    margin-left:1.0em;
+}.body_info .shw_hukugo_midasi {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .item_sub_sanko {
+    border-left:3px solid lightpink;
+    border-right:3px solid lightpink;
+    padding:0 calc(0.5em - 3px);
+}.body_info .kg_title_sub_sanko {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.body_info .mean_yakugo {
+    margin-left: 0.25em;
+    word-break:break-all;
+}.body_info .kg_yakugo_semicolon {
+    margin-right:0.5em;
+}.body_info .kg_yakugo_semicolon:after {
+    content:"\a";
+    white-space:pre;
+}.body_info .mean_tuduri_block {
+    display:block;
+    margin-left:0.5em;
+}.body_info .kg_tuduri {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.body_info .sansho_kakobunsi_box {
+    display:block;
+    margin-left:1.0em;
+}.body_info .kg_sansho_kakobunsi_box {
+    display: inline-block;
+    font-size: 2.5em;
+    height: 0.5em;
+    line-height: 0.5em;
+    vertical-align: middle;
+    color:red;
+}.body_info .kg_sansho_koumoku_box {
+    display:inline-block;
+    transform:scale(1.2);
+    -webkit-text-stroke:0.05em;
+}.body_info .kg_sansho_sanko_box {
+    display: inline-block;
+    font-size: 2.5em;
+    height: 0.5em;
+    line-height: 0.5em;
+    vertical-align: middle;
+}.body_info .kg_link {
+    margin-left:0.3em;
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.8em;
+}.body_info .kg_gogen_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_em_bold {
+    font-weight:bold;
+}.body_info .mj_em_ita {
+    font-style:italic;
+    margin-right:0.2em;
+}.body_info .mj_em_boldita {
+    font-style:italic;
+    font-weight:bold;
+    margin-right:0.2em;
+}.body_info .mj_em_gothicbold {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.body_info .mean_yakugo > .mj_em_gothicbold, .body_info .scope_yoyaku > .mj_em_gothicbold, .body_info .mean_yoyaku_kubun > .mj_em_gothicbold {
+    color:red;
+}.body_info .mj_em_strong {
+    font-weight:bold;
+}.body_info .kg_hosokusetumei_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_shoryaku_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_iikae_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_patternlogo {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_patternlogo_num {
+    position:relative;
+    top:-0.3em;
+    font-size:0.8em;
+}.body_info .kg_logo_tuduri {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_logo_sanko {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_logo_zu {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_logo_seiku {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+}.body_info .kg_logo_setu {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em 0.3em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.75);
+    white-space:nowrap;
+}.body_info .kg_logo_bunpo {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_logo_kyu {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .kg_logo_ryaku {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.body_info .kg_logo_kigo {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em 0.3em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.75);
+    white-space:nowrap;
+}.body_info .kg_logo_shosai {
+    display:inline-block;
+    transform:scaleX(0.6);
+}.body_info .kg_logo_kanren {
+    white-space:nowrap;
+    margin-right:-1.0em;
+}.body_info .kg_logo_kanren:after {
+    content:"■";
+    display:inline-block;
+    position:relative;
+    left:-1.0em;
+    transform:scale(0.6);
+}.body_info .kg_senmon_box_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_senmon {
+    white-space:nowrap;
+}.body_info .mj_senmon_body {
+    display:inline-flex;
+    flex-direction:column;
+    vertical-align:super;
+    font-style:normal;
+}.body_info .mj_senmon {
+    font-size:0.5em;
+    line-height:1.0em;
+}.body_info .kg_koyumesi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_sansho_daigogi {
+    font-weight:bold;
+}.body_info .kg_sansho_hukugi {
+    font-weight:bold;
+    font-family:"Mygothic", sans-serif;
+}.body_info .kg_sansho_hukugi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_sansho_saigi_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .kg_ryakugozenkei_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .scope_ruby {
+    white-space:nowrap;
+}.body_info .kg_ruby_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .mj_ruby_body {
+    display:inline-flex;
+    flex-direction:column;
+    vertical-align:super;
+    font-style:normal;
+}.body_info .mj_ruby {
+    font-size:0.5em;
+    line-height:1.0em;
+}.body_info .kg_pattern {
+    font-style:italic;
+    white-space:nowrap;
+    margin-right:0.2em;
+}.body_info .kg_pattern_num {
+    display:inline-block;
+    position:relative;
+    top:-0.3em;
+    margin-left:0.25em;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .mj_bunsu {
+    white-space:nowrap;
+}.body_info .mj_bunsu_bunsi {
+    display:inline-block;
+    position:relative;
+    top:-0.5em;
+    left:0.1em;
+    font-size:0.7em;
+}.body_info .mj_bunsu_bunbo {
+    display:inline-block;
+    position:relative;
+    top:0.1em;
+    left:-0.1em;
+    font-size:0.7em;
+}.body_info .mj_hnum {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+    margin-left:0.1em;
+}.body_info .cut_box {
+    display:inline-block;
+}.body_info .img_cut {
+    width:100%;
+    height:auto!important;
+}.body_info .item_grammar .img_cut {
+    width:20.0em;
+}.body_info .mean_cut {
+    text-align:center;
+    display:block;
+}.body_info .kg_jokon {
+    vertical-align:super;
+    font-style:normal;
+    font-size:0.7em;
+}.body_info .kg_sc {
+    font-variant:small-caps;
+}.body_info .kg_dogihosetu_par {
+    font-style:normal;
+    font-weight:normal;
+}.body_info .gj_svg, .body_info .gj_svg_box svg, .body_info .gj_svg_box img {
+    display:inline-block;
+    position:relative;
+    top:0.1em;
+    height:1.0em;
+    width:1.0em;
+    filter:invert(0%);
+}.body_info .gj_png {
+    display:inline-block;
+    height:1.0em;
+}.body_info .mj_backslash {
+    font-family:"Times New Roman";
+}.body_info .ico_sound {
+    display:inline-block;
+    position:relative;
+    top:0.1em;
+    height:1.0em;
+    margin-right:0.2em;
+    filter:invert(0%);
+}.body_info .ico_taigigo {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.body_info .ico_ruigigo {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.body_info .ico_bunri {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.body_info .hw_pri_1 .ico_bunri, .body_info .hw_pri_2 .ico_bunri, .body_info .hw_pri_3 .ico_bunri, .body_info .item_sub_pri_1 .shw_betuhinsi .ico_bunri, .body_info .item_sub_pri_2 .shw_betuhinsi .ico_bunri, .body_info .item_sub_pri_3 .shw_betuhinsi .ico_bunri {
+    filter:invert(0.5) sepia(1) brightness(0.8) contrast(7) hue-rotate(-30deg);
+}.body_info .ico_kanren {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.body_info a[href] .ico_kanren {
+    filter:invert(0.5) sepia(1) brightness(0.8) contrast(10) hue-rotate(205deg);
+}.body_info.dark a[href] .ico_kanren {
+    filter: invert(0.5) sepia(1) brightness(0.9) contrast(9);
+}.body_info .ico_smallkagi_l {
+    display:inline-block;
+    height:1.0em;
+}.body_info .ico_smallkagi_r {
+    display:inline-block;
+    height:1.0em;
+}.body_info .item_grammar .kg_grammar_mark:before {
+    content:"\a";
+    display:block;
+    margin-top:0.25em;
+}
+/* --- ISOLATED INDEX STYLES (.midashi_info_appendix) --- */
+.midashi_info_appendix .FindItem {
+	font-weight:bold;
+	color:black;
+	border: 1px solid #FFCC66;
+	padding:1px;
+	background-color:#FFCC66;
+	-webkit-border-radius: 0.2em;
+	-webkit-box-shadow: 2px 2px 1px #666666;
+}.midashi_info_appendix .FindItem2 {
+	font-weight:bold;
+	color:black;
+	border: 1px solid #CCCCCC;
+	padding:1px;
+	background-color:#FFFFFF;
+	-webkit-box-shadow: 1px 1px 1px #888888;
+}.midashi_info_appendix {
+	margin:0;
+	color:#000000;
+	background-color:#ffffff;
+	font-size:12pt;
+	line-height:1.5em;
+}.midashi_info_appendix a {
+	text-decoration:none;
+}.midashi_info_appendix a[href] {
+	color:#0064FF;
+}.midashi_info_appendix {
+    margin:0.4em 0.6em 4.0em 0.6em;
+    font-family:"Myfont", "Myipa", serif;
+    font-feature-settings:"palt";
+}.midashi_info_appendix .midashi_grammar_note {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.4em;
+    text-align:center;
+}.midashi_info_appendix .midashi_hanrei {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.4em;
+    text-align:center;
+}.midashi_info_appendix .midashi_hatuon {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.4em;
+    text-align:center;
+}.midashi_info_appendix .midashi_henka {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.4em;
+    text-align:center;
+}.midashi_info_appendix .midashi_maegaki {
+    font-size:1.15em;
+    letter-spacing:0.75em;
+    text-align:center;
+    line-height:2.0em;
+}.midashi_info_appendix .midashi_seishoho {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.4em;
+    text-align:center;
+}.midashi_info_appendix .midashi_sub_hatuon_sho {
+    margin:0.5em 0;
+}.midashi_info_appendix .hw_cook {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.1em;
+}.midashi_info_appendix .hw_everyday {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.1em;
+}.midashi_info_appendix .hw_grammar_betu {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.1em;
+}.midashi_info_appendix .honbun_hanrei {
+    padding:0.5em;
+}.midashi_info_appendix .honbun_maegaki {
+    padding:0.5em;
+}.midashi_info_appendix .gj_svg, .midashi_info_appendix .gj_svg_box svg, .midashi_info_appendix .gj_svg_box img {
+    display:inline-block;
+    height:1.0em;
+    width:1.0em;
+}.midashi_info_appendix .hatuon_cut_box {
+    margin-left:1.0em;
+    margin-top:0.5em;
+}.midashi_info_appendix .ico_sound {
+    display:inline-block;
+    height:1.1em;
+}.midashi_info_appendix .ico_bunri {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.midashi_info_appendix .ico_taigigo {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.midashi_info_appendix .ico_ruigigo {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.midashi_info_appendix .ico_kanren {
+    display:inline-block;
+    position:relative;
+    height:1.0em;
+    top:0.1em;
+}.midashi_info_appendix .ico_smallkagi_l {
+    display:inline-block;
+    height:1.0em;
+}.midashi_info_appendix .ico_smallkagi_r {
+    display:inline-block;
+    height:1.0em;
+}.midashi_info_appendix .img_hatuon_cut {
+    max-width:100%;
+}.midashi_info_appendix .kg_hanrei_logo_bomidashi {
+    -webkit-text-stroke:0.1em;
+}.midashi_info_appendix .kg_hanrei_logo_bunri {
+    margin-right:-0.45em;
+    white-space:nowrap;
+}.midashi_info_appendix .kg_hanrei_logo_bunri:after {
+    content:"・";
+    display:inline-block;
+    position:relative;
+    left:-0.45em;
+}.midashi_info_appendix .kg_hanrei_logo_eigo {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_gokosei {
+    display:inline-block;
+    font-style:normal;
+    transform:skewY(-20deg) scale(0.9);
+}.midashi_info_appendix .kg_hanrei_logo_hukisoku {
+    font-size:0.7em;
+    vertical-align:super;
+}.midashi_info_appendix .kg_hanrei_logo_kisoku {
+    font-size:0.7em;
+    vertical-align:super;
+}.midashi_info_appendix .kg_hanrei_logo_hukugo {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.midashi_info_appendix .kg_hanrei_logo_joseikei {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_kigo {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em 0.3em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.75);
+    white-space:nowrap;
+    vertical-align:text-bottom;
+}.midashi_info_appendix .kg_hanrei_logo_kyu {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_point {
+    display:inline-block;
+    padding:0 0.2em;
+    margin:0 -0.75em;
+    border:1px solid #000000;
+    border-radius:0.2em;
+    background-color:#ffffff;
+    white-space:nowrap;
+    z-index:100;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_pri1 {
+    display:inline-block;
+    width:1.0em;
+    writing-mode:vertical-rl;
+    vertical-align:top;
+}.midashi_info_appendix .kg_hanrei_logo_pri2 {
+    display:inline-block;
+    width:1.0em;
+    writing-mode:vertical-rl;
+    vertical-align:top;
+}.midashi_info_appendix .kg_hanrei_logo_pri3 {
+    display:inline-block;
+    width:1.0em;
+    writing-mode:vertical-rl;
+    vertical-align:top;
+}.midashi_info_appendix .kg_hanrei_logo_ryaku {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_sansho {
+    display:inline-block;
+    transform:scale(1.2);
+    -webkit-text-stroke:0.05em;
+}.midashi_info_appendix .kg_hanrei_logo_shosaikaisetu {
+    display:inline-block;
+    transform:scaleX(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_shukusho {
+    display:inline-block;
+    padding:0.1em;
+    border:1px solid #000000;
+    border-radius:1.0em;
+    line-height:1.0em;
+    transform:scale(0.7);
+}.midashi_info_appendix .kg_hanrei_logo_tuduri {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.midashi_info_appendix .kg_hanrei_num {
+    margin-right:0.25em;
+    color:red;
+    margin-left:-1.25em;
+}.midashi_info_appendix .kg_hanrei_sub_num {
+    margin-left:-1.25em;
+    margin-right:0.25em;
+}.midashi_info_appendix .kg_hatuon_gokosei {
+    display:inline-block;
+    font-style:normal;
+    transform:skewY(-20deg) scale(0.9);
+}.midashi_info_appendix .kg_hatuon_sho_num {
+    margin-right:1.0em;
+    font-family:"Mygothic", sans-serif;
+    font-size:1.15em;
+    color:red;
+}.midashi_info_appendix .kg_hatuon_setsu_num {
+    position:relative;
+    left:-1.0em;
+    font-family:"Mygothic", sans-serif;
+    color:red;
+}.midashi_info_appendix .kg_henka_cap_gnum {
+    margin-right:1.0em;
+}.midashi_info_appendix .kg_henka_num {
+    margin-right:1.0em;
+    color:red;
+    font-weight:bold;
+}.midashi_info_appendix .kg_hinsi {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid #000000;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    vertical-align:text-bottom;
+}.midashi_info_appendix .kg_kanrengo_midasi {
+    white-space:nowrap;
+    margin-right:-1.0em;
+    color:red;
+}.midashi_info_appendix .kg_kanrengo_midasi:after {
+    content:"■";
+    display:inline-block;
+    position:relative;
+    left:-1.0em;
+    color:red;
+    transform:scale(0.6);
+}.midashi_info_appendix .kg_logo_sanko {
+    display:inline-block;
+    height:1.0em;
+    padding:0.1em;
+    line-height:1.0em;
+    border:1px solid red;
+    border-radius:0.25em;
+    font-family:"Mygothic", sans-serif;
+    transform:scale(0.8);
+    white-space:nowrap;
+    color:red;
+}.midashi_info_appendix .kg_pattern {
+    font-style:italic;
+    white-space:nowrap;
+    margin-right:0.2em;
+}.midashi_info_appendix .kg_pattern_num {
+    display:inline-block;
+    position:relative;
+    top:-0.3em;
+    margin-left:0.25em;
+    font-style:normal;
+    font-size:0.7em;
+}.midashi_info_appendix .kg_seishoho_gogi_num {
+    margin-right:1.0em;
+}.midashi_info_appendix .kg_seishoho_gogi_num_rpar {
+    margin-right:1.0em;
+    font-weight:bold;
+}.midashi_info_appendix .kg_seishoho_sho_num {
+    margin-right:1.0em;
+}.midashi_info_appendix .kg_shosaikaisetu {
+    display:inline-block;
+    transform:scaleX(0.7);
+}.midashi_info_appendix .kg_shosaikaisetu_num {
+    vertical-align:super;
+    font-size:0.7em;
+}.midashi_info_appendix .kg_ruigigo_box {
+    margin-right:0.2em;
+    font-size:0.6em;
+    letter-spacing:-0.4em;
+    white-space:nowrap;
+}.midashi_info_appendix .kg_ruigigo_box_center {
+    display:inline-block;
+    transform:scale(0.8);
+}.midashi_info_appendix .kg_ruigigo_box_left {
+    display:inline-block;
+    transform:scale(0.8);
+}.midashi_info_appendix .kg_ruigigo_box_right {
+    display:inline-block;
+    transform:scale(0.7,1.6);
+}.midashi_info_appendix .kg_taigigo_box {
+    margin-right:0.2em;
+    font-size:0.6em;
+    letter-spacing:-0.4em;
+    white-space:nowrap;
+}.midashi_info_appendix .kg_taigigo_box_center {
+    display:inline-block;
+    transform:scale(0.8);
+}.midashi_info_appendix .kg_taigigo_box_left {
+    display:inline-block;
+    transform:scale(0.7,1.6);
+}.midashi_info_appendix .kg_taigigo_box_right {
+    display:inline-block;
+    transform:scale(0.7,1.6);
+}.midashi_info_appendix .mean_grammar_note {
+    padding-left:1.0em;
+    margin-top:0.5em;
+}.midashi_info_appendix .mean_hanrei_ind_01 {
+    padding-left:1.0em;
+}.midashi_info_appendix .mean_hanrei_ind_11 {
+    padding-left:1.0em;
+}.midashi_info_appendix .mean_hanrei_ind_12 {
+    padding-left:2.25em;
+}.midashi_info_appendix .mean_hanrei_ind_22 {
+    padding-left:2.0em;
+}.midashi_info_appendix .mean_hatuon_cap {
+    margin-top:0.5em;
+    margin-left:2.0em;
+}.midashi_info_appendix .mean_hatuon_normal {
+    padding-left:1.0em;
+}.midashi_info_appendix .mean_hatuon_setu_title {
+    padding-left:1.0em;
+    font-family:"Mygothic", sans-serif;
+    color:red;
+}.midashi_info_appendix .mean_hatuon_shosai {
+    margin-left:1.0em;
+}.midashi_info_appendix .mean_hatuon_shosai .kg_shosaikaisetu_num {
+    margin-right:1.0em;
+}.midashi_info_appendix .mean_henka_cap {
+    margin:0.5em 0;
+    font-family:"Mygothic", sans-serif;
+    font-size:1.15em;
+    font-weight:bold;
+}.midashi_info_appendix .mean_maegaki_indent {
+    text-indent:1.0em;
+    margin-bottom:0.5em;
+}.midashi_info_appendix .mean_maegaki_right {
+    text-align:right;
+    margin-right:0.5em;
+}.midashi_info_appendix .mean_maegaki_sho {
+    margin-bottom:0.5em;
+}.midashi_info_appendix .mean_seishoho_normal {
+    padding-left:1.0em;
+}.midashi_info_appendix .mean_seishoho_sho_title {
+    margin:0.5em 0;
+    font-family:"Mygothic", sans-serif;
+    font-size:1.15em;
+    color:red;
+}.midashi_info_appendix .mean_sho_title {
+    margin:0.5em 0;
+    font-family:"Mygothic", sans-serif;
+    font-size:1.15em;
+    font-weight:bold;
+    color:red;
+}.midashi_info_appendix .mj_em_bold {
+    font-weight:bold;
+}.midashi_info_appendix .mj_em_gothicbold {
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+}.midashi_info_appendix .mj_em_ita {
+    font-style:italic;
+    margin-right:0.1em;
+}.midashi_info_appendix .mj_em_uline {
+    text-decoration:underline;
+}.midashi_info_appendix .mj_hatuon {
+    font-family:"Myipa", "Myfont", serif;
+}.midashi_info_appendix .mj_henka_kihon {
+    font-family:"Mygothic", sans-serif;
+}.midashi_info_appendix .mj_henka_kihon_jpn {
+    margin-left:1.0em;
+}.midashi_info_appendix .mj_kana_hanboin {
+    vertical-align:super;
+    font-size:0.7em;
+}.midashi_info_appendix .mj_kana_onsetukaku {
+    font-weight:bold;
+}.midashi_info_appendix .mj_kana_siin {
+    vertical-align:super;
+    font-size:0.7em;
+}.midashi_info_appendix .mj_tie {
+    display:inline-block;
+    padding-bottom:0.15em;
+    white-space:nowrap;
+    border-left:0.05em solid #ffffff;
+    border-right:0.05em solid #ffffff;
+    border-bottom:1px solid #000000;
+    border-radius:0.4em;
+    line-height:1.0em;
+}.midashi_info_appendix .scope_hatuon_cut_cap {
+    display:block;
+    margin-left:1.0em;
+}.midashi_info_appendix .scope_hatuon_mdsstyle {
+    margin:0 0.2em;
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-size:1.1em;
+}.midashi_info_appendix .scope_hatuon_mdsstyle_ita {
+    margin-right:0.15em;
+    font-family:"Mygothic", sans-serif;
+    font-weight:bold;
+    font-style:italic;
+}.midashi_info_appendix .scope_ruby {
+    white-space:nowrap;
+}.midashi_info_appendix .kg_ruby_par {
+    font-style:normal;
+    font-weight:normal;
+}.midashi_info_appendix .mj_ruby_body {
+    display:inline-flex;
+    flex-direction:column;
+    vertical-align:super;
+}.midashi_info_appendix .mj_ruby {
+    font-size:0.5em;
+    line-height:1.0em;
+}.midashi_info_appendix .shw_hatuon_sho {
+    font-family:"Mygothic", sans-serif;
+    font-size:1.15em;
+    color:red;
+}.midashi_info_appendix .table_hatuon {
+    margin-left:1.0em;
+    border-collapse:collapse;
+    vertical-align:text-top;
+    font-family:"Myipa", "Myfont", serif;
+}.midashi_info_appendix .table_henka {
+    width:100%;
+    margin-top:0.5em;
+    border-collapse:collapse;
+}.midashi_info_appendix .table_henka td {
+    padding:0.15em;
+    vertical-align:bottom;
+}.midashi_info_appendix .tr_henka_head {
+    font-family:"Mygothic", sans-serif;
+    border:1px solid black;
+}.midashi_info_appendix .tr_henka_subhead {
+    font-family:"Mygothic", sans-serif;
+}.midashi_info_appendix .tr_henka_subhead td {
+    border:1px solid black;
+}.midashi_info_appendix .tr_henka_kisoku {
+    border:1px solid black;
+}.midashi_info_appendix .tr_henka_kihon {
+    border:1px solid black;
+    border-bottom:none;
+}.midashi_info_appendix .tr_henka_main {
+    border:1px solid black;
+    border-bottom:none;
+}.midashi_info_appendix .tr_henka_main:last-child {
+    border-bottom:1px solid black;
+}.midashi_info_appendix .tr_henka_main td:nth-child(2n+2) {
+    border-right:1px solid black;
+}.midashi_info_appendix .tr_henka_chu {
+    border:1px solid black;
+    border-top:none;
+}.midashi_info_appendix .td_hatuon {
+    border:1px solid black;
+}.midashi_info_appendix .td_hatuon_notop {
+    border:1px solid black;
+    border-top:none;
+}.midashi_info_appendix .td_hatuon_nobottom {
+    border:1px solid black;
+    border-bottom:none;
+}.midashi_info_appendix .td_hatuon_notopbottom {
+    border:1px solid black;
+    border-width:0 1px;
+}.midashi_info_appendix .item_hatuon td {
+    vertical-align:text-top;
+}.midashi_info_appendix table#crcj4-HK-HYOU01 {
+    text-align:center;
+}.midashi_info_appendix table#crcj4-HK-HYOU02 td:first-child[rowspan] {
+    width:1.1em;
+    text-align:center;
+    vertical-align:middle;
+}.midashi_info_appendix table#crcj4-HK-HYOU02 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU03 td:first-child[rowspan] {
+    width:1.1em;
+    text-align:center;
+    vertical-align:middle;
+}.midashi_info_appendix table#crcj4-HK-HYOU03 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU04 td:first-child[rowspan] {
+    width:1.1em;
+    text-align:center;
+    vertical-align:middle;
+}.midashi_info_appendix table#crcj4-HK-HYOU04 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_1 td:first-child[rowspan] {
+    width:1.1em;
+    text-align:center;
+    vertical-align:middle;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_1 td:first-child[rowspan="2"] {
+    text-align:left;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_1 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_2 td:first-child[rowspan] {
+    width:1.1em;
+    text-align:center;
+    vertical-align:middle;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_2 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_2 tr:last-child {
+    border-bottom:1px solid black;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_3 td:first-child[rowspan="2"] {
+    text-align:left;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_3 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_4 td:first-child[rowspan="2"] {
+    text-align:left;
+}.midashi_info_appendix table#crcj4-HK-HYOU05_4 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU06 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU07 tr:first-child {
+    white-space:nowrap;
+}.midashi_info_appendix table#crcj4-HK-HYOU08 td {
+    white-space:nowrap;
+}
+/* --- GLOBAL FIX FOR SVG AND MOBILE PHONETIC ACCENT OVERLAP --- */
+.body_info img[src*=".svg"], .midashi_info_appendix img[src*=".svg"] {
+    height: 1em;
+    width: auto;
+    display: inline-block;
+    vertical-align: -0.1em;
+}
+.body_info span[class*="_acute"], .midashi_info_appendix span[class*="_acute"],
+.body_info span[class*="_grave"], .midashi_info_appendix span[class*="_grave"],
+.body_info span[class*="_circ"], .midashi_info_appendix span[class*="_circ"],
+.body_info span[class*="_tilde"], .midashi_info_appendix span[class*="_tilde"],
+.body_info span[class*="_uml"], .midashi_info_appendix span[class*="_uml"],
+.body_info span[class*="_macr"], .midashi_info_appendix span[class*="_macr"] {
+    display: inline-block !important;
+    white-space: nowrap !important;
+    padding-right: 0.15em !important;
+    margin-right: 0.05em !important;
+}
+
+
+/* ---- Ciyue dark mode (auto-added) ---------------------------------- */
+/* Active only while the app is in dark mode: Ciyue puts a "ciyue-dark"
+   class on <html> because the WebView's prefers-color-scheme follows the
+   OS, not the app theme. Colours only -- no filter/invert. */
+
+html.ciyue-dark body {
+  background: #17191d !important;
+  color: #e6e6e6 !important;
+}
+
+html.ciyue-dark div,
+html.ciyue-dark p,
+html.ciyue-dark span,
+html.ciyue-dark section,
+html.ciyue-dark article,
+html.ciyue-dark li,
+html.ciyue-dark td,
+html.ciyue-dark th { background-color: transparent !important; }
+
+html.ciyue-dark a { color: #79b8ff !important; }
+
+html.ciyue-dark table,
+html.ciyue-dark td,
+html.ciyue-dark th,
+html.ciyue-dark hr,
+html.ciyue-dark fieldset { border-color: #3b4048 !important; }
+
+html.ciyue-dark img,
+html.ciyue-dark svg,
+html.ciyue-dark video,
+html.ciyue-dark canvas {
+  background: transparent !important;
+  filter: none !important;
+}
+
+/* Legacy presentational hints (<font color>) would otherwise stay black. */
+/* Only neutralise black <font color> text; coloured <font> tags keep their
+   meaning (many dictionaries encode POS/definitions with them). */
+html.ciyue-dark font[color="black"],
+html.ciyue-dark font[color="Black"],
+html.ciyue-dark font[color="#000"],
+html.ciyue-dark font[color="#000000"] { color: #e6e6e6 !important; }
+/* ------------------------------------------------------------------ */
+
+
+/* Ciyue dark tuning: black text on .body_info / appendix blocks. */
+html.ciyue-dark .body_info,
+html.ciyue-dark .midashi_info_appendix,
+html.ciyue-dark .midashi_info_appendix .FindItem,
+html.ciyue-dark .midashi_info_appendix .FindItem2 { color: #e6e6e6 !important; }
+html.ciyue-dark .body_info .kg_gogi_num { background-color: #3b4048 !important; }

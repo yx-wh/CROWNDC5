@@ -1,0 +1,1087 @@
+语法现在完成时
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000087"></a><div class="item_grammar" id="id_10000087"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>现在完成时</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Perfekt<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">直陈式的六种时态之一 (⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo7" class="link">附表<span class="mj_em_bold">8</span></a></span>). 由完成体助动词（haben、sein）的现在时形式和过去分词构成。在主句形式中，助动词和过去分词构成框架结构。他<span class="mj_em_ita">hat</span> das Buch <span class="mj_em_ita">gelesen</span>。（他读了那本书）他<span class="mj_em_ita">ist</span> ins Kino <span class="mj_em_ita">gegangen</span>.（他去看电影了）。在从句形式中，完成体助动词的定形（定动词）位于句末。尽管他那本书<span class="mj_em_ita">gelesen hat</span>／weil er ins Kino <span class="mj_em_ita">gegangen ist</span>但是，⇒<span class="scope_sansho"><a href="bword://双重不定式结构" class="link">双重不定式结构</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>现在完成时表示动作已经结束。动作结束的时间是在过去、现在还是将来，由语境和时间副词来表明。可区分出以下三种用法。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>用来表述过去的事情。表示过去时的时态有现在完成时和过去时，但在口语中一般使用现在完成时。因此，现在完成时常被称为“会话体过去时”。这暗示着该事情与当前的情况或立场密不可分，其结果也一直影响到现在。Gestern hat er das Auto gekauft.（他昨天买了那辆车。）Mein Wagen ist heute morgen nicht angesprungen.（我的车今早没打着。）不过，在引语中的助动词，以及主要动词 haben、sein、sagen、lassen、wissen 等，往往使用过去时。Er war bei mir.（他当时在我这儿。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>与表示将来时间点的副词连用，表示将来完成（作为将来完成时的替代形式）。Morgen abend haben wir es geschafft.（明天傍晚时，我们就已经完成了。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>现在完成时用于时间状语从句中，用以表示该从句与主句的现在时之间的时间先后关系。Seit ich ihn gesehen habe, schätze ich ihn.（自从见到他以来，我就很看重他）。⇒haben, sein<sup>1</sup>; <span class="scope_sansho"><a href="bword://时态呼应" class="link">时间的呼应</a></span>.</span></div></div>
+</div>
+</>
+语法理由句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000410"></a><div class="item_grammar" id="id_10000410"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>理由句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://原因句" class="link">因由文</a></span>.</span></div></div>
+</div>
+</>
+语法阳性
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000233"></a><div class="item_grammar" id="id_10000233"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>阳性</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>maskulin<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">语法上的性之一。名词具有固有的性（⇒<span class="scope_sansho"><a href="bword://阳性名词" class="link">阳性名词</a></span>定冠词的阳性形式是 der。冠词、代词和形容词与阳性名词（或自然性别）保持一致，呈阳性形式。</span></div></div>
+</div>
+</>
+语法阳性名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000235"></a><div class="item_grammar" id="id_10000235"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>阳性名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>maskulines Substantiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">对于人和动物而言，这几乎与自然性别一致。例如：Vater、Sohn、Lehrer、Bulle、Hahn、Kater、Stier 等。例外有 die Wache、das Männlein 等。</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>存在若干在语义上相关的领域，这些领域以男性名词来表示。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>星期名称・月份名称・四季名称：星期一，一月，春季。不过，周、年、春季。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>方位・季风・气象现象：东方，西南，焚风，信风，台风，冰雹，雨，雪。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>矿物与岩石名称：钻石、花岗岩、石灰、砾石、硫磺。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>酒精饮料名称：白兰地、朗姆酒、烈酒、葡萄酒、伏特加。不过，还有啤酒、白啤酒。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅴ<span class="kg_grammar_gogi_par">)</span></span>货币名称：美元、日元、法郎、先令。不过，马克、英镑。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅵ<span class="kg_grammar_gogi_par">)</span></span>许多山名：布罗肯山、勃朗峰。不过，马特洪峰、楚格峰。</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>派生名词。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>由动词词干直接派生、不带词尾的动作名词：如 Besuch、Gang、Kuss、Schwung、Sprung、Zug 等，数量众多。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>构成阳性名词的派生词尾。⇒<span class="scope_sansho"><a href="bword://派生名词" class="link">派生名词</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>带有派生词尾 -and、-ant、-ist、-iker、-et、-är、-eur、-ör、-or、-ast、-at、-ier、-ismus、-loge 的外来名词：如 Pianist、Offizier、Motor、Fanatiker、Geologe 等。</span></div></div>
+</div>
+</>
+语法阳性弱变化名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000234"></a><div class="item_grammar" id="id_10000234"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>阳性弱变化名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>schwaches Maskulinum<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">在第二格、第三格、第四格中，名词<span class="mj_em_bold">～en</span>或者<span class="mj_em_bold">～n</span>带格语尾的阳性名词 (⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo1" class="link">附表<span class="mj_em_bold">2-1 A</span>④⑤</a></span>). 复数形式一律为<span class="mj_em_bold">～[e]n</span>是这种类型。在本书中<span class="kg_hinsi g-m">♂</span> <span class="mj_em_bold">～en／～en</span>，或者<span class="kg_hinsi g-m">♂</span> <span class="mj_em_bold">～n／～n</span>以…表示。阳性名词，末尾为<span class="mj_em_bold">-e</span>除 Käse 外，所有名词都属于这一类型。此外，带有外来派生词尾 -ant、-and、-ent、-et、-ist、-nom、-oge 等的名词也属于这一类型。这些名词大多表示人或动物。人：Junge、Franzose、Kunde<sup>1</sup>， Narr， Neffe， Zeuge；（外来系：）Biologe， Journalist， Philosoph， Soldat， Student 等。动物：Affe， Bär， Hase， Rabe；（外来系：）Elefant， Leopard。在外来系中，也有一些不属于人或动物的名词，如 Automat， Planet， Komet 等。</span></div></div>
+</div>
+</>
+语法缩写
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000409"></a><div class="item_grammar" id="id_10000409"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>缩写</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Abkürzung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">略记的词语。缩略语除了带有省略号（句点）的原始缩略语、不带省略号的单位名称等之外，还有由原词首字母连缀而成的首字母缩略词，以及将原词的部分音节合并而成的缩略语。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>带有省略号的缩略语按原词形式来读。如 Abb. (=Abbildung)、Anm. (=Anmerkung)、ca. (=circa)、d.h. (=das heißt)、S. (=Seite)、u. (=und)、z.B. (=zum Beispiel)、usw. (=und so weiter) 等。不过，也有一些被视为首字母缩略词。a.D. (=außer Dienst 或<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">aːdéː</span></span><span class="kg_hatuon_par">］</span></span>), i.A. (= 受托 或<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">iː | áː</span></span><span class="kg_hatuon_par">］</span></span>) 等等。在专有名词的缩写形式中，用第二格<span class="mj_em_bold">～s</span>使用。Sh.s Dramen（=莎士比亚戏剧）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>单位缩写。不使用省略符号。如 kg、cm、km/h（=每小时公里数）、DM 等。元素名称亦如此：He（=氦）、Na（=钠）等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>首字母缩略词和缩写词不使用省略号。Pkw<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">péːkaːveː</span></span><span class="kg_hatuon_par">］</span></span>, BGB <span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">beːgeːbéː</span></span><span class="kg_hatuon_par">］</span></span>，斯塔西等。⇒<span class="scope_sansho"><a href="bword://首字母缩略词" class="link">首字母缩略词</a></span>, <span class="scope_sansho"><a href="bword://缩略词" class="link">缩写词</a></span>, <span class="scope_sansho"><a href="bword://语法句点" class="link">句号</a></span>.</span></div></div>
+</div>
+</>
+语法疑问代词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000055"></a><div class="item_grammar" id="id_10000055"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>疑问代词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Interrogativpronomen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">用于引导补充疑问句的代词。共有 wer、was、welcher、was für [ein] 四种。格变化 ⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo4" class="link">附表<span class="mj_em_bold">3-6</span></a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>wer 和 was 独立地（以名词形式）使用。wer 表示“人”，was 表示“事物（事情）”。<span class="mj_em_ita">Wer</span>谁这么说的？（谁说了这话？）<span class="mj_em_ita">Was</span>这是吗？（那是什么？）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>welcher 既可用作附加语，也可独立使用，通常表示从同类事物中进行选择。作附加语时：<span class="mj_em_ita">Welches</span>汽车？（哪辆车）。独立的：<span class="mj_em_ita">Welchen</span>我们要选哪个呢？（我们选哪个好呢？）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>“was für [ein]”仅用作附加语，用于询问人或事物的性质、种类。<span class="mj_em_ita">Was für ein</span>车？(什么样的车)<span class="mj_em_ita">Was für</span>声音？（什么声音）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>Welch 和 Was für [ein] 也能构成感叹句。<span class="mj_em_ita">Welch</span>真幸运！（多么幸福啊）<span class="mj_em_ita">Was für eine</span>惊喜！（真是意想不到啊）。⇒<span class="scope_sansho"><a href="bword://补充疑问句" class="link">补充疑问句</a></span>.</span></div></div>
+</div>
+</>
+语法疑问副词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000057"></a><div class="item_grammar" id="id_10000057"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>疑问副词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Interrogativadverb／Frageadverb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">用于引出补充性疑问句的副词。用于询问时间、地点、方向、方式、原因等：如 wann、wo、wie、warum、woher、wohin、weshalb、wieso 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>疑问代词 was 与介词的融合形式：womit、wovon 等。<span class="mj_em_ita">Womit</span>您在忙什么？（您在做什么呢？）⇒<span class="scope_sansho"><a href="bword://补充疑问句" class="link">补充疑问句</a></span>, <span class="scope_sansho"><a href="bword://代词与介词的融合形式" class="link">融合形式（代词与介词）</a></span>).</span></div></div>
+</div>
+</>
+语法疑问句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000058"></a><div class="item_grammar" id="id_10000058"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>疑问句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Interrogativsatz／Fragesatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">疑问句是句子的一种类型。这类句子期望听者提供某种信息，并请求对方提供该信息。大致可分为一般疑问句和附加疑问句。两者在书面语中均以问号结尾。在一般疑问句中，限定动词位于句首（第1位）。在附加疑问句中，疑问词位于句首，限定动词紧随其后（第2位）。<span class="mj_em_ita">Kommst</span>明天呢？（你明天来吗？）什么时候<span class="mj_em_ita">kommst</span>明天呢？（你明天几点来？）⇒<span class="scope_sansho"><a href="bword://句子种类" class="link">文本类型</a></span>, <span class="scope_sansho"><a href="bword://是非疑问句" class="link">决定疑问句</a></span>, <span class="scope_sansho"><a href="bword://补充疑问句" class="link">补充疑问句</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>从句形式的疑问句。⇒<span class="scope_sansho"><a href="bword://间接疑问句" class="link">间接疑问句</a></span>, <span class="scope_sansho"><a href="bword://语法回声疑问句" class="link">回声疑问句</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>常以省略句的形式出现。今天？／真的？／什么时候？／好了？</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>疑问句除此之外还有几种变体。⇒<span class="scope_sansho"><a href="bword://反问句" class="link">修辞疑问句</a></span>, <span class="scope_sansho"><a href="bword://否定疑问句" class="link">否定疑问句</a></span>, <span class="scope_sansho"><a href="bword://附加疑问句" class="link">附加疑问句</a></span>, <span class="scope_sansho"><a href="bword://选择疑问句" class="link">选择疑问句</a></span>.</span></div></div>
+</div>
+</>
+语法问号
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000056"></a><div class="item_grammar" id="id_10000056"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>问号</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Fragezeichen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">标点符号之一（？）。用于结束直接说出的疑问句。Willst du dieses Kleid kaufen?（你要买这件衣服吗？）省略句也是如此。Wann?（什么时候？）Verstanden?（明白了吗？）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>将陈述句用作疑问句时，也要加上问号。Du kommst morgen?（你明天来，对吧？）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>间接疑问句不加问号。他问，自己什么时候来好。（他问道：“什么时候来好呢？”）</span></div></div>
+</div>
+</>
+语法发音
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000301"></a><div class="item_grammar" id="id_10000301"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>发音</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Aussprache<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">⇒<span class="scope_sansho_huroku"><a href="bword://hatuon#crcj4-HK-01" class="link">发音解说</a></span>.</span></div></div>
+</div>
+</>
+语法目的句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000397"></a><div class="item_grammar" id="id_10000397"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>目的句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Finalsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种情况从句。表示主句中所述事项的目的。使用从属连词damit、dass、auf dass。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>damit 是当今使用最频繁的目的状语从句连词。过去，主句中使用直陈式动词时，从句曾用虚拟式Ⅰ，但如今直陈式已成为普遍用法。Er übersetzt den Text, damit ihn alle Schüler verstehen.（为了让所有学生都能理解，他翻译这段文本。）如果主句和目的从句的主语相同，就可以用 um＋zu 不定式短语来改写。Trinken Sie mäßig, damit Sie gesund bleiben! → Trinken Sie mäßig, um gesund zu bleiben!（为了能保持健康，请适量饮用。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>dass 也偶尔使用。你可得抓紧点，好赶上火车！（为了能赶上火车，赶紧吧。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>auf dass 是雅语。</span></div></div>
+</div>
+</>
+语法宾语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000395"></a><div class="item_grammar" id="id_10000395"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>宾语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Objekt<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">宾语可分为第二格宾语、第三格宾语、第四格宾语和介词格宾语。有些动词需要两个宾语。其组合也有若干种，例如第三格宾语＋第四格宾语、第二格宾语＋第四格宾语、第四格宾语＋介词格宾语等。⇒<span class="scope_sansho"><a href="bword://句型" class="link">句型</a></span>, <span class="scope_sansho"><a href="bword://补足语" class="link">补语</a></span>.</span></div></div>
+</div>
+</>
+语法宾语句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000396"></a><div class="item_grammar" id="id_10000396"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>宾语句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Objektsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">用作宾语的从句。包括由 dass 或 ob 引导的从句，以及间接疑问句。Er teilt mir mit, dass er nach Berlin umzieht.（他告诉我，他要搬到柏林去。）Sie will wissen, ob du kommst.（她想知道你来不来。）Er fragt, wann der Zug ankommt.（他问火车几点到。）某些动词情况下，用 es 或 da[r]-＋介词（⇒<span class="scope_sansho"><a href="bword://代词与介词的融合形式" class="link">融合形式（代词与介词）</a></span>) 有些情况需要诸如……之类的关联词。我觉得他把情况详细告知我们，这挺好的。（我觉得他详细告知我们，这挺好的。）必须注意，别让相机弄湿了。（必须注意，别让相机弄湿了）。⇒<span class="scope_sansho"><a href="bword://关联词" class="link">相关词</a></span>, <span class="scope_sansho"><a href="bword://从属连词" class="link">从属连词</a></span>.</span></div></div>
+</div>
+</>
+语法直接引语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000242"></a><div class="item_grammar" id="id_10000242"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>直接引语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>direkte Rede<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">以原样再现话语并将其作为引文的叙述形式 (⇒<span class="scope_sansho"><a href="bword://间接引语" class="link">间接引语</a></span>）。引语要用引号括起来。当引语接在表示说话行为的动词之后时，在引号前加冒号。Er sagte: “Ich komme morgen gegen elf Uhr.”（他说：“我明天十一点左右来。”）当引语置于前面时，在引号后用逗号隔开，再接表示说话行为的动词。“Das glaube ich nicht”, sagte er.（“我不这么认为，”他说。）⇒<span class="scope_sansho"><a href="bword://引号" class="link">引用符</a></span>.</span></div></div>
+</div>
+</>
+语法直陈式
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000241"></a><div class="item_grammar" id="id_10000241"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>直陈式</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Indikativ<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">动词词形变化体系之一 (⇒<span class="scope_sansho"><a href="bword://式" class="link">法</a></span>）。当说话者把某事当作现实中的事实来陈述时，便使用这种形式。从这个意义上说，直陈式作为动词的一种用法，是最基本的形式，因此通常并不特别受到注意。一般来说，提到现在时、过去时等等时，通常指的就是直陈式的现在时和过去时。⇒<span class="scope_sansho"><a href="bword://虚拟式" class="link">虚拟式</a></span>.</span></div></div>
+</div>
+</>
+语法相互代词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000216"></a><div class="item_grammar" id="id_10000216"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>相互代词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>reziprokes Pronomen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">代词之一，表示相互作用。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>仅用 einander，无格变化。可用于所有人称。起第三格作用时：Wir helfen einander.（我们互相帮助。）起第四格作用时：Sie schlagen einander.（他们互相殴打。）不过，einander 如今显得陈旧，通常用反身代词来发挥相互代词的作用。Wir helfen uns [gegenseitig]. Sie schlagen sich [gegenseitig]. ⇒<span class="scope_sansho"><a href="bword://反身代词" class="link">反身代词</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>与介词连用时，必须使用 einander。在这种情况下，必须采用融合形式，例如 auseinander、gegeneinander、miteinander、nebeneinander、voneinander 等。Sie standen nebeneinander.（他们并排站着。）</span></div></div>
+</div>
+</>
+语法关联副词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000214"></a><div class="item_grammar" id="id_10000214"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关联副词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>korrelatives Adverb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">指在连接若干词语或句子时，以相互关联（成对）的方式使用的、彼此相似（或相同）的副词，例如 bald …, bald …；einerseits …, andererseits …；teils …, teils … 等。他气得<span class="mj_em_ita">bald</span> rot, <span class="mj_em_ita">bald</span>脸色苍白。（气得他时而涨红脸，时而脸色发青。）他度过了自己的假期。<span class="mj_em_ita">teils</span> in der Schweiz, <span class="mj_em_ita">teils</span>在奥地利。（他的一部分假期是在瑞士度过的，一部分是在奥地利度过的。）可连接的词语和句子原则上用逗号分隔。⇒<span class="scope_sansho"><a href="bword://语法逗号" class="link">逗号</a></span>.</span></div></div>
+</div>
+</>
+语法关联连词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000213"></a><div class="item_grammar" id="id_10000213"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关联连词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>korrelative Konjunktion<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由若干部分构成、以并列方式使用的连接词称为关联连接词，也称对照连接词。例如：sowohl … als [auch] …；weder … noch …；entweder … oder …；nicht nur … sondern auch … 等。关联连接词连接词语时，原则上不用逗号分隔；连接句子时，则用逗号分隔。他说话。<span class="mj_em_ita">sowohl</span> Englisch <span class="mj_em_ita">als auch</span>德语。我有他。<span class="mj_em_ita">weder</span> danach gefragt, <span class="mj_em_ita">noch</span>我请过他了。（我既没问过他这件事，也没拜托过他这件事）我已经<span class="mj_em_ita">nicht nur</span> den Film gesehen, <span class="mj_em_ita">sondern</span> ich habe <span class="mj_em_ita">auch</span>读过这本书了。（我不仅看了电影，还读了书。）当两个句子连接起来时，就形成并列句，但第二个句子的句法结构会因第二个成分的语法性质不同而有所差异。⇒<span class="scope_sansho"><a href="bword://并列句" class="link">并列句</a></span>.</span></div></div>
+</div>
+</>
+语法关联词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000212"></a><div class="item_grammar" id="id_10000212"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关联词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Korrelat<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">在复合句中，在主句中预先标示（或承接）从句的存在的成分，称为关联词。关联词的形式多种多样。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>关联词 es。作为主语句、宾语句的替代形式，用于主句之中。<span class="mj_em_ita">Es</span>家里居然没人，这让我非常惊讶。（家里没人这件事让我感到诧异<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>让人觉得) 我觉得<span class="mj_em_ita">es</span>他今天来，挺好的。（我觉得他今天来是件好事。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>da[r]＋介词（融合形式）。我能抓住她们<span class="mj_em_ita">daran</span>意识到她戴着一顶红帽子。（我因为她戴着红帽子，所以认出她就是她。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>由 weil 引导的 deswegen (deshalb)、手段从句中的 dadurch、结果从句中的 so 及 derart、限定从句中的 insofern (insoweit)、比例从句中的 desto (umso) 等也都是关联词。那辆车开始<span class="mj_em_ita">[deshalb]</span>甩出去，因为路面结冰了。（由于道路结冰，车子开始打滑）讲座是<span class="mj_em_ita">insofern</span>当他探讨当前问题时，挺有意思的。（这场演讲因涉及现实问题而引人兴趣。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>关联词分为强制性关联词和任选性关联词，具体属于哪一种，由各个动词及句式决定。使用任选性关联词时，从句的内容便被视为已知信息，主句的动词有时会受到强调。我很高兴<span class="mj_em_ita">darüber</span>，你来了。（我很高兴你来了。）反之，若不使用关联词，从句的内容有时会得到强调。Ich freue mich, dass du gekommen bist.（我很高兴，你来了）。⇒<span class="scope_sansho"><a href="bword://复合连词" class="link">复合连词</a></span>.</span></div></div>
+</div>
+</>
+语法省略句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000175"></a><div class="item_grammar" id="id_10000175"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>省略句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Satzellipse／Kurzsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">从语法上看虽不完整，但根据上下文足以理解的句子。Wie viel Karten?—Drei zu neun Euro.（几张票？——3张，每张9欧元。）Licht aus!（关灯！）Schönes Wetter!（天气真好！）Gib mal!（给我！）Schon wieder?（又来了？）“danke”“bitte”等原本是省略句，但如今已作为独立的词语固定下来。</span></div></div>
+</div>
+</>
+语法省略号
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000174"></a><div class="item_grammar" id="id_10000174"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>省略号</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Auslassungspunkte<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">标点符号之一（…）。省略号表示话语中断或沉默。他说：“最好是我会……”（他说：“最好的情况是我会……”）。此外，在引语等场合，也用来表示任意省略的部分。若句子以省略号结尾，则句末无需加句号。我只有在……的时候才能帮你（能帮上你的情况就是……）。朗读时，则称为“drei Punkte”（Pünktchen）等。⇒<span class="scope_sansho"><a href="bword://引号" class="link">引用符</a></span>.</span></div></div>
+</div>
+</>
+语法感知动词结构
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000236"></a><div class="item_grammar" id="id_10000236"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>感知动词结构</span></span></div></div><div class="contents"><span class="mean_grammar">感知动词 hören、sehen、fühlen、spüren 后接不带 zu 的不定式，构成感知动词结构。不定式在语义上的主语用第四格。Sie sieht ihn kommen.（她看见他来了。）在完成体中，感知动词往往不用过去分词，而用不定式来代替（⇒<span class="scope_sansho"><a href="bword://替代不定式" class="link">替代不定式</a></span>). 她看见他来了（看见了）。（她看见他过来了）。⇒<span class="scope_sansho"><a href="bword://双重不定式结构" class="link">双重不定式结构</a></span>.</span></div></div>
+</div>
+</>
+语法缩略词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000229"></a><div class="item_grammar" id="id_10000229"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>缩略词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Kurzwort<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">这是一种缩略语，特指将长词的音节[的一部分]组合起来，改造成短词的形式，这样的词就称为缩略语。例如 Abi（=Abitur）、Bio（=Biologie）、Mathe（=Mathematik）、Profi（=Professional）、Uni（=Universität）等，还有很多。缩略语的性与原词的性相同。不过，由于是作为一个单词来发音的，所以重音位置与原词不同。Abi<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ábi</span></span><span class="kg_hatuon_par">］</span></span>, Mathe <span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mátə</span></span><span class="kg_hatuon_par">］</span></span>, Uni <span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">úni</span></span><span class="kg_hatuon_par">］</span></span>具有复数形式的那些<span class="mj_em_bold">～s</span>变成这种形式。die Abis，die Unis。不过，保留了词根的词会变成复数形式。die Kräder（=Krafträder）。也有很多词已经让人感觉不出是缩略词了。比如 Auto、Foto、Kino、Zoo 等。⇒<span class="scope_sansho"><a href="bword://首字母缩略词" class="link">首字母缩略词</a></span>, <span class="scope_sansho"><a href="bword://缩写" class="link">缩写</a></span>.</span></div></div>
+</div>
+</>
+语法破格句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="11000295"></a><div class="item_grammar" id="id_11000295"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>破格句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Anakoluth／Satzbruch<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">句法结构在句子中途发生语法上的崩溃<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>这样的句子称为非规范句。这类句子常见于日常对话，但有时也作为语法手段来使用。例如，从句中第二个限定动词未后置而置于第二位（限定动词正置句）的句子，就被视为非规范句。如果你寄出那个小包裹并且<span class="mj_em_ita">du</span> <span class="mj_em_ita">lässt</span> <span class="mj_em_ita">nicht</span> <span class="mj_em_ita">einschreiben</span>，我担心它会丢失。（如果你不把包裹寄出并办理挂号，我就担心它会丢失。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在接续副文的主句中使用定动词正置句的情况，也被视为破格句。当某人过生日时，[那么]<span class="mj_em_ita">manchmal</span> <span class="mj_em_ita">schenkt</span> <span class="mj_em_ita">man</span> <span class="mj_em_ita">ihm</span> <span class="mj_em_ita">eine</span> <span class="mj_em_ita">Uhr</span>（有人过生日的时候，有时会送手表。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>置于句首（句末）的词语在其后（其前）的句子中被代词化时，有时也会被视为破格句。<span class="mj_em_ita">Die</span> <span class="mj_em_ita">Tochter</span> <span class="mj_em_ita">meines</span> <span class="mj_em_ita">Freundes</span>, fünf Jahre hat <span class="mj_em_ita">die</span>曾在瑞士生活过。（是我朋友的女儿，不过曾在瑞士住了5年。）</span></div></div>
+</div>
+</>
+语法种类的复数
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000165"></a><div class="item_grammar" id="id_10000165"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>种类的复数</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Sorten-Plural<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">物质名词没有复数形式，但在表示该物质的种类或品种时，则采用复数形式。这称为“种类复数”。物质名词的单数形式通常不具有种类含义，因此“种类复数”可视为复数名词。Saft 的复数形式：Säfte = Sorten von Saft（果汁的种类）。Holz 的复数形式：Hölzer = Sorten von Holz（木材的种类）。不过，从这种复数用法出发，有时也会以单数形式与不定冠词连用来表示种类。ein Saft = eine Sorte von Saft（一种果汁）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示数量时，有时不用计量单位，而说“drei Säfte”“fünf Biere”，但这相当于“drei Glas Saft”“fünf Glas Bier”的意思。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在表示该物质的种类时，有时并不使用复数形式，而是使用由 -sorten、-arten 构成的复合词。例如：Fleischsorten（肉的种类）、Butterarten（黄油的种类）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示由该物质制成的物品的复数形式，是与表示单个物品的同形普通名词的复数形式。das Glas（玻璃容器）→die Gläser。⇒<span class="scope_sansho"><a href="bword://物质名词" class="link">物质名词</a></span>, <span class="scope_sansho"><a href="bword://复数名词" class="link">复数名词</a></span>.</span></div></div>
+</div>
+</>
+语法结合价
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000081"></a><div class="item_grammar" id="id_10000081"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>结合价</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Valenz／Wertigkeit<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">从语法角度来看，为了生成语法正确的句子，动词必须支配特定数量和类型的成分（句子成分）。这一特性称为动词的配价，也称为动词的扩展值或 valence。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>动词最少所需的句子成分的数量和类型，因动词（的含义）而异。例如，动词 retten（拯救）至少需要两个特定的句子成分。因此，Der Mann rettete. 和 Der Mann rettete heute. 都是语法上不正确的句子，<span class="mj_em_ita">Der Mann</span> rettete <span class="mj_em_ita">den Jungen</span>如同“（那个男人救了少年）”那样，[第1格]主语和第4格宾语都必须存在。以动词为中心，这种关系可以如下图所示。</span><div class="cut_box"><img src="02_p1793-1.png" class="img_cut"></div><br class="br_grammar"><span class="mean_grammar">该图表明，动词 retten 必须支配两个特定类型的句子成分。由此，动词 retten 被称为二价动词（结合价为2）。这种关系也可以表述为：两个句子成分对动词起到补足作用。对于动词而言，这种不可或缺（即强制性）的句子成分被称为补足语（或补足成分）。此外，在句子 Der Mann warnte ihn vor dem Hund.（那个男人警告他要提防那条狗）中，动词 warnen 是一个需要三个补足语的三价动词。</span><div class="cut_box"><img src="03_p1793-2.png" class="img_cut"></div><br class="br_grammar"><span class="mean_grammar">补语的种类有：[1格]主语、4格宾语、3格宾语、2格宾语、介词格宾语、谓语内容语、状况语。⇒<span class="scope_sansho"><a href="bword://补足语" class="link">补语</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>由动词配价所决定的补足语，对于句子在语法上成立而言是必需的，但并不一定与根据言语场景或语境所需的信息相一致。除动词配价之外，因上述需要而任意添加的成分称为添加语（或添加成分）。例如，<span class="mj_em_ita">Heute</span> rettete der Mann <span class="mj_em_ita">zufällig</span>那个男孩。（今天，那个男人偶然救了那个男孩。）那么，heute 和 zufällig 都是任意的句子成分；即使没有它们，句子在语法上仍然成立，但它们在句子的叙述中起着重要作用。许多附加语是表示时间、地点、方式等的状语，此外，引语、情态词等也是附加语。⇒<span class="scope_sansho"><a href="bword://添加语" class="link">添加语</a></span>, <span class="scope_sansho"><a href="bword://状语" class="link">状语</a></span>, <span class="scope_sansho"><a href="bword://引语词" class="link">说法语</a></span>, <span class="scope_sansho"><a href="bword://语气词" class="link">心态词</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>配价论是一种从动词（的意义）出发来把握句子解释（以及句子生成）的理论，其出发点不同于传统语法中主语、谓语，或不及物动词、及物动词之类的分类。不过，即便使用传统术语，也有可能将配价研究的成果纳入其中。本词典对动词的描述体现了配价视角。在句型方面，也以配价思路为基础。⇒<span class="scope_sansho"><a href="bword://句型" class="link">句型</a></span>.</span></div></div>
+</div>
+</>
+语法组合形式
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000082"></a><div class="item_grammar" id="id_10000082"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>组合形式</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://代词与介词的融合形式" class="link">融合形式（代词与介词）</a></span>.</span></div></div>
+</div>
+</>
+语法结果句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000080"></a><div class="item_grammar" id="id_10000080"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>结果句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Konsekutivsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">状态从句的一种。表示由主句所述事项所产生的结果。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>用直陈式。直接表达主句所导致的结果。从属连词为 [so] dass，主句中常使用 so 等关联词。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>用 so dass 表示：我错过了火车，<span class="mj_em_ita">so dass</span>我来晚了。（因为没赶上火车，所以迟到了。）偶尔，仅用 dass 就能构成结果从句。他大声喊道，<span class="mj_em_ita">dass</span>大家都听见了他。（他大声喊叫，所以大家都听见了。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>主句中含有关联词 so（如 derart／dermaßen／dergestalt 等），并由 dass … 引导。so 等关联词用于强调由主句中的形容词、副词或动词所表示的原因。这台计算机是<span class="mj_em_ita">so (derart／dermaßen)</span> kompliziert, <span class="mj_em_ita">dass</span>只有少数专家能够操作它。（这台计算机非常复杂，只有少数专家才能熟练使用它。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>用 solch-、derartig-、so 来强调主句中的名词：那些机器发出了一个<span class="mj_em_ita">solchen</span> (einen <span class="mj_em_ita">derartigen／so</span> einen) Lärm, <span class="mj_em_ita">dass</span>人已经听不懂自己说的话了。（因为机器的噪音太大，连自己说的话都听不见。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>以“als dass”加第二虚拟式的形式，表示从句所述的情况最终不会发生。主句中置有“zu … (nicht … genug／nicht genügend …)”，用以强调作为原因的形容词或副词。他还<span class="mj_em_ita">zu</span> unerfahren, <span class="mj_em_ita">als dass</span>他能完成如此艰巨的任务吗？（他还缺乏经验，无法完成那样艰巨的任务）他还<span class="mj_em_ita">nicht</span> alt <span class="mj_em_ita">genug, als dass</span>他还没到能理解那件事的年纪。⇒<span class="scope_sansho"><a href="bword://复合连词" class="link">复合连词</a></span>.</span></div></div>
+</div>
+</>
+语法绝对最高级
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000201"></a><div class="item_grammar" id="id_10000201"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>绝对最高级</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>absoluter Superlativ／Elativ<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种最高级形式，不指明比较对象，用以表示一般意义上的极高程度。作为附加语时，用于不带冠词的名词或复数名词。Liebste Mutter!（呼语——最亲爱的妈妈），edelste Hölzer（最高级的木材），mit größtem Vergnügen（非常乐意）。作副词用时，采用 aufs（或 auf das）…e 这一介词短语形式。Das Rauchen ist aufs Strengste（或 strengste）verboten.（严禁吸烟）。⇒<span class="scope_sansho"><a href="bword://最高级" class="link">最高级</a></span>.</span></div></div>
+</div>
+</>
+语法绝对比较级
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000202"></a><div class="item_grammar" id="id_10000202"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>绝对比较级</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>absoluter Komparativ<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">未指明比较对象的比较级。用于表示“相对…”之意。eine ältere Dame（中年妇女），eine längere Reise（稍长一些的旅行）。⇒<span class="scope_sansho"><a href="bword://比较级" class="link">比较级</a></span>.</span></div></div>
+</div>
+</>
+语法缩合句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000142"></a><div class="item_grammar" id="id_10000142"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>缩合句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>zusammengezogener Satz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">并列句中的共同成分被省略而形成的紧缩句。用 und 或 oder 连接，不用逗号分隔。Sie stieg ins Auto und fuhr nach Hause.（她上了车，朝家驶去。）Er wohnt in Bonn und ich in Frankfurt.（他住在波恩，我住在法兰克福。）Samstags wäscht er den Wagen oder mäht den Rasen.（周六，他要么洗车，要么割草。）⇒<span class="scope_sansho"><a href="bword://语法逗号" class="link">逗号</a></span>, <span class="scope_sansho"><a href="bword://并列句" class="link">并列句</a></span>.</span></div></div>
+</div>
+</>
+语法缩小形式
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000143"></a><div class="item_grammar" id="id_10000143"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>缩小形式</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Diminutiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">这是在名词词干后附加指小词尾所形成的形式。指小词尾有两种：-chen 和 -lein，二者都使名词变为中性。词干中的元音通常发生变音。Haus → Häuschen（小房子）。-chen 更为常用。Bank → Bänkchen（小长凳）。-lein 用于童话、民歌等场合，如 Kindlein、Tischlein 等。根据词干末尾音的不同，有些词只能加 -lein，如 Tüchlein。此外，有时也会使用 -elchen 这一扩展形式，如 Ding → Dingelchen、Zunge → Züngelchen。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>词尾的缩小形式通常表示亲昵、关爱和依恋。不过，就某些词而言，也可能含有责备或轻蔑的意味（例如用于称呼成年人的 Kindchen、Freundchen）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>用于人名之后，作为爱称形式使用。例如：Paulchen（帕乌尔酱）、Mariechen（玛丽酱）。在这种情况下，性别与自然性别一致。此外，虽非人名，但 Schätzchen、Mäuschen、Täubchen 等也作为爱称形式用于称呼对方。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>有一些中性名词源自指小形式，如 Mädchen、Fräulein、Kaninchen、Veilchen 等。⇒<span class="scope_sansho"><a href="bword://昵称形式" class="link">爱称形式</a></span>, <span class="scope_sansho"><a href="bword://派生名词" class="link">派生名词</a></span>.</span></div></div>
+</div>
+</>
+语法连语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000411"></a><div class="item_grammar" id="id_10000411"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>连语<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span></span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Wortpaar／Zwillingsformel<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由两个词（偶尔为三个词）通过连词（und，偶尔为 oder）或介词连接而成的短语；若被连接的词为名词，则不带冠词且不发生词形变化。其中也有许多已固化为固定短语、具有单一意义的表达，例如：der Unterschied zwischen Mensch und Affe（人与猿的区别）、bei Regen und Wind（风雨之中）、von Haus zu Haus（逐家）、kurz und bündig（简明扼要）、hegen und pflegen（悉心呵护）、dies und jenes（种种）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>常带有尾韵或头韵。Nacht und Nebel（夜与雾），mit Ach und Krach（费尽周折）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>相互结合的词之间的语义关系多种多样。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>同义词：日复一日（日ごとに），携手合作（协力して）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>近义词：Feuer und Flamme（热情），weit und breit（广泛地）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>反义词：生与死，不管好坏。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>互补性词语（或构成要素）：Vater und Mutter（父母），Tag und Nacht（日夜）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅴ<span class="kg_grammar_gogi_par">)</span></span>关系不透明的情形：Kind und Kegel（一切合财），gang und gäbe（流布している）。⇒<span class="scope_sansho"><a href="bword://零冠词" class="link">无冠词</a></span>.</span></div></div>
+</div>
+</>
+语法主动
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000293"></a><div class="item_grammar" id="id_10000293"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>主动</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Aktiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar"> ⇒<span class="scope_sansho"><a href="bword://语态" class="link">状态</a></span>; <span class="scope_sansho"><a href="bword://被动" class="link">被动</a></span>.</span></div></div>
+</div>
+</>
+语法不及物动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000130"></a><div class="item_grammar" id="id_10000130"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>不及物动词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>intransitives Verb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">以本动词形式出现，且不支配第四格宾语的动词，称为不及物动词。除支配第二格的动词、支配第三格的动词之外，还有不支配宾语的动词（如 sein、bleiben、arbeiten、frühstücken 等），以及支配介词格宾语的动词（auf j<sup>4</sup>等待等），支配第三格和介词格的动词（j<sup>3</sup> zu et<sup>3</sup>有 raten 等)。⇒<span class="scope_sansho"><a href="bword://支配2格的动词" class="link">2格支配的动词</a></span>, <span class="scope_sansho"><a href="bword://支配3格的动词" class="link">带第三格支配的动词</a></span>.</span></div></div>
+</div>
+</>
+语法不及物动词的被动
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000131"></a><div class="item_grammar" id="id_10000131"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>不及物动词的被动</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Passiv des intransitiven Verbs<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">表示人类活动的自动词可以构成被动句。在这种情况下，被动句要么没有主语，要么以非人称的 es 作为主语（⇒<span class="scope_sansho"><a href="bword://无人称被动" class="link">非人称被动</a></span>).</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>完全自动词的被动语态：人们今天睡得久。→今天会睡很久。／今天会睡很久。（今天可以睡很久。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>支配第三格的自动词的被动语态：他有时帮我。→我有时得到他的帮助。／我有时被他帮助。（我有时会得到他的帮助。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>支配前置词格的动词的被动语态：人们常想起他。→人们常被想起。／人们常想起他。（人们常想起他）。⇒<span class="scope_sansho"><a href="bword://被动" class="link">被动</a></span>.</span></div></div>
+</div>
+</>
+语法自由关系从句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000135"></a><div class="item_grammar" id="id_10000135"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>自由关系从句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://关系从句" class="link">关系句</a></span>.</span></div></div>
+</div>
+</>
+语法代词与介词的融合形式
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000399"></a><div class="item_grammar" id="id_10000399"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>代词与介词的融合形式</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Pronominaladverb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">支配第三格与第四格的介词（an、auf、hinter、in、neben、über、unter、vor、zwischen）、多数支配第三格的介词（aus、bei、mit、nach、von、zu），以及多数支配第四格的介词（durch、für、gegen、um），当与若干类型的代词一起使用时，会形成具有独特形态的融合形式。支配第三格与第四格的介词和代词的融合形式，使用时不区分第三格与第四格（不过，darin 只能用于表示 in＋第三格的含义）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>人称代词、指示代词与介词的融合形式：当人称代词或指示代词所指并非人而是事物，且与上述介词一起使用时，<span class="mj_em_bold">da[r]-</span>＋形成介词形式的融合形式（指人时不能使用融合形式）。介词以辅音开头时，取 da- 形式；以元音开头时，取 dar- 形式（⇒da-）。mit ihm (dem) → damit，um es (das) → darum。重音通常放在介词部分，但有时也会特意强调，放在 da[r]- 部分上。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>疑问代词・不定关系代词与介词的融合形式：当疑问代词 was 或不定关系代词 was 与上述介词一起使用时，<span class="mj_em_bold">wo[r]-</span>＋形成介词的融合形式。当介词以辅音开头时，采用 wo- 形式；当介词以元音开头时，采用 wor- 形式（⇒wo-）。mit was → womit，auf was → worauf。重音通常放在介词部分，但有时也会特意强调，把重音放在 wo[r]- 部分。另外，用 mit was、auf was 等来代替这些融合形式，属于口语用法。另一方面，用融合形式（如 womit、worin 等）来代替表示事物的关系限定代词及介词，则略显古旧。</span></div></div>
+</div>
+</>
+语法介词与定冠词的融合形式
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000398"></a><div class="item_grammar" id="id_10000398"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>介词与定冠词的融合形式</span></span></div></div><div class="contents"><span class="mean_grammar">一些介词与定冠词融合，形成缩略形式。单数阳性及中性第三格 dem 与中性第四格 das 的融合形式最为常见。阴性第三格 der 只与 zu 融合。例如：beim Sprung（跳跃时）、fürs Leben（为了生活）、zur Schule（去学校）等。融合主要发生在无需特别强调的名词情形中，以及成句的表达里。融合的介词与定冠词：</span><div class="cut_box"><img src="27_p1826.png" class="img_cut"></div><br class="br_grammar"><span class="mean_grammar">此外，在口语中，hinter、über、unter 有时会与阳性/中性第三格的 dem、中性第四格的 das，以及阳性第四格的 den 融合，形成 hinterm、hinters、hintern；überm、übers、übern；unterm、unters、untern。另外，vor 有时会与 dem 融合，变成 vorm。</span></div></div>
+</div>
+</>
+语法补充疑问句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000378"></a><div class="item_grammar" id="id_10000378"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>补充疑问句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Ergänzungsfrage／Wortfrage<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">疑问句的一种，句中的疑问词（⇒<span class="scope_sansho"><a href="bword://疑问代词" class="link">疑问代词</a></span>, <span class="scope_sansho"><a href="bword://疑问副词" class="link">疑问副词</a></span>)所表示的部分进行提问的句子称为附加疑问句。从句法上看，疑问词置于句首，谓语动词紧随其后（位于第二位）（⇒<span class="scope_sansho"><a href="bword://变位动词的位置" class="link">限定动词的位置</a></span>). 语调通常为降调，但也可以是升调。Wann<span class="mj_em_ita">kommt</span>他今天呢？（他今天几点来？）什么<span class="mj_em_ita">hat</span>他读过什么？（他读了什么）。⇒<span class="scope_sansho"><a href="bword://疑问句" class="link">疑问句</a></span>, <span class="scope_sansho"><a href="bword://是非疑问句" class="link">决定疑问句</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对补充性疑问句的回答。（如果知道答案的话）只需给出与疑问词相对应的词语即可。Wo ist er geboren?（他是在哪里出生的？）——In Berlin.（在柏林。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在构成间接疑问句时，谓语动词后置，疑问词起从属连词的作用。我不知道，他今天什么时候<span class="mj_em_ita">kommt</span>（我不知道他今天几点来。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>存在一种不具备提问功能的补充疑问句。Wer kann schon so was machen?（谁能做得出这种事呢？）⇒<span class="scope_sansho"><a href="bword://反问句" class="link">修辞疑问句</a></span>.</span></div></div>
+</div>
+</>
+语法补足语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000379"></a><div class="item_grammar" id="id_10000379"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>补足语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Ergänzung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">根据动词的配价，在句子中必须出现的句子成分称为补足语（或补足成分）。句子中出现的补足语的数量和类型，因动词[的意义]而异。例如，动词 wohnen（居住）若要构成语法正确的句子，就需要[第一格]主语和地点状语。Er wohnt in Berlin.（他住在柏林。）在这种情况下，主语（er）和地点状语（in Berlin）就是 wohnen 的补足语。如此一来，由于 wohnen 需要两个补足语，所以称其为二价动词。补足语的数量因动词而异。通常可以举出最高为四价的动词。Er legt ihr die Hand auf die Schulter.（他把手放在她的肩上）。⇒<span class="scope_sansho"><a href="bword://结合价" class="link">结合价</a></span>, <span class="scope_sansho"><a href="bword://添加语" class="link">添加语</a></span>, <span class="scope_sansho"><a href="bword://状语" class="link">状语</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>补语的种类。下列句子成分可作为补语。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>主语：<span class="mj_em_ita">Der Hund</span> bellt.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>述语内容语：他是<span class="mj_em_ita">Philosoph</span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>第四格宾语：这个男人拯救<span class="mj_em_ita">den Jungen</span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>第三格宾语：他帮助<span class="mj_em_ita">seinem Freund</span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅴ<span class="kg_grammar_gogi_par">)</span></span>2格宾语：我们纪念<span class="mj_em_ita">unseres Freundes</span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅵ<span class="kg_grammar_gogi_par">)</span></span>介词格宾语：他在等待<span class="mj_em_ita">auf den Zug</span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅶ<span class="kg_grammar_gogi_par">)</span></span>表示地点、方向、时间、原因等的状语。他住<span class="mj_em_ita">in Berlin</span>. Das Unglück geschah <span class="mj_em_ita">gestern abend</span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>根据动词及其补足语的数量和类型，可区分出16种句型。⇒<span class="scope_sansho"><a href="bword://句型" class="link">句型</a></span>.</span></div></div>
+</div>
+</>
+语法复合动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000336"></a><div class="item_grammar" id="id_10000336"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合动词</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://可分动词" class="link">分离动词</a></span>.</span></div></div>
+</div>
+</>
+语法复合名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000338"></a><div class="item_grammar" id="id_10000338"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>zusammengesetztes Substantiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">复合名词的性由词基决定。复数形式也由词基的复数形式决定。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>与其他名词：Haustür、Bierglas、Damenhut、Kartoffelsuppe、Schiller-Theater。在词语规定的末尾，有时会附加连接成分 (⇒<span class="scope_sansho"><a href="bword://连接要素" class="link">接合要素</a></span>). 常常会构成很长的复合名词，这在专业术语中尤为常见。例如：Arbeitsbeschaffungsprogramm（=(Arbeit＋Beschaffung)＋Programm，失业者就业计划）、Hochdruckwaschanlage（=(Hoch＋Druck)＋(Wasch＋Anlage)，高压洗车机）。通过层层复合，可以构成任意长度的复合名词，但各成分之间的语义关系会变得难以理解。在这种情况下，可以使用连字符来明确词语的构成方式：Hochdruck-Waschanlage。⇒<span class="scope_sansho"><a href="bword://语法连字符" class="link">连字符</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>形容词与：高层建筑，新领域。也有很多词义已经专门化了。蓝光，大城市。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>动词与：餐桌，阅读眼镜，沸点。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>前置词（副词）与：Beihilfe、Hinterhaus、Vorort。此外，也有许多名词，其形式虽为复合形式，却是由带有前缀的动词派生而来的，有时难以区分。Aufnahme（← aufnehmen）、Durchschnitt（← durchschneiden）。Ein-、Rück-也属于这一类型。Eintritt、Eingang、Rückfahrt、Rückzug。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>副词及：室外温度、靠右行驶等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>语基中的名词含义已淡化、接近后缀的形式：如 -werk、-wesen、-zeug 等。Backwerk、Nähzeug。⇒<span class="scope_sansho"><a href="bword://大写书写" class="link">用大写字母书写</a></span>, <span class="scope_sansho"><a href="bword://连写" class="link">连写</a></span>, <span class="scope_sansho"><a href="bword://半后缀" class="link">半接尾辞</a></span>, <span class="scope_sansho"><a href="bword://复合词" class="link">复合词</a></span>, <span class="scope_sansho"><a href="bword://名词化" class="link">名词化</a></span>.</span></div></div>
+</div>
+</>
+语法复合形容词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000331"></a><div class="item_grammar" id="id_10000331"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合形容词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>zusammengesetztes Adjektiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">指以一个词的形式连写而成的复合词中的形容词。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>包括由分词形容词构成的复合词在内，复合形容词具有下述性质中的某一种。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>由处于并列关系的形容词构成的复合词。dunkelblau、feuchtwarm、nasskalt。不过 ⇒<span class="scope_sansho"><a href="bword://语法连字符" class="link">连字符</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>前一个成分是词语省略的情况。angsterfüllt（充满恐惧），butterweich（像黄油一样柔软），freudestrahlend（因喜悦而容光焕发），atemberaubend（令人屏息）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>包含接合要素者。老化微弱，脱离生命，阳光匮乏。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>由分离动词的现在分词和过去分词构成的形容词。teilnehmend（＜teilnehmen），heruntergefallen（＜herunterfallen）。tiefgefroren（＜tiefgefrieren）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅴ<span class="kg_grammar_gogi_par">)</span></span>其中任一要素都不会单独出现。redselig, schwindsüchtig, blauäugig, vieldeutig.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅵ<span class="kg_grammar_gogi_par">)</span></span>前一成分的意义已淡化，从而半前缀化了的形式（用于强化或弱化词基形容词的含义）。bitterkalt, brandneu, stockfinster.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅶ<span class="kg_grammar_gogi_par">)</span></span>语基形容词的意义发生变化而半后缀化的那些词。abgasarm, steuerfrei, fristgemäß, ⇒<span class="scope_sansho"><a href="bword://半后缀" class="link">半接尾辞</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅷ<span class="kg_grammar_gogi_par">)</span></span>在意义上融为一体的事物。完全地，性情沉郁，富裕，当之无愧。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>由除此之外的多个成分构成的形容词短语，原则上应分写。不过，也有一些短语不存在明显的语义差异，且连写形式与分写形式并存，例如：Gewinn bringend, gewinnbringend；schwer wiegend, schwerwiegend；viel sagend, vielsagend；weit blickend, weitblickend；wohl geformt, wohlgeformt；nicht öffentlich, nichtöffentlich 等。在这种情况下，要么从句法角度加以区分使用（依据前一成分的修饰语、比较变化等因素），要么交由写作者自行裁量。⇒<span class="scope_sansho"><a href="bword://连写" class="link">连写</a></span>, <span class="scope_sansho"><a href="bword://分词形容词" class="link">分词形容词</a></span>.</span></div></div>
+</div>
+</>
+语法复合形容词的比较级变化
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000332"></a><div class="item_grammar" id="id_10000332"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合形容词的比较级变化</span></span></div></div><div class="contents"><span class="mean_grammar">复合形容词原则上保持连写形式，作为一个词来进行比较级变化。lebensfremd－lebensfremder－lebensfremdest；wohlhabend－wohlhabender－wohlhabendst。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>当“schwer、viel、weit、wohl”作为前置成分，且连写与分写两种形式并存时，存在以下两种类型。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>仅作为连写形式时才发生比较变化（viel, wohl）。vielsagend（或 viel sagend）—vielsagender—vielsagendst；wohlgeformt（或 wohl geformt）—wohlgeformter—wohlgeformtst。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>存在作为连写形式的比较变化，也存在作为分写形式的比较变化（weit, schwer）。weitblickend－weitblickender－weitblickendst，或者 weit blickend－weiter blickend－am weitesten blickend；schwerwiegend－schwerwiegender－schwerwiegendst，或者 schwer wiegend－schwerer wiegend－am schwersten wiegend。在分写形式中，只有前面的修饰语发生比较变化。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在并非复合形容词、而是始终分写的形容词短语中，前面的修饰语会发生比较变化。不过，该修饰语必须是能够进行比较变化的词。gut gewachsen－besser gewachsen－am besten gewachsen。若修饰语本身已表示最高级，则不发生比较变化。riesig groß, außerordentlich schön. ⇒<span class="scope_sansho"><a href="bword://分词形容词" class="link">分词形容词</a></span>, <span class="scope_sansho"><a href="bword://比较级变化" class="link">比较变化</a></span>.</span></div></div>
+</div>
+</>
+语法复合句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000337"></a><div class="item_grammar" id="id_10000337"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Satzgefüge／Subordination<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由主句和从句复合而成的句子。又称附结句、复句。相对于主句而言，从句起主语从句、宾语从句、状语从句、附加语从句、谓语从句的作用。参见各条目 ⇒<span class="scope_sansho"><a href="bword://并列句" class="link">并列句</a></span>, <span class="scope_sansho"><a href="bword://从句" class="link">副文</a></span>.</span></div></div>
+</div>
+</>
+语法复合时态
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000334"></a><div class="item_grammar" id="id_10000334"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合时态</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>zusammengesetztes Tempus<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由助动词和主动词构成的时态称为复合时态。在直陈式中，将来时、现在完成时、过去完成时和将来完成时属于复合时态（各个项目以及<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo7" class="link">附表<span class="mj_em_bold">8</span></a></span>参见)。在虚拟式中，虚拟式过去时、虚拟式将来时（或条件式）、虚拟式将来完成时构成复合时态（⇒<span class="scope_sansho"><a href="bword://虚拟式的时态" class="link">虚拟式时态</a></span>). ⇒<span class="scope_sansho"><a href="bword://助动词" class="link">助动词</a></span>, <span class="scope_sansho"><a href="bword://简单时态" class="link">简单时态</a></span>.</span></div></div>
+</div>
+</>
+语法复合连词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000335"></a><div class="item_grammar" id="id_10000335"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合连词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>komplexe Konjunktion<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">与“wenn”“dass”“als”等由单一成分构成的从属连词相对，由两个或两个以上成分构成并连写而成的从属连词称为复合连词。复合连词是引导从句的从属连词。共有以下三种类型。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>作为复合词的从属连词，如 bevor、damit、indem、insofern、insoweit、nachdem、obgleich、obwohl、sodass、sofern、solange、sowie、trotzdem、wenngleich、wennschon 等。不过，sodass 有时会分开书写。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>由两个词构成的从属连词，如 als ob、als wenn、auch wenn、außer dass、insofern (insoweit) als、je nachdem、kaum dass、ohne dass、so dass、zumal [da] 等。不过，在 insofern (insoweit) als 中，als 常常被省略。另外，当 insofern (insoweit) 用作相关词时，als 就成为从属连词（⇒<span class="scope_sansho"><a href="bword://关联词" class="link">相关词</a></span>）。尤其是，[da]中的da常被省略。als ob有als＋定式动词的另一种形式（⇒<span class="scope_sansho"><a href="bword://非现实比较句" class="link">非现实比较句</a></span>).</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>作为一个整体的连词性表达来使用，但可以用逗号隔开。用逗号隔开时，通常会有短暂的停顿。例如：angenommen[,] dass …，ausgenommen[,] wenn …，gleichviel[,] ob …，je nachdem[,] ob … 等。⇒<span class="scope_sansho"><a href="bword://从属连词" class="link">从属连词</a></span>, <span class="scope_sansho"><a href="bword://关联连词" class="link">相关连接词</a></span>, <span class="scope_sansho"><a href="bword://关联词" class="link">相关词</a></span>, <span class="scope_sansho"><a href="bword://从句" class="link">副文</a></span>.</span></div></div>
+</div>
+</>
+语法复合词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000333"></a><div class="item_grammar" id="id_10000333"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复合词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Zusammensetzung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由词语复合而成、成为一个词的词。也称合成词。德语是复合词较多的语言。复合词基本上由词限定成分加词基构成：词限定成分在语义上对词基加以限定和修饰，词基则规定复合词的语法属性。中间有时会有连接成分。复合名词：Hochhaus、Arbeitszimmer。复合动词（可分动词）：ankommen、einkaufen。复合形容词：himmelblau、bahnbrechend。也有在语义上呈并列关系的复合词。Strumpfhose、rotbraun。此外，还有由句子或短语凝缩而成复合词的例子。Stelldichein、Taugenichts、handvoll、anhand。独立性较强的特殊词语则用连字符连接。Schleswig-Holstein、Ost-West-Gespräch。⇒<span class="scope_sansho"><a href="bword://词基" class="link">语言基础</a></span>, <span class="scope_sansho"><a href="bword://词限定" class="link">语言规定</a></span>, <span class="scope_sansho"><a href="bword://连接要素" class="link">接合要素</a></span>, <span class="scope_sansho"><a href="bword://语法连字符" class="link">连字符</a></span>, <span class="scope_sansho"><a href="bword://派生词" class="link">派生词</a></span>, <span class="scope_sansho"><a href="bword://连写" class="link">连写</a></span>.</span></div></div>
+</div>
+</>
+语法复数
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000344"></a><div class="item_grammar" id="id_10000344"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复数</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Plural<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">语法上的数之一 (⇒<span class="scope_sansho"><a href="bword://复数名词" class="link">复数名词</a></span>, <span class="scope_sansho"><a href="bword://种类的复数" class="link">种类的复数</a></span>, <span class="scope_sansho"><a href="bword://单数" class="link">单数</a></span>名词根据其与数相关的关系变为复数形式。冠词、代词和形容词因与名词一致而取复数形式。动词必须采取与主语的数相一致的形式。⇒<span class="scope_sansho"><a href="bword://一致关系" class="link">一致</a></span>.</span></div></div>
+</div>
+</>
+语法复数名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000345"></a><div class="item_grammar" id="id_10000345"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>复数名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Pluraletantum<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">仅以复数形式使用的名词。也称为绝对复数。许多此类名词具有集合名词的性质。可分类如下。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示人的名词：人们、父母、兄弟姐妹。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示期间的名词：Ferien、Flitterwochen。此外，Ostern、Pfingsten、Weihnachten 通常用单数形式，但作为问候语时则用复数形式：Fröhliche Weihnachten!（圣诞快乐！）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>疾病名称：麻疹，天花。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>地名・国名：阿尔卑斯山，荷兰。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>用于集体表示商品和产品。尤其是 -waren：Rauchwaren、Wollwaren 等。此外，还有 Lebensmittel、Textilien 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>其他：内脏、不动产、个人资料、杂费等。⇒<span class="scope_sansho"><a href="bword://单数名词" class="link">单数名词</a></span>.</span></div></div>
+</div>
+</>
+语法要求式引语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000400"></a><div class="item_grammar" id="id_10000400"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>要求式引语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Aufforderung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">使用虚拟式Ⅰ的用法。用于设定事项或谋求事项得以实现之时。常见于形式化表达中。Dies sei (Sei dies) ein rechtwinkliges Dreieck mit A als Hypotenuse.（将此设为以 A 为斜边的直角三角形。）Man nehme eine Bratpfanne und schlage ein Ei hinein.（准备一个煎锅，把鸡蛋打进去。）此外，虚拟式Ⅰ的愿望句也属于祈使言语行为。另外，针对第二人称尊称形式 Sie 的命令句，以及以 wir 为主语的劝诱句，严格来说也属于虚拟式Ⅰ的祈使言语行为。</span></div></div>
+</div>
+</>
+语法规则动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000050"></a><div class="item_grammar" id="id_10000050"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>规则动词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>regelmäßiges Verb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">3 基本形及人称变化规则的动词称为规则动词，也称弱变化动词。⇒<span class="scope_sansho"><a href="bword://3基本形" class="link">3 基本形式</a></span>; <span class="scope_sansho_huroku"><a href="bword://henka" class="link">动词变位表</a></span>.</span></div></div>
+</div>
+</>
+语法定语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000052"></a><div class="item_grammar" id="id_10000052"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>定语</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://词限定" class="link">语言规定</a></span>.</span></div></div>
+</div>
+</>
+语法亲称形式 du／ihr
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000186"></a><div class="item_grammar" id="id_10000186"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>亲称形式 du／ihr</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Vertrautheit-Formen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">相对于第二人称的尊称形式 Sie，du 和 ihr 被称为第二人称的亲称形式。在信件等通信文本中，也以小写形式书写。⇒<span class="scope_sansho"><a href="bword://语法尊称形式 Sie" class="link">敬称形式 Sie</a></span>.</span></div></div>
+</div>
+</>
+语法亲称形式 du／ihr 的用法
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000187"></a><div class="item_grammar" id="id_10000187"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>亲称形式 du／ihr 的用法</span></span></div></div><div class="contents"><span class="mean_grammar">成年人之间使用亲称形式的情况，除了家人之间之外，尤其见于关系亲密的朋友、青梅竹马以及恋人之间。此外，在以特殊的同伴意识为支撑的群体内部也会使用这种形式。对神也使用这种形式（⇒duzen）。除上述情况外，均使用敬称形式 Sie。不过，学生之间即便初次见面，也常常使用亲称形式。成年人之间则始终相互使用这种形式。若非相互使用，则会被视为轻蔑的表达。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对于大约15岁及以下的孩子，使用亲称形式。孩子对家庭以外的成年人使用敬称形式，因此形成非相互性的关系。6-7岁及以下的孩子，也被允许对家庭以外的成年人使用亲称形式。关于从敬称形式向亲称形式过渡的问题，⇒<span class="scope_sansho"><a href="bword://语法尊称形式 Sie 的用法" class="link">敬称形式 Sie 的用法</a></span>.</span></div></div>
+</div>
+</>
+语法计量单位
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000079"></a><div class="item_grammar" id="id_10000079"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>计量单位</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Maß- und Mengenangabe<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">对于阳性名词和中性名词，其计量单位在前面有2个或2个以上数词修饰时，形式不变（也就是说，复数形式与单数形式相同）。一克，两克；一升，20升；一米，五米；一磅，30磅；1打，3打；1%，45%。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>不过，对于阴性名词而言，复数词尾是<span class="mj_em_bold">～en (～n)</span>其计量单位采用复数形式：一吨，七吨；一肘，六肘。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>货币单位也大体上遵循这一原则。5英镑，20先令，10法国法郎，15瑞典克朗。Mark是阴性名词，但始终不变。一马克，二十马克。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>惯用的计量单位也遵循几乎相同的原则。ein<span class="mj_em_ita">Kopf</span> Salat, zwei <span class="mj_em_ita">Stück</span> Torte, drei <span class="mj_em_ita">Glas</span> Bier, vier <span class="mj_em_ita">Tassen</span> Kaffee, fünf <span class="mj_em_ita">Tafeln</span> Schokolade.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>当计量单位之后跟着被计量的名词时，二者大多构成同位关系。ein<span class="mj_em_ita">Liter</span> Bier, zwei <span class="mj_em_ita">Kisten</span>西班牙番茄（西班牙番茄，2箱）。偶尔会出现连续两个格的情况。两箱<span class="mj_em_ita">spanischer Tomaten</span>不过，Prozent、Dutzend 后面常接第二格。30 Prozent<span class="mj_em_ita">der Bevölkerung</span>（居民的30%）。⇒<span class="scope_sansho"><a href="bword://同位语" class="link">同格</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>当计量单位以单数形式充当主语时，谓语动词通常为单数。Ein<span class="mj_em_ita">Pfund</span>梨的价格是1.15欧元。（500克香蕉的价格是1欧元15欧分。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>2 当带有两个以上数词时，谓语动词用复数形式。5<span class="mj_em_ita">Gramm</span>盐就够了。（5克盐就足够了）。⇒<span class="scope_sansho"><a href="bword://一致关系" class="link">一致</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>当包含男性/中性计量单位的名词短语整体为单数第二格时，计量单位或被计量名词二者之一带有第二格词尾。<span class="mj_em_bold">～[e]s</span>带有“が”。一升的价格<span class="mj_em_ita">s</span> Benzin／eines Liter Benzin<span class="mj_em_ita">s</span>（1升汽油的价格）。当被计量的名词带有形容词时，计量单位以及紧随其后的名词都变为第二格。der Preis<span class="mj_em_ita">eines Liters bleifreien Benzins</span>（无铅汽油1升的价格）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>以 -r、-l 结尾的阳性及中性计量单位变为复数第三格的情况。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>当其后接以无冠词形式计量的名词时，则以无变化形式使用。用三个<span class="mj_em_ita">Liter</span>靠汽油可走不了多远。（3升汽油的话，走不了太远。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>无冠词单独使用时，为复数第三格词尾<span class="mj_em_bold">～n</span>会加上。用三升<span class="mj_em_ita">n</span> kommt man nicht weit.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>当加上定冠词时，无论后续是否有名词，均为复数第三格词尾。<span class="mj_em_bold">～n</span>加上。带着三升<span class="mj_em_ita">n</span> [Benzin] kommt man nicht weit. ⇒<span class="scope_sansho"><a href="bword://物质名词" class="link">物质名词</a></span>; Glas<sup>1</sup> ◆.</span></div></div>
+</div>
+</>
+语法引语助动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000414"></a><div class="item_grammar" id="id_10000414"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>引语助动词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Modalverb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">助动词，用于将说话者的心理态度、判断等叠加到主要动词的意义之上来表达。共有 dürfen、können、mögen、müssen、sollen、wollen 这6个。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>情态助动词的现在时人称变化特点：第一人称与第三人称单数形式相同。除 sollen 外，单数形式的词干元音与不定式词干元音不同。例如：können：ich kann／er kann；müssen：ich muss／er muss 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>情态助动词的三种基本形式：sollen、wollen 属于弱变化动词型，其余四个则属于混合变化动词型。不过，其过去分词既有通常的过去分词形式，也有替代不定式形式。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>存在客观用法和主观用法。客观用法：Er kann schwimmen.（他会游泳。）/主观用法：Er kann zu Hause sein.（他可能在家。）主观用法可以带完成不定式。Er kann das Buch gelesen haben.（他可能已经读过那本书了。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>该词有作为主动词的用法。不过，这种用法仅限于客观用法。Ich möchte nach Hause.（我想回家。）Das kann er nicht.（他做不到这一点。）Sie mag Kuchen.（她喜欢蛋糕。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对于“完了”助动词，使用 haben。Er hat das Buch lesen müssen.（他当时不得不读那本书）。⇒<span class="scope_sansho"><a href="bword://双重不定式结构" class="link">双重不定式结构</a></span>, <span class="scope_sansho"><a href="bword://替代不定式" class="link">替代不定式</a></span>.</span></div></div>
+</div>
+</>
+语法引语词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000413"></a><div class="item_grammar" id="id_10000413"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>引语词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Modalwort<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">表示说话者对句子内容是否成立（即叙述的或然性或可能性程度）所持的态度与判断。在传统语法中，这类词被称为方式副词或句子副词：bestimmt, zweifellos, wahrscheinlich, sicher, gewiss, vermutlich, wohl, vielleicht, möglicherweise, womöglich, kaum, keinesfalls, keineswegs, unmöglich。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>法语的语气作用于整个句子。他来了。<span class="mj_em_ita">wahrscheinlich</span>今天。（他大概今天会来。）那么，说话者通过 wahrscheinlich 来表示“他今天会来”这一情况的可能性很高。从这个意义上说，可以认为，用于否定句子的否定词 nicht 也具有与情态词类似的功能。⇒<span class="scope_sansho"><a href="bword://否定句" class="link">否定句</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>包含引语的句子，在很多情况下，都可以把引语（或其相关词语）置于主句中，改写成复合句。这是<span class="mj_em_ita">wahrscheinlich</span>，他今天会来。（他今天来的可能性很大。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>疑问句式可用作对一般疑问句的回答。他今天来吗？——肯定／可能／肯定／也许／几乎不可能。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示说话者对文本内容所作“好坏”评价的词语，通常也归入话语方式词。gern, leider, glücklicherweise, bedauerlicherweise, hoffentlich.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>法语无法通过否定词来构成否定。因此，Er kommt nicht<span class="mj_em_ita">wahrscheinlich</span>今天。而且他不来。<span class="mj_em_ita">leider</span>. 是不正确的。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>话法语在某种程度上具有与情态词相似的功能，但不同于情态词，它出现在陈述句中，且位于限定动词之前。<span class="mj_em_ita">Wahrscheinlich</span> kommt er heute.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>话语法语与情态词不同，是句子基本叙述的一部分（对叙述产生影响）。⇒<span class="scope_sansho"><a href="bword://不变词" class="link">不变词</a></span>, <span class="scope_sansho"><a href="bword://副词" class="link">副词</a></span>, <span class="scope_sansho"><a href="bword://语气词" class="link">心态词</a></span>.</span></div></div>
+</div>
+</>
+语法容认句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000292"></a><div class="item_grammar" id="id_10000292"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>容认句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Konzessivsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种状况句。提出与主句相对立的事项，以此表明即便如此，主句的结论仍不变。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>obwohl, obgleich, wiewohl, wenn […] auch, wenngleich.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>表示基于事实的认可。尽管她生病了，仍继续工作。（她虽然生病了，却仍继续工作。）他取得了不少成就，尽管并非事事都成功了。（他虽然并非事事都成功，却取得了不少成就。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>用虚拟式Ⅱ来表示实际上有可能发生、但实际上并未发生（本来可能发生，却并未发生）的事情。我本来可以买下那辆车，但我没买。（我本来能够买下那辆车，却没买。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>即使，哪怕，如果。常使用第二虚拟式，用以表示对假设之事、非现实之事以及或许会发生之事的认可。维也纳很美，即使下雨。就算我走得很快，走完这段路程也得花15分钟。“wenn auch”和“auch wenn”常被混淆，有时“auch wenn”会被用于对事实的认可。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>从属连词有时会被省略，谓语动词有时会置于从句之首。从句中使用 auch。主句中通常使用 doch。Hatte er auch keine große Lust, so musste er doch mitgehen.（他虽然不太情愿，但还是得跟着去。）Wäre er auch krank gewesen, hätte er doch aussagen müssen.（就算他当时病了，大概也还是得作证。）使用 mögen 会使认可意味增强。Mag er auch krank sein, wird er doch aussagen müssen.（就算他病了，大概也还是得作证。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>使用疑问词和 [auch] immer。无论他什么时候来，他都醉着。（他来的时候总是醉醺醺的。）后续的主句通常为定式动词位于句首的结构。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>其他认可性句子。无论她怎么找，都找不到便宜的房间。（无论她怎么找，都找不到便宜的房间）无论这个问题有多复杂，终究还是会得到解决。（无论这个问题有多棘手，都会得到解决。）后续的主句通常采用谓语动词前置的形式。</span></div></div>
+</div>
+</>
+语法词否定
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000100"></a><div class="item_grammar" id="id_10000100"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词否定</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://否定句" class="link">否定句</a></span>.</span></div></div>
+</div>
+</>
+语法词基
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000095"></a><div class="item_grammar" id="id_10000095"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词基</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Grundwort<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">在复合词的构成成分中，置于后面的词。也称词干。复合词的词性由词基决定。若是名词，则还须确定其性和数。它构成复合词意义的核心，在语义上受置于前面的词的限定而受到修饰。房屋<span class="mj_em_ita">tür</span>, Hoch<span class="mj_em_ita">haus</span>, Fahr<span class="mj_em_ita">rad</span>, hinaus<span class="mj_em_ita">fahren</span>, himmel<span class="mj_em_ita">blau</span>. </span></div></div>
+</div>
+</>
+语法词尾
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000099"></a><div class="item_grammar" id="id_10000099"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词尾</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Endung／Suffix<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">附加在词干上，发挥各种语法和构词作用。也称为后缀。语法词尾是词形变化的主要手段。词尾包括格词尾、复数词尾、比较变化词尾、人称词尾、不定式词尾、过去式词尾、虚拟式词尾、派生词尾等。无词尾也被视为词尾的一种形式。⇒<span class="scope_sansho"><a href="bword://词干" class="link">词干</a></span>.</span></div></div>
+</div>
+</>
+语法词干
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000094"></a><div class="item_grammar" id="id_10000094"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词干</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Stamm／Wortstamm<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">是承载词汇意义的部分，也是词形变化与构词（复合词、派生词）的基础部分。在词干上附加各种前缀或后缀，或者发生词干元音的变化（⇒<span class="scope_sansho"><a href="bword://语法变音符号" class="link">变音符号</a></span>)使其发生词形变化，并构成派生词。词干本身即为单词的情况也很多（如 Haus、Kind 等）。此外，它还是复合词构成的基本要素。例：fahren、fahre、fährst、gefahren、hinauffahren、Fahrer、Fahrschule。</span><div class="cut_box"><img src="07_p1795-1.png" class="img_cut"></div><br class="br_grammar"><span class="mean_grammar">词与词之间的词干同一性在书写形式上也得到明确体现。nummerieren（＜Nummer），behände（＜Hand），Schifffahrt 或 Schiff-Fahrt（＜Schiff）。⇒<span class="scope_sansho"><a href="bword://语法元音交替（Ablaut）" class="link">阿普拉乌特</a></span>, <span class="scope_sansho"><a href="bword://语法变音符号" class="link">变音符号</a></span>, <span class="scope_sansho"><a href="bword://词尾" class="link">词尾</a></span>, <span class="scope_sansho"><a href="bword://语法连字符" class="link">连字符</a></span>.</span></div></div>
+</div>
+</>
+语法词形变化
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000097"></a><div class="item_grammar" id="id_10000097"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词形变化</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Flexion<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">名词、代词、冠词、形容词的格变化，动词的三种基本形式及各时态下的人称变化，形容词、副词的比较变化，统称为词形变化。也称屈折变化。词形变化可通过后缀（词尾）、前缀（前缀）、词干元音变化等手段来实现。德语是一种以丰富的词形变化为特征的语言。⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu" class="link">附表</a></span>; <span class="scope_sansho_huroku"><a href="bword://henka" class="link">动词变位表</a></span>.</span></div></div>
+</div>
+</>
+语法词限定
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000096"></a><div class="item_grammar" id="id_10000096"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>词限定</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Bestimmungswort<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">置于复合词的词基之前，对词基进行语义上的修饰。又称限定语。<span class="mj_em_ita">Regen</span>雨伞，<span class="mj_em_ita">Straßen</span>bau（道路施工）。作为规范用语的词语，其原本的词性可能多种多样。名词＋名词：<span class="mj_em_ita">Wasser</span>glas. 形容词＋名词：<span class="mj_em_ita">Hoch</span>房子。动词+名词：<span class="mj_em_ita">Fahr</span>学校。副词＋动词：<span class="mj_em_ita">hinauf</span>fahren 等。⇒<span class="scope_sansho"><a href="bword://复合词" class="link">复合词</a></span>.</span></div></div>
+</div>
+</>
+语法语序
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000098"></a><div class="item_grammar" id="id_10000098"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>语序</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Wortstellung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">语序问题可分为若干方面。</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定动词的位置在语法上是固定的。</span><div class="cut_box"><img src="08_p1795-2.png" class="img_cut"></div><br class="br_grammar"><span class="mean_grammar">主句中的限定动词的位置：</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>在陈述句和附加疑问句中，限定动词置于第二位。这种限定动词的正常位置被称为“限定动词正置”。教堂<span class="mj_em_ita">steht</span>在下面的山谷里。（那座教堂位于下方的山谷里）什么<span class="mj_em_ita">macht</span>他现在呢？（他现在在做什么？）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>在决定疑问句和命令句中，限定动词置于第一位。这称为限定动词前置。<span class="mj_em_ita">Fahren</span>您开车去吗？<span class="mj_em_ita">Fahren</span>请开车去！(请开车去)<span class="mj_em_ita">Vergiss</span>别忘了带伞！（别忘了伞）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>在从句中，限定动词置于该从句的末尾。这称为限定动词后置。我认为，我总是有运气<span class="mj_em_ita">habe</span>.（我总觉得自己运气好）。⇒<span class="scope_sansho"><a href="bword://变位动词的位置" class="link">限定动词的位置</a></span>.</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>关于框架结构的语序 ⇒<span class="scope_sansho"><a href="bword://框形结构" class="link">框架结构</a></span>.</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>宾语的语序。第三格宾语与第四格宾语的语序大致遵循以下规则。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>当两者都是名词时，通常呈第三格-第四格的语序。母亲赠送<span class="mj_em_ita">dem Jungen</span><sup>3</sup> <span class="mj_em_ita">den Kugelschreiber</span><sup>4</sup>（母亲把那支圆珠笔送给那个少年）。不过，如果一方是已知/旧信息的名词，另一方是未知/新信息的名词，那么无论格如何，都按“已知/旧信息—未知/新信息”的顺序排列。母亲赠送<span class="mj_em_ita">dem Jungen</span><sup>3</sup> <span class="mj_em_ita">einen Kugelschreiber</span><sup>4</sup>（母亲送给那个少年一支圆珠笔）母亲赠送<span class="mj_em_ita">den Kugelschreiber</span><sup>4</sup> <span class="mj_em_ita">einem Jungen</span><sup>3</sup>（母亲把那支圆珠笔送给某个少年。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>当一方是人称代词、另一方是名词时，不论格如何，都构成“人称代词-名词”结构。母亲赠送<span class="mj_em_ita">ihm</span><sup>3</sup> <span class="mj_em_ita">einen Kugelschreiber</span><sup>4</sup>（母亲送给他一支圆珠笔）他给<span class="mj_em_ita">ihn</span><sup>4</sup> <span class="mj_em_ita">seiner Freundin</span><sup>3</sup>（他把它送给恋人。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>当两者都是人称代词时，就变成第四格-第三格。他给<span class="mj_em_ita">ihn</span><sup>4</sup> <span class="mj_em_ita">ihr</span><sup>3</sup>（他把它给她。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>指示代词和不定代词相当于名词。反身代词相当于人称代词。此外，介词格宾语除位于句首的情况外，均置于句末。他今天在学校里经常思考。<span class="mj_em_ita">an sie</span>他今天在学校里多次想起了她。</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>否定词 nicht 的位置。⇒nicht;<span class="scope_sansho"><a href="bword://否定句" class="link">否定句</a></span>.</span><br class="br_grammar"><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>状语的语序。表示方向的状语通常位于句末。孩子们每天早上乘公交车。<span class="mj_em_ita">zur Schule</span>（孩子们每天早上乘公交车去学校）。其他情境状语基本上按时间—地点—方式的顺序排列。我们早上在家里干得很辛苦。（我们早上在家里干得很辛苦）。不过，这种语序并非固定不变，而是会根据话语意图以及信息性的比重而变化。句中出现的句子成分，大体上，属于“已知事项、话语衔接、话题引入”的成分位于句首，属于“未知事项、新信息、话题展开”的成分位于句末。⇒<span class="scope_sansho"><a href="bword://状语" class="link">状语</a></span>.</span></div></div>
+</div>
+</>
+语法让步句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000173"></a><div class="item_grammar" id="id_10000173"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>让步句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://容认句" class="link">认可文</a></span>.</span></div></div>
+</div>
+</>
+语法谓语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000148"></a><div class="item_grammar" id="id_10000148"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikat<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">当使用“…は～である”这种形式时，“～である”称为谓语，“～”这一部分称为谓语内容语。一般来说，它指通过系动词（如 sein、werden 等）与主语相联结的成分。Hans ist fleißig.（汉斯很勤奋。）Hans ist ein guter Student.（汉斯是个优秀的学生。）在这种情况下，fleißig、ein guter Student 就是谓语内容语。有时分别称其为谓语形容词、谓语名词。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>广义上，指句子中除主语以外的其余全部部分。此外，有时也与动词短语或限定动词同义。</span></div></div>
+</div>
+</>
+语法谓语1格
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000149"></a><div class="item_grammar" id="id_10000149"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语1格</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikatsnominativ<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://谓语名词" class="link">述语名词</a></span>.</span></div></div>
+</div>
+</>
+语法谓语4格
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000157"></a><div class="item_grammar" id="id_10000157"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语4格</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikatsakkusativ<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://谓语名词" class="link">述语名词</a></span>.</span></div></div>
+</div>
+</>
+语法谓语内容词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000154"></a><div class="item_grammar" id="id_10000154"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语内容词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikativ／Prädikativum<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">通常，与主语通过系动词相连接的形容词、名词和副词，称为谓语内容语。汉斯是<span class="mj_em_ita">groß</span>.（汉斯个子很高）他很<span class="mj_em_ita">ein Schelm</span>。（他是个爱开玩笑的人）他是<span class="mj_em_ita">hier</span>.（他在这里）。已出现的形容词、名词作谓语时的内容语可用 es 替换。他是<span class="mj_em_ita">es</span>.（他是这样的）。</span></div></div>
+</div>
+</>
+语法谓语短语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000150"></a><div class="item_grammar" id="id_10000150"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语短语</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://分词结构" class="link">分词结构</a></span>.</span></div></div>
+</div>
+</>
+语法谓语名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000156"></a><div class="item_grammar" id="id_10000156"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikatsnomen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">以谓语性内容语的功能来使用的名词。汉斯是<span class="mj_em_ita">ein guter Freund</span>（汉斯是个好朋友）。表示职业、国籍、身份等的名词若作第一格谓语名词，原则上不使用冠词。他是<span class="mj_em_ita">Lehrer</span>.（他是教师）。不过，当存在附加形容词时，就需要冠词。他是<span class="mj_em_ita">ein guter Lehrer</span>.（他是个好老师）。第一格谓语名词也称为第一格谓语。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对于第四格宾语而言，处于谓语关系的谓语名词有时被称为谓语第四格。nennen、heißen、schelten、bezeichnen、halten 等动词支配第四格宾语和谓语第四格。她称他为<span class="mj_em_ita">einen Betrüger</span>（她说他是个骗子）。bezeichnen 与 als 搭配使用，halten 与 für 搭配使用。她称他<span class="mj_em_ita">als einen Betrüger</span>（她称他为骗子）她把他视为<span class="mj_em_ita">für einen Betrüger</span>（她把他视为骗子）。⇒<span class="scope_sansho"><a href="bword://句型" class="link">句型</a></span>.</span></div></div>
+</div>
+</>
+语法谓语形容词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000151"></a><div class="item_grammar" id="id_10000151"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语形容词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikatsadjektiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">作为谓语性成分发挥作用的形容词。也称为形容词的谓语用法。这部电影是<span class="mj_em_ita">interessant</span>. (那部电影很有趣).</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对于第四格宾语，有时也会形成谓语性关系。我觉得这部电影不错。<span class="mj_em_ita">interessant</span>.（我觉得那部电影很有意思）。⇒<span class="scope_sansho"><a href="bword://形容词的用法" class="link">形容词的用法</a></span>, <span class="scope_sansho"><a href="bword://谓语内容词" class="link">述语内容语</a></span>.</span></div></div>
+</div>
+</>
+语法谓语句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000155"></a><div class="item_grammar" id="id_10000155"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Prädikativsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">起谓语性名词作用的从句。Du bist, wie du warst.（你还是老样子。）Er ist bis heute geblieben, was er früher war.（他至今仍和从前一样，没有改变。）⇒<span class="scope_sansho"><a href="bword://从属连词" class="link">从属连词</a></span>.</span></div></div>
+</div>
+</>
+语法谓语性2格
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000152"></a><div class="item_grammar" id="id_10000152"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语性2格</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>prädikativer Genitiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">作为述语内容语而使用第二格的表达方式。仅限于固定短语和惯用短语。我是<span class="mj_em_ita">anderer Meinung (Ansicht)</span>.（我持不同意见）他是<span class="mj_em_ita">guter Laune</span>。（他心情很好）她是<span class="mj_em_ita">guter Hoffnung</span>。（她怀孕了）他是<span class="mj_em_ita">des Teufels</span>.（他疯了）。⇒<span class="scope_sansho"><a href="bword://2格用法" class="link">第二格的用法</a></span>.</span></div></div>
+</div>
+</>
+语法谓语用法
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000153"></a><div class="item_grammar" id="id_10000153"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>谓语用法</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://形容词的用法" class="link">形容词的用法</a></span>.</span></div></div>
+</div>
+</>
+语法转折句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000059"></a><div class="item_grammar" id="id_10000059"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>转折句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Adversativsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种情况从句。提出与主句相对立的事项。从属连词为 während 或 wohingegen。老师笑了，而学生却很恼火。（学生很生气，老师却在笑）。⇒<span class="scope_sansho"><a href="bword://从属连词" class="link">从属连词</a></span>, <span class="scope_sansho"><a href="bword://情境句" class="link">状况句</a></span>.</span></div></div>
+</div>
+</>
+语法构词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000215"></a><div class="item_grammar" id="id_10000215"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>构词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Wortbildung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">德语是一种以强大的构词能力为特征的语言。构词方式大致可分为复合词、派生词和缩略语。复合词以连写方式将多个词组合在一起，从而形成长词。在复合词中，复合动词会成为可分动词，并发挥特殊的句法作用（⇒<span class="scope_sansho"><a href="bword://框形结构" class="link">框架结构</a></span>派生词是通过后缀、前缀等方式构成的词。此外，也有许多通过缩略或省略形成的缩略语。请参见各条目。</span></div></div>
+</div>
+</>
+语法过去时
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000024"></a><div class="item_grammar" id="id_10000024"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去时</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Präteritum<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">直陈式的六种时态之一(⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo7" class="link">附表<span class="mj_em_bold">8</span></a></span>. 关于虚拟式过去时 ⇒<span class="scope_sansho"><a href="bword://虚拟式的时态" class="link">虚拟式的时态</a></span>直陈式过去时用于暂时脱离当前的情况或立场，把过去的事情作为连贯的一系列事实来叙述或报告的情形。它除用于报告体式的亲身经历叙述、新闻报道文章等之外，也是小说等虚构作品中的时态。在日常会话中提及过去的事情时，通常使用现在完成时。不过，sein、haben、sagen、wissen 以及引语中的助动词，即使在会话体中也常常使用过去时。此外，还存在地区差异，例如在北德，会话体中就常多用过去时。⇒<span class="scope_sansho"><a href="bword://语法现在完成时" class="link">现在完成时</a></span>, <span class="scope_sansho"><a href="bword://体验式引语" class="link">体验叙述法</a></span>.</span></div></div>
+</div>
+</>
+语法过去时人称变位
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000027"></a><div class="item_grammar" id="id_10000027"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去时人称变位</span></span></div></div><div class="contents"><span class="mean_grammar">直陈式过去时的人称变化基本模式是 ⇒<span class="scope_sansho_huroku"><a href="bword://henka" class="link">动词变位表</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对于强变化动词，若其过去时基本形式以 -ß、-s、-st、-cht、-lz 结尾，则在第二人称单数词尾 -st 之前，按语调需要插入一个 e。biss (beißen)－du bissest，focht (fechten)－du fochtest，las (lesen)－du lasest，pries (preisen)－du priesest。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>不过，有些动词还有另一种形式：不带语气上的 e，且词尾的 s 脱落。例如：hieß (heißen)——du hießest／hießt，ließ (lassen)——du ließest／ließt，wies (weisen)——du wiesest／wiest 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>过去时基本形以元音＋t/d、-nd、-lt结尾的动词，从语调角度看，加上e的话，文体上会稍显正式。在口语中，往往不加e。例如：bot（bieten）——du botest／botst，fand（finden）——du fandest／fandst，hielt（halten）——du hieltest／hieltst，mied（meiden）——du miedest／miedst等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在第二人称复数中，过去基本形以 -t、-d 结尾的动词，在语调上要加上 e。例如：fand (finden)－ihr fandet，hielt (halten)－ihr hieltet 等。</span></div></div>
+</div>
+</>
+语法过去分词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000028"></a><div class="item_grammar" id="id_10000028"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去分词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Partizip <span class="mj_em_bold">II</span><span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">也是完成分词。动词三种基本形式之一。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>过去分词的构成方法：</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>规则变化动词。在不定式词干前加过去分词前缀 ge-，在词干后加词尾 -t。<span class="mj_em_bold">ge</span>＋不定式词干＋<span class="mj_em_bold">t</span>：hören →gehört，sagen →gesagt。词干以 -t、-d、-ch、-gn、-tm 等结尾的动词，其词尾为 -et（⇒<span class="scope_sansho"><a href="bword://语法发音添加的 e" class="link">语调上的 e</a></span>): arbeiten →gearbeitet，reden →geredet。不定式以 -ieren 结尾的动词（重音在这个 -ie- 上）不加前缀 ge-：studieren →studiert，regieren →regiert。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>不规则变化动词。(a) 强变化动词。在词干前加过去分词前缀 ge-，在词干后加词尾 -en。有些动词的词干元音会发生变化。此外，有些动词的词干部分会发生变化。<span class="mj_em_bold">ge</span>＋词干（词干元音也可能发生变化）＋<span class="mj_em_bold">en</span>: bieten → geboten，gehen → gegangen，lesen → gelesen。（b）混合变化动词。在词干前加 ge-，在词干后加 -t。词干元音发生变化。此外，有些动词的词干部分也会发生变化：brennen → gebrannt，kennen → gekannt，können → gekonnt，bringen → gebracht 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>非分离动词与分离动词</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>不可分离动词。带有不可分离前缀的动词，其过去分词不带前缀 ge-。只需在词干后加上过去分词词尾 -[e]t／-en：besuchen → besucht，erklären → erklärt，besprechen → besprochen，vergehen → vergangen，verbringen → verbracht。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>分离动词。ge- 与动词词干之间连写成一个词：zuhören → zugehört，aussagen → ausgesagt，ansprechen → angesprochen。重音在分离前缀上。⇒<span class="scope_sansho_huroku"><a href="bword://henka" class="link">动词变位表</a></span>.</span></div></div>
+</div>
+</>
+语法过去分词的用法
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000029"></a><div class="item_grammar" id="id_10000029"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去分词的用法</span></span></div></div><div class="contents"><span class="mean_grammar">与完成体助动词（haben、sein）一起构成完成时态。⇒<span class="scope_sansho"><a href="bword://语法现在完成时" class="link">现在完成时</a></span>, <span class="scope_sansho"><a href="bword://语法过去完成时" class="link">过去完成时</a></span>, <span class="scope_sansho"><a href="bword://语法将来完成时" class="link">未来完了</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>与被动助动词（werden）一起构成被动语态。⇒<span class="scope_sansho"><a href="bword://被动" class="link">被动</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>作为附加语，呈形容词性质。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>及物动词的过去分词具有被动含义（通常在完成时态中表示“…被…”）。die<span class="mj_em_ita">eingeschlagene</span>门（被撞破的门）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>表示状态变化或位置移动的自动词，就仅仅具有完成意义（“…了”）。der gerade<span class="mj_em_ita">angekommene</span>祖格（刚刚抵达的列车），阴性<span class="mj_em_ita">erblühte</span>Rose（开花的玫瑰）。表示持续的自动词没有这种用法。⇒<span class="scope_sansho"><a href="bword://扩展定语" class="link">冠饰句</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>以述谓方式。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>处于被动状态。窗户是<span class="mj_em_ita">geschlossen</span>.（窗户是关着的）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>以自反动词的过去分词作谓语。sich erkälten（感冒）→Ich bin<span class="mj_em_ita">erkältet</span>（我感冒了）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>以副词的方式。她听着音乐。<span class="mj_em_ita">fasziniert</span>zu.（她听得如痴如醉，完全沉醉在那音乐之中）他来了<span class="mj_em_ita">gelaufen</span>（他跑过来了）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>构成分词结构。⇒<span class="scope_sansho"><a href="bword://分词结构" class="link">分词结构</a></span>.</span></div></div>
+</div>
+</>
+语法过去基本形
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000026"></a><div class="item_grammar" id="id_10000026"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去基本形</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://3基本形" class="link">3 基本形式</a></span>.</span></div></div>
+</div>
+</>
+语法过去完成时
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000025"></a><div class="item_grammar" id="id_10000025"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>过去完成时</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Plusquamperfekt<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">直陈式的六种时态之一 (⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo7" class="link">附表<span class="mj_em_bold">8</span></a></span>由完成体助动词的过去式（hatte 或 war）与过去分词构成。表示行为、活动在过去的完成与终结。卡尔<span class="mj_em_ita">hatte</span> sein Ziel endlich <span class="mj_em_ita">erreicht</span>（卡尔终于达到了目的。）在使用过去时的语境中，它表示在过去的某个时间点之前更早的时候就已经完成或终结了。当我到达火车站时，<span class="mj_em_ita">war</span> der Zug bereits <span class="mj_em_ita">abgefahren</span>（我到达车站的时候，火车已经开走了了）。⇒<span class="scope_sansho"><a href="bword://时态呼应" class="link">时间的呼应</a></span>.</span></div></div>
+</div>
+</>
+语法选择疑问句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000207"></a><div class="item_grammar" id="id_10000207"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>选择疑问句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Alternativfragesatz／Wahlfrage<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由两个（或两个以上）一般疑问句用 oder 连接而成的并列句，称为选择疑问句。由于回答选项已经给出，所以不能用 ja／nein 来回答。Mögen Sie Kaffee, oder trinken Sie lieber Tee?（您要喝咖啡，还是更喜欢喝茶？）这种疑问句常以紧缩句的形式出现。Hast du schon gegessen oder nicht?（你已经吃过饭了，还是还没吃？）Kommst du am Samstag oder am Sonntag?（你是在周六来，还是在周日来？）⇒<span class="scope_sansho"><a href="bword://疑问句" class="link">疑问句</a></span>, <span class="scope_sansho"><a href="bword://是非疑问句" class="link">决定疑问句</a></span>, <span class="scope_sansho"><a href="bword://并列句" class="link">并列句</a></span>, <span class="scope_sansho"><a href="bword://缩合句" class="link">缩合句</a></span>.</span></div></div>
+</div>
+</>
+语法并列复合句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000140"></a><div class="item_grammar" id="id_10000140"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>并列复合句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://并列句" class="link">并列句</a></span>.</span></div></div>
+</div>
+</>
+语法感叹词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000043"></a><div class="item_grammar" id="id_10000043"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>感叹词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Interjektion<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">直接表达各种情感的词语。单独使用时，要加上感叹号。Ach! Oh! Hurra! 放在句子前面时，用逗号隔开。Ach, das ist schade!（哎呀，真可惜。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>作为感叹句的一种，用来表达喜悦、痛苦、怀疑、厌恶等。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>喜悦：嘿嗬，万岁，耶！</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>厌恶：呸，啐。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>痛苦：哎，哦，[o] 哎哟。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅳ<span class="kg_grammar_gogi_par">)</span></span>嘲笑・轻蔑：呸，啧，胡扯。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅴ<span class="kg_grammar_gogi_par">)</span></span>疑惑·怀疑：呵呵，啥？</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅵ<span class="kg_grammar_gogi_par">)</span></span>恐怖・威胁：hu.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅶ<span class="kg_grammar_gogi_par">)</span></span>亲爱·爱情：ei。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅷ<span class="kg_grammar_gogi_par">)</span></span>憧憬：啊，哦。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅸ<span class="kg_grammar_gogi_par">)</span></span>惊讶：啊，哎，哦，原来如此，哈，噢，哎呀，呵呵，咦，哎呀。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅹ<span class="kg_grammar_gogi_par">)</span></span>愤怒：啊，不，哦。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅺ<span class="kg_grammar_gogi_par">)</span></span>理解·心领：啊哈，嗯。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅻ<span class="kg_grammar_gogi_par">)</span></span>思考时的声音：嗯、呐、呃之类的。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>作为命令句的一种，用于表示提醒、敦促等。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>注意：hallo，he，na。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>肃静：pst，sch.</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅲ<span class="kg_grammar_gogi_par">)</span></span>动作·移动：嘿，霍特，快点儿。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>拟声词也被视为感叹词。mäh，miau，kikeriki。</span></div></div>
+</div>
+</>
+语法间接命令句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000038"></a><div class="item_grammar" id="id_10000038"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>间接命令句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>indirekter Aufforderungssatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种间接引语，用于引述直接引语形式的祈使句。⇒<span class="scope_sansho"><a href="bword://间接引语" class="link">间接引语</a></span>在间接引语中，不能使用祈使语气，因此要用“sollen”或“mögen”的虚拟式Ⅰ加不定式的形式来表达。表示强烈命令时用sollen，表示礼貌的请求时用mögen。引语通常以不带连接词的独立主句形式的从句出现，且谓语动词位于句首。Er befahl mir, ich solle erst die Arbeit erledigen.（他命令我先把工作做完。）Sie bat ihn, er möge einen Augenblick warten.（她请求他稍等片刻。）⇒<span class="scope_sansho"><a href="bword://命令句" class="link">命令句</a></span>.</span></div></div>
+</div>
+</>
+语法间接疑问句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000037"></a><div class="item_grammar" id="id_10000037"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>间接疑问句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>indirekter Fragesatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">嵌入主句中的、从句形式的疑问句称为间接疑问句。谓语动词后置。不加问号。属于间接引语的一种。⇒<span class="scope_sansho"><a href="bword://间接引语" class="link">间接引语</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>在决定疑问句的从句中，使用 ob 作为从属连词。Peter will wissen, ob du heute kommst.（彼得想知道你今天来不来。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>在补充性疑问句从句中，疑问词（疑问代词、疑问副词）直接用作从属连词。Sie fragt, wann der Zug ankommt.（她询问火车何时到达。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>当主句动词为现在时时：间接疑问句中的定式动词多为直陈式，但在需要明确表明其为间接引语时，则使用虚拟式Ⅰ（或替代性的虚拟式Ⅱ）。Hans fragt Maria, ob sie mit auf die Reise komme.（汉斯问玛丽亚是否要一起来旅行。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>当主句动词为过去时时：通常使用第一虚拟式（或第二虚拟式）。Ich fragte ihn, wen er besucht habe.（我问过他，他拜访过谁。）</span></div></div>
+</div>
+</>
+语法间接宾语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000039"></a><div class="item_grammar" id="id_10000039"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>间接宾语</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://3格宾语" class="link">3格宾语</a></span>.</span></div></div>
+</div>
+</>
+语法间接引语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000040"></a><div class="item_grammar" id="id_10000040"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>间接引语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>indirekte Rede<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">将他人的发言或想法等，转换为从说话者角度表述的形式而进行的引述。亦称间接言语、间接引语。⇒<span class="scope_sansho"><a href="bword://直接引语" class="link">直接引语</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定动词原则上使用第一虚拟式。引语构成从句，但有两种形式：由 dass 引导的从句（限定动词后置），以及没有连接词的主句形式的从句（限定动词正置）。Hans sagte, dass es nicht mehr regne.／Hans sagte, es regne nicht mehr.（汉斯说，已经不再下雨了。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>当虚拟式Ⅰ与直陈式无法区分时，有时会使用替代性的虚拟式Ⅱ。Sie sagten, sie hätten keine Zeit.（他们说自己没时间。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>当说话者把某事表述为事实，或涉及确凿之事时，使用直陈式。Sie sagt, dass er heute kommt.／Sie sagt, er kommt heute.（她说他今天来。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>间接引语也可以独立使用。她说，她干了不少活儿。她说自己累得要命。（她说，自己干了不少活儿，累得要命。）⇒<span class="scope_sansho"><a href="bword://直接引语" class="link">直接引语</a></span>, <span class="scope_sansho"><a href="bword://虚拟式的时态" class="link">虚拟式的时态</a></span>, <span class="scope_sansho"><a href="bword://间接疑问句" class="link">间接疑问句</a></span>, <span class="scope_sansho"><a href="bword://间接命令句" class="link">间接祈使句</a></span>.</span></div></div>
+</div>
+</>
+语法关系代词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000031"></a><div class="item_grammar" id="id_10000031"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关系代词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Relativpronomen<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">兼具引导关系从句的从属连接词功能的代词。分为定关系代词和不定关系代词。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定关系代词是 der。偶尔也会使用 welcher（⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo4" class="link">附表<span class="mj_em_bold">3-5</span></a></span>关系代词的性、数与主句中的先行词一致。格由其在关系从句中所起的作用决定。那个男人，<span class="mj_em_ita">der</span>昨天来了，…（昨天来的那个男人…）那个男人，<span class="mj_em_ita">den</span>我们昨天见到的，……（我们昨天遇到的那个男人是……）那个男人，<span class="mj_em_ita">dessen</span>那位妻子昨天来了，…（那位妻子昨天来的那个男人…）。当第一、第二人称代词作先行词时，关系代词需与先行词的自然性别和数保持一致，并重复该人称代词。你，<span class="mj_em_ita">der</span>你所经历过的，…（经历过那件事的你…）。⇒der<span class="kg_hinsi">代</span>Ⅱ ｟关系｠， welch<span class="kg_hinsi">代</span>Ⅱ ｟关系｠。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>不定关系代词是 wer 和 was。二者均不特指对象：wer 表示“做…的人”，was 表示“做…的东西（事情）”“是…的东西（事情）”。不定关系代词 wer／was 的格变化与疑问代词 wer／was 的变化相同（⇒<span class="scope_sansho_huroku"><a href="bword://grammar_betu#hyo4" class="link">附表<span class="mj_em_bold">3-6 A</span></a></span>wer 绝不会有先行词，而 was 有时可以以 das、alles、nichts、etwas 等作为先行词。wer 和 was 与性、数无关，格由其在关系从句中所起的作用决定。wer 从句通常作前置从句。此外，在后续主句的开头，有时会放置指示代词 der（当是 was 时则为 das）。<span class="mj_em_ita">Wer</span>认真听的人，什么都懂。（认真听的人什么都理解）<span class="mj_em_ita">Wer</span>无法理解的人，需要得到帮助。（理解不了的人需要帮助）<span class="mj_em_ita">Was</span>你跟我说的这件事，我觉得不太可能。（你所说的话，我觉得不是真的）。was 与介词结合形成融合形式（⇒<span class="scope_sansho"><a href="bword://代词与介词的融合形式" class="link">融合形式（代词与介词）</a></span>). ⇒wer <span class="kg_hinsi">代</span>Ⅱ ｟关系｠，曾是<span class="kg_hinsi">代</span>Ⅱ ｟关系｠。</span></div></div>
+</div>
+</>
+语法关系副词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000032"></a><div class="item_grammar" id="id_10000032"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关系副词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Relativadverb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">引导关系从句的副词。以表示地点、时间等的词作为先行词。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示地点、方向的关系副词：wo、wohin、woher。当先行词为普通名词时，更倾向于使用“介词+关系代词”的形式。这座城市，<span class="mj_em_ita">wo</span>（我度过假期的）……（我度过假期的城市是……）柏林，<span class="mj_em_ita">wohin</span>我今年想去的地方，…（我今年打算去的柏林是…）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示时间的关系副词是 wo（da 为雅语）。瞬间，<span class="mj_em_ita">wo</span>那事儿发生了，……（那发生的瞬间是……）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>不定关系代词 was 与介词的融合形式，如 woran、womit、wovon 等。先行词为 vieles、alles、das、nichts、etwas，以及名词化形容词的最高级中性形式。Vieles，<span class="mj_em_ita">worüber</span>他说道，……（他所说的许多话……）</span></div></div>
+</div>
+</>
+语法关系从句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000033"></a><div class="item_grammar" id="id_10000033"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关系从句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Relativsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">由关系代词或关系副词与主句[的先行词]相连的从句。附加语从句的一种。限定动词后置。关系从句与主句之间始终用逗号隔开。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定用法：在语义上不可或缺的关系从句。先行词的冠词类可替换为 derjenige。主句与关系从句之间不插入停顿。Er kauft das Buch, das im Schaufenster liegt. →Er kauft dasjenige Buch, das im Schaufenster liegt. （他买橱窗里的那本书。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>非限定用法：对先行词提供补充信息或加以说明。先行词的冠词类可用 dies- 替换。主句与从句之间有停顿。Das Auto, das mit Kisten voll beladen war, fuhr an uns vorbei.（那辆车，它装满了箱子，从我们身旁驶过。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>作为自由关系句（独立关系句）。</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅰ<span class="kg_grammar_gogi_par">)</span></span>表示从主文所述事项在时间上延续下来的事情。他尝试了一次，但彻底失败了。（他试过，可那次尝试彻底失败了。）</span><span class="mean_grammar"><span class="kg_grammar_gogi">ⅱ<span class="kg_grammar_gogi_par">)</span></span>使用不定关系代词 was 来承接主句的内容。汉斯四处游历，这大概可以用他内心的躁动不安来解释。（汉斯到处走动，这反映出他内心的动荡不安。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>强调构句中的关系从句。正是我所欠缺的时间。（我所欠缺的就是时间）。⇒<span class="scope_sansho"><a href="bword://强调结构" class="link">强调结构</a></span>.</span></div></div>
+</div>
+</>
+语法关系从句（小句）
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000030"></a><div class="item_grammar" id="id_10000030"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关系从句（小句）</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://关系从句" class="link">关系句</a></span>.</span></div></div>
+</div>
+</>
+语法关切3格
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000036"></a><div class="item_grammar" id="id_10000036"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>关切3格</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://3格用法" class="link">第三格的用法</a></span>.</span></div></div>
+</div>
+</>
+语法限定句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000092"></a><div class="item_grammar" id="id_10000092"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>限定句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Restriktivsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">状态从句之一。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>对主句的表述加以限定或约束。使用从属连词 soviel、soweit 等。<span class="mj_em_ita">Soviel (Soweit)</span>我知道，他跟这事没关系。（据我所知，他跟那件事无关。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>排除附属分句中的内容。用作带有复合连词 außer dass、außer wenn、nur dass 等的后置分句。关于这个男人，我一无所知，<span class="mj_em_ita">außer dass</span>有个男人住在这栋房子里。（关于那个男人，除了他住在这栋房子里这件事之外，我什么都不知道。）我对这辆车挺满意的，<span class="mj_em_ita">nur dass</span>发动机有点太吵了。（我对这辆车挺满意的，除了发动机声音有点吵这一点之外。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定话题。使用 was … betrifft（angeht／anlangt／anbelangt／anbetrifft 等）。前置时，在主句开头放置 so。<span class="mj_em_ita">Was</span> seine Vorschläge <span class="mj_em_ita">betrifft, so</span>我同意。（就他的提议而言，我赞成。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>限定主文表述的有效范围。使用 insofern／insoweit (…), als … 或 insofern [als] … 等表达。这一理论是<span class="mj_em_ita">insofern</span> fragwürdig, <span class="mj_em_ita">als</span> sie von falschen Voraussetzungen ausgeht.／Diese Theorie ist fragwürdig, <span class="mj_em_ita">insofern [als]</span>他们……（仅仅因为是从错误的前提出发，所以这一理论值得怀疑）。</span></div></div>
+</div>
+</>
+语法限定用法的关系从句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000091"></a><div class="item_grammar" id="id_10000091"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>限定用法的关系从句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://关系从句" class="link">关系句</a></span>.</span></div></div>
+</div>
+</>
+语法排除句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000176"></a><div class="item_grammar" id="id_10000176"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>排除句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Exzeptivgefüge<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">具有否定条件句的功能、由“es sei denn, …”这一结构引导的句子称为排除句。它对前文加以限定，表示“（如果）不～”“（不过）若是～则另当别论”等含义。从句法上看，“es sei denn”之后接 dass 从句（直陈式）、主句形式的并列句，或者接词语。在主句形式的情况下，就事实认定而言用直陈式；若假设性较强，则用虚拟式。Sie wird mitkommen, es sei denn, dass ihre Mutter zu Besuch kommt.／Sie wird mitkommen, es sei denn, ihre Mutter kommt (käme) zu Besuch.（她大概会一起来，不过要是她母亲来探望的话，那就另当别论了）。若是接词语，则不用逗号分隔。Er kann nicht siegen, es sei denn im eigenen Land.（除非在本国，否则他赢不了）。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>由并列连词 außer 构成的并列句也是表示否定性或限制性条件的排除句。她会一起来，除非她母亲来探望。（她大概会一起来，要是她母亲不来探望的话。）这些句子都可以改写为 außer wenn … 形式的限制性从句。她会一起来，除非她母亲来探望。⇒<span class="scope_sansho"><a href="bword://限定句" class="link">限定文</a></span>.</span></div></div>
+</div>
+</>
+语法集合名词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000136"></a><div class="item_grammar" id="id_10000136"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>集合名词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Kollektivum<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">名词的语义分类之一。表示人、动物、植物或事物的群体与集合。多见于单数名词，如 Gepäck、Getreide、Obst、Schmuck、Vieh 等。提及各个构成要素时，则使用其他表达方式，如 Getreidesorte、Gepäckstück、Obstsorte、Schmuckstück 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>也有一些集合名词具有复数形式，例如 Familie、Gebirge、Mannschaft、Volk 等。这些都可以作为群体来计数。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>也有由多个名词构成的集合名词：如 Ferien、Geschwister 等。</span></div></div>
+</div>
+</>
+语法无人称 es
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000320"></a><div class="item_grammar" id="id_10000320"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>无人称 es</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>unpersönliches es<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">不作为人称代词来指代某事物，而是用作形式主语或形式宾语的 es，称为非人称 es。Es wird Abend.（天要黑了。）Es ist halb drei.（两点半了。）此外，它还以各种语法角色被使用。尤其需要注意句子的非人称化、非人称被动、非人称短语以及非人称动词。⇒es<sup>1</sup>.</span></div></div>
+</div>
+</>
+语法无人称动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000319"></a><div class="item_grammar" id="id_10000319"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>无人称动词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>unpersönliches Verb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">指以非人称 es 为主语的动词。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>仅以非人称的 es 作主语的动词，是用来表示气象及自然现象的动词。regnen：Es regnet.（下雨了）；schneien：Heute schneit es heftig.（今天雪下得很大。）此外，还有 blitzen、donnern、hageln、nieseln、wetterleuchten 等。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>人称动词用作非人称动词的情况。不直接表明动作主体或原因，而是以现象的形式来表述。这类用法多见于与听觉、嗅觉相关的动词。Es klingelt.（铃在响。）Es stinkt.（有股怪味。）Es klopft an der Tür (an die Tür).（有敲门声。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示心理或身体现象的动词也用作非人称形式，带有“人”的第三格或第四格。Es graut mir.（我毛骨悚然。）Es friert mich.（我快冻僵了。）sein 和 werden 也有这种用法。Es ist mir kalt.（我觉得冷。）Es wurde mir übel.（我觉得恶心起来了。）es 在句首以外的位置通常被省略。Mich friert. Mir ist kalt. ⇒<span class="scope_sansho"><a href="bword://无人称熟语" class="link">非人称熟语</a></span>.</span></div></div>
+</div>
+</>
+语法无人称化的句子
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000316"></a><div class="item_grammar" id="id_10000316"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>无人称化的句子</span></span></div></div><div class="contents"><span class="mean_grammar">当非人称 es 置于句首，看似主语（形式主语），而真正的主语位于后方时，这样的句子就称为非人称化句子。Es wird ein Gewitter kommen.（会起风暴吧）。定式动词与真正主语的数保持一致。Es spielen mehrere Kinder auf der Straße.（好几个孩子在街上玩）。这个 es 若不在句首，就不需要了。Auf der Straße spielen mehrere Kinder. ⇒<span class="scope_sansho"><a href="bword://语法形式主语 es" class="link">形式主语</a></span>.</span></div></div>
+</div>
+</>
+语法无人称被动
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000318"></a><div class="item_grammar" id="id_10000318"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>无人称被动</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>unpersönliches Passiv<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">在不及物动词的被动句中，以非人称的 es 作为形式主语的，称为非人称被动句。Er hilft mir manchmal.（他有时帮我。）→Es wird mir manchmal von ihm geholfen. Man denkt oft an ihn.（人们常想起他。）→Es wird oft an ihn gedacht. 这个 es 起到填补句首位置的作用。如果其他句子成分位于句首，则不需要 es，就成为无主语句的被动句。Mir wird manchmal von ihm geholfen. ⇒<span class="scope_sansho"><a href="bword://被动" class="link">被动</a></span>.</span></div></div>
+</div>
+</>
+语法无人称熟语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000317"></a><div class="item_grammar" id="id_10000317"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>无人称熟语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>unpersönliche Redewendung<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">指以非人称 es 作为形式主语的惯用表达。es gibt ‥<sup>4</sup>(…存在)，这是…<sup>4</sup>（是与…相关的事），涉及的是…<sup>4</sup>（…才是问题所在），得看…<sup>4</sup>是（…的次第），缺少…<sup>3</sup>(…缺失)等。</span></div></div>
+</div>
+</>
+语法不可分前缀
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000322"></a><div class="item_grammar" id="id_10000322"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>不可分前缀</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>untrennbare Vorsilbe<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">不会从动词词干中分离出来的前缀。共有 be-、ent-、er-、ge-、miss-、ver-、zer- 这7个。带有这些不可分离前缀的动词称为不可分离动词。不可分离前缀没有重音。不过，miss- 有时会带有重音，如 missbehagen、missverstehen。这些动词主要以过去分词形式使用，如 missbehagt、missverstanden。即使在动词正常语序中，miss- 也不分离，例如 Sie missverstand ihn.（她误解了他。）另外，有时也将 emp- 算作不可分离前缀之一（如 empfinden、empfangen 等）。</span></div></div>
+</div>
+</>
+语法不可分动词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000321"></a><div class="item_grammar" id="id_10000321"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>不可分动词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>untrennbares Verb<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">带有非分离前缀的动词。派生动词的一种。重音落在词干动词的词干元音上。如 bedienen、entkommen、erklären、gefallen、missbrauchen、verbieten、zerstören 等。⇒<span class="scope_sansho"><a href="bword://不可分前缀" class="link">非分离前缀</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>非分离动词的过去分词不加过去分词前缀 ge-。bedienen → bedient；missbrauchen → missbraucht，verbieten → verboten，zerstören → zerstört。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>带 zu 的不定式，像简单动词一样，把 zu 放在前面。erklären → zu erklären，verbieten → zu verbieten。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>带有“分离/非分离”前缀的非分离动词也依此办理。untersuchen →（过去分词）untersucht，（zu 不定式）zu untersuchen。⇒<span class="scope_sansho"><a href="bword://可分与不可分前缀" class="link">分离/非分离前缀</a></span>, <span class="scope_sansho"><a href="bword://不可分动词" class="link">非分离动词</a></span>, <span class="scope_sansho"><a href="bword://可分动词" class="link">分离动词</a></span>.</span></div></div>
+</div>
+</>
+语法非现实比较句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000307"></a><div class="item_grammar" id="id_10000307"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>非现实比较句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>irrealer Komparativsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">以“als ob”“als wenn”“wie wenn”作为从属连词构成的从句。使用第二虚拟式或第一虚拟式来表示与事实不符的比较。有时也使用直陈式。意为“仿佛…似的”。Er tut [so], als ob (als wenn) er nichts wüsste (wisse).（他表现得好像什么都不知道似的。）此外，也有仅用“als”，其后接第一虚拟式或第二虚拟式的定式动词的用法。Er tut [so], als wüsste (wisse) er nichts. 也有独立使用以表达惊讶、愤怒的用法。Als ob er das nicht gewusst hätte!／Als hätte er das nicht gewusst!（他表现得好像压根儿不知道这事似的。）⇒<span class="scope_sansho"><a href="bword://比较句" class="link">比较句</a></span>, <span class="scope_sansho"><a href="bword://复合连词" class="link">复合连词</a></span>, <span class="scope_sansho"><a href="bword://虚拟式" class="link">虚拟式</a></span>.</span></div></div>
+</div>
+</>
+语法非现实引语
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000308"></a><div class="item_grammar" id="id_10000308"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>非现实引语</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Irrealis<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">这是一种使用虚拟式Ⅱ来表明话语所述事项实现的可能性较低，或该事项属于非现实的假设/设想的用法。这种用法常用于条件句的句式中。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>关于现在或将来的事情：要是我在这儿见到他，那可就真是奇迹了。（要是在这儿碰到他，那可真是奇迹。）要是他在那儿，我就会高兴了。（要是他在，我就会高兴了。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>关于过去的事：要是我当时见过他，肯定就会请他帮忙了。（要是我当时见过他，想必就会请他办那件事了。）</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>用词语表述条件：没有你，我就没法再活下去了。（要是没有你，我大概就活不下去了）。⇒<span class="scope_sansho"><a href="bword://虚拟式的时态" class="link">虚拟式的时态</a></span>.</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>表示其他非现实性假设的用法。⇒<span class="scope_sansho"><a href="bword://虚拟式" class="link">虚拟式</a></span>, <span class="scope_sansho"><a href="bword://结果句" class="link">结果句</a></span>, <span class="scope_sansho"><a href="bword://愿望句" class="link">愿望文</a></span>, <span class="scope_sansho"><a href="bword://非现实比较句" class="link">非现实比较句</a></span>, <span class="scope_sansho"><a href="bword://外交式引语" class="link">外交话术</a></span>.</span></div></div>
+</div>
+</>
+语法非限定用法的关系从句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000309"></a><div class="item_grammar" id="id_10000309"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>非限定用法的关系从句</span></span></div></div><div class="contents"><span class="mean_grammar">⇒<span class="scope_sansho"><a href="bword://关系从句" class="link">关系句</a></span>.</span></div></div>
+</div>
+</>
+语法音节
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000017"></a><div class="item_grammar" id="id_10000017"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>音节</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Silbe<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">⇒<span class="scope_sansho_huroku"><a href="bword://hatuon#crcj4-HK-06" class="link">发音“6”</a></span>.</span></div></div>
+</div>
+</>
+语法首字母缩略词
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000267"></a><div class="item_grammar" id="id_10000267"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>首字母缩略词</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Initialwort<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种缩略语。将词语的首字母排列起来构成一个词。按字面读音。重音通常放在最后一个字母上。EDV (<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">eːdeːf<span class="mj_tie">áu</span></span></span><span class="kg_hatuon_par">］</span></span>=电子数据处理)。有时也会出现小写字母。GmbH (<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">geː|ɛmbeːháː</span></span><span class="kg_hatuon_par">］</span></span>=有限责任公司）。有些缩略语也像普通词语一样来发音。在这种情况下，重音落在第一个音节上。TÜV (<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">tʏf</span></span><span class="kg_hatuon_par">］</span></span>=Technischer Überwachungsverein), APO (<span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">áːpo</span></span><span class="kg_hatuon_par">］</span></span>=议会外反对派）。所有形式的性均与原词（或对应词）相同。若有复数形式，则<span class="mj_em_bold">～s</span>变成这种形式。此外，还有很多词只有前面的部分是首字母。S-Bahn、U-Boot。这些词的复数形式与该词原本的复数形式相同。⇒<span class="scope_sansho"><a href="bword://缩略词" class="link">缩写词</a></span>.</span></div></div>
+</div>
+</>
+语法愿望句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="10000045"></a><div class="item_grammar" id="id_10000045"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="kg_logo_bunpo">语法</span>愿望句</span></span></div></div><div class="contents"><div class="mean_bunpo_gengo"><span class="hw_gengo"><span class="kg_gengo_par">（</span>Wunschsatz<span class="kg_gengo_par">）</span></span></div><span class="mean_grammar">一种句子类型。表示愿望。不包含对听者的要求。具有升降调的语调。通常使用虚拟式Ⅱ。常以感叹号结尾。</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>在第二虚拟式中：在 wenn 引导的条件句或谓语动词前置的句子中，句末加感叹号。Wenn er doch endlich käme!／Käme er doch endlich!（他可真该来了啊）。在 wenn 引导的句子中，也可以改写为 würde 形式（⇒<span class="scope_sansho"><a href="bword://条件式／承诺式" class="link">条件式</a></span>). Wenn er doch endlich kommen würde!</span><span class="mean_grammar"><span class="kg_grammar_mark">▶</span>虚拟式Ⅰ（祈使语气）：定式动词位于正常位置。Gott stehe ihm bei!（愿上帝保佑他！）Das sei ferne von mir!（我可不愿如此！）此外，也用于固定短语。Gott sei Dank!（谢天谢地！）</span></div></div>
+</div>
+</>
+日期
+@@@LINK=语法日期
+</>
+时间从句
+@@@LINK=语法时间从句
+</>
+时态呼应
+@@@LINK=语法时态呼应
+</>
+时间状语
+@@@LINK=语法时间状语
+</>
+时刻
+@@@LINK=语法时刻
+</>
+时态
+@@@LINK=语法时态
+</>
+普通名词
+@@@LINK=语法普通名词
+</>
+最高级（最上级）
+@@@LINK=语法最高级（最上级）
+</>
+最高级
+@@@LINK=语法最高级
+</>
+将来时
+@@@LINK=语法将来时
+</>
+将来时助动词
+@@@LINK=语法将来时助动词
+</>
+将来被动分词
+@@@LINK=语法将来被动分词
+</>
+将来完成时
+@@@LINK=语法将来完成时
+</>
+实义动词
+@@@LINK=语法实义动词
+</>
+条件句
+@@@LINK=语法条件句
+</>
+条件式
+@@@LINK=语法条件式／承诺式
+</>
+条件式／承诺式
+@@@LINK=语法条件式／承诺式
+</>
+框形结构
+@@@LINK=语法框形结构
+</>
+格
+@@@LINK=语法格
+</>
+变格
+@@@LINK=语法变格
+</>
+格支配
+@@@LINK=语法格支配
+</>
+格词尾
+@@@LINK=语法格词尾
+</>
+功能动词
+@@@LINK=语法功能动词
+</>
+功能动词结构
+@@@LINK=语法功能动词结构
+</>
+元音
+@@@LINK=语法元音
+</>
+元音交替
+@@@LINK=语法元音交替
+</>
+比例句
+@@@LINK=语法比例句
+</>
+比较级变化
+@@@LINK=语法比较级变化
+</>
+比较句
+@@@LINK=语法比较句
+</>
+比较级
+@@@LINK=语法比较级
+</>
+是非疑问句
+@@@LINK=语法是非疑问句
+</>
+式
+@@@LINK=语法式
+</>
+情态助动词
+@@@LINK=语法情态助动词
+</>
+派生动词
+@@@LINK=语法派生动词
+</>
+派生名词
+@@@LINK=语法派生名词
+</>
+派生形容词
+@@@LINK=语法派生形容词
+</>
+派生词
+@@@LINK=语法派生词
+</>
+混合变化动词
+@@@LINK=语法混合变化动词
+</>
+混合变化名词
+@@@LINK=语法混合变化名词
+</>
+混合变化形容词
+@@@LINK=语法混合变化形容词
+</>
+添加语
+@@@LINK=语法添加语
+</>
+零冠词
+@@@LINK=语法零冠词
+</>
+焦点词
+@@@LINK=语法焦点词
+</>
+物质名词
+@@@LINK=语法物质名词
+</>
+状态被动
+@@@LINK=语法状态被动
+</>
+情境句
+@@@LINK=语法情境句
+</>
+状语
+@@@LINK=语法状语
+</>
+独立1格
+@@@LINK=语法独立1格
+</>
+独立4格
+@@@LINK=语法独立4格
+</>
+独立关系从句
+@@@LINK=语法独立关系从句
+</>
+现在时
+@@@LINK=语法现在时
+</>
+现在时人称变位
+@@@LINK=语法现在时人称变位
+</>
+现在分词
+@@@LINK=语法现在分词
+</>
+现在分词的用法
+@@@LINK=语法现在分词的用法
+</>
+现在完成时
+@@@LINK=语法现在完成时
+</>
+理由句
+@@@LINK=语法理由句
+</>
+阳性
+@@@LINK=语法阳性
+</>
+阳性名词
+@@@LINK=语法阳性名词
+</>
+阳性弱变化名词
+@@@LINK=语法阳性弱变化名词
+</>
+缩写
+@@@LINK=语法缩写
+</>
+疑问代词
+@@@LINK=语法疑问代词
+</>
+疑问副词
+@@@LINK=语法疑问副词
+</>
+疑问句
+@@@LINK=语法疑问句
+</>
+问号
+@@@LINK=语法问号
+</>
+发音
+@@@LINK=语法发音
+</>
+目的句
+@@@LINK=语法目的句
+</>
+宾语
+@@@LINK=语法宾语
+</>
+宾语句
+@@@LINK=语法宾语句
+</>
+直接引语
+@@@LINK=语法直接引语
+</>
+直陈式
+@@@LINK=语法直陈式
+</>
+相互代词
+@@@LINK=语法相互代词
+</>
+关联副词
+@@@LINK=语法关联副词
+</>
+关联连词
+@@@LINK=语法关联连词
+</>
+关联词
+@@@LINK=语法关联词
+</>
+省略句
+@@@LINK=语法省略句
+</>
+省略号
+@@@LINK=语法省略号
+</>
+感知动词结构
+@@@LINK=语法感知动词结构
+</>
+缩略词
+@@@LINK=语法缩略词
+</>
+破格句
+@@@LINK=语法破格句
+</>
+种类的复数
+@@@LINK=语法种类的复数
+</>
+承诺式
+@@@LINK=语法条件式／承诺式
+</>
+结合价
+@@@LINK=语法结合价
+</>
+组合形式
+@@@LINK=语法组合形式
+</>
+结果句
+@@@LINK=语法结果句
+</>
+绝对最高级
+@@@LINK=语法绝对最高级
+</>
+绝对比较级
+@@@LINK=语法绝对比较级
+</>
+缩合句
+@@@LINK=语法缩合句
+</>
+缩小形式
+@@@LINK=语法缩小形式
+</>
+连语
+@@@LINK=语法连语
+</>
+主动
+@@@LINK=语法主动
+</>
+不及物动词
+@@@LINK=语法不及物动词
+</>
+不及物动词的被动
+@@@LINK=语法不及物动词的被动
+</>
+自由关系从句
+@@@LINK=语法自由关系从句
+</>
+代词与介词的融合形式
+@@@LINK=语法代词与介词的融合形式
+</>
+介词与定冠词的融合形式
+@@@LINK=语法介词与定冠词的融合形式
+</>
+补充疑问句
+@@@LINK=语法补充疑问句
+</>
+补足语
+@@@LINK=语法补足语
+</>
+复合动词
+@@@LINK=语法复合动词
+</>
+复合名词
+@@@LINK=语法复合名词
+</>
+复合形容词
+@@@LINK=语法复合形容词
+</>
+复合形容词的比较级变化
+@@@LINK=语法复合形容词的比较级变化
+</>
+复合句
+@@@LINK=语法复合句
+</>
+复合时态
+@@@LINK=语法复合时态
+</>
+复合连词
+@@@LINK=语法复合连词
+</>
+复合词
+@@@LINK=语法复合词
+</>
+复数
+@@@LINK=语法复数
+</>
+复数名词
+@@@LINK=语法复数名词
+</>
+要求式引语
+@@@LINK=语法要求式引语
+</>
+规则动词
+@@@LINK=语法规则动词
+</>
+定语
+@@@LINK=语法定语
+</>
+计量单位
+@@@LINK=语法计量单位
+</>
+引语助动词
+@@@LINK=语法引语助动词
+</>
+引语词
+@@@LINK=语法引语词
+</>
+容认句
+@@@LINK=语法容认句
+</>
+词否定
+@@@LINK=语法词否定
+</>
+词基
+@@@LINK=语法词基
+</>
+词尾
+@@@LINK=语法词尾
+</>
+词干
+@@@LINK=语法词干
+</>
+词形变化
+@@@LINK=语法词形变化
+</>
+词限定
+@@@LINK=语法词限定
+</>
+语序
+@@@LINK=语法语序
+</>
+让步句
+@@@LINK=语法让步句
+</>
+谓语
+@@@LINK=语法谓语
+</>
+谓语1格
+@@@LINK=语法谓语1格
+</>
+谓语4格
+@@@LINK=语法谓语4格
+</>
+谓语内容词
+@@@LINK=语法谓语内容词
+</>
+谓语短语
+@@@LINK=语法谓语短语
+</>
+谓语名词
+@@@LINK=语法谓语名词
+</>
+谓语形容词
+@@@LINK=语法谓语形容词
+</>
+谓语句
+@@@LINK=语法谓语句
+</>
+谓语性2格
+@@@LINK=语法谓语性2格
+</>
+谓语用法
+@@@LINK=语法谓语用法
+</>
+转折句
+@@@LINK=语法转折句
+</>
+构词
+@@@LINK=语法构词
+</>
+过去时
+@@@LINK=语法过去时
+</>
+过去时人称变位
+@@@LINK=语法过去时人称变位
+</>
+过去分词
+@@@LINK=语法过去分词
+</>
+过去分词的用法
+@@@LINK=语法过去分词的用法
+</>
+过去基本形
+@@@LINK=语法过去基本形
+</>
+过去完成时
+@@@LINK=语法过去完成时
+</>
+选择疑问句
+@@@LINK=语法选择疑问句
+</>
+并列复合句
+@@@LINK=语法并列复合句
+</>
+感叹词
+@@@LINK=语法感叹词
+</>
+间接命令句
+@@@LINK=语法间接命令句
+</>
+间接疑问句
+@@@LINK=语法间接疑问句
+</>
+间接宾语
+@@@LINK=语法间接宾语
+</>
+间接引语
+@@@LINK=语法间接引语
+</>
+关系代词
+@@@LINK=语法关系代词
+</>
+关系副词
+@@@LINK=语法关系副词
+</>
+关系从句
+@@@LINK=语法关系从句
+</>
+关系从句（小句）
+@@@LINK=语法关系从句（小句）
+</>
+关切3格
+@@@LINK=语法关切3格
+</>
+限定句
+@@@LINK=语法限定句
+</>
+限定用法的关系从句
+@@@LINK=语法限定用法的关系从句
+</>
+排除句
+@@@LINK=语法排除句
+</>
+集合名词
+@@@LINK=语法集合名词
+</>
+无人称动词
+@@@LINK=语法无人称动词
+</>
+无人称化的句子
+@@@LINK=语法无人称化的句子
+</>
+无人称被动
+@@@LINK=语法无人称被动
+</>
+无人称熟语
+@@@LINK=语法无人称熟语
+</>
+不可分前缀
+@@@LINK=语法不可分前缀
+</>
+不可分动词
+@@@LINK=语法不可分动词
+</>
+非现实比较句
+@@@LINK=语法非现实比较句
+</>
+非现实引语
+@@@LINK=语法非现实引语
+</>
+非限定用法的关系从句
+@@@LINK=语法非限定用法的关系从句
+</>
+音节
+@@@LINK=语法音节
+</>
+首字母缩略词
+@@@LINK=语法首字母缩略词
+</>
+愿望句
+@@@LINK=语法愿望句
+</>
+＠
+@@@LINK=@
+</>

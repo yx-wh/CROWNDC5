@@ -1,0 +1,43 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 18 * * *'      # 每天 UTC 18:00（北京时间 02:00）跑一次
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 安装依赖
+        run: pip install mdict-utils
+
+      - name: 结构校验
+        run: python3 tools/parts.py check --dir parts
+
+      - name: 拼接源文本
+        run: python3 tools/parts.py join --dir parts --out dist/book.txt
+
+      - name: 打包 mdx
+        run: python3 build/build_mdx.py dist/book.txt dist/CROWNDC5.mdx
+
+      - name: 上传构建产物
+        uses: actions/upload-artifact@v4
+        with:
+          name: CROWNDC5
+          path: |
+            dist/CROWNDC5.mdx
+            dist/CROWNDC5.mdd
+            dist/CROWNDJ5.css
+          retention-days: 30
