@@ -3083,9 +3083,9 @@ kleinlaut
 </div>
 </>
 kleinlich
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026566"></a><div class="item_normal" id="id_00026566"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">klein<span class="kg_midasigo_gokosei">=</span>lich</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00202219.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>lɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">großzügig</span></span>小家子气<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">见识<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>狭隘<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+klein=lich［—́lɪç］形（großzügig）小家子气,见识狭隘。
+
 </>
 kleinmachen
 <div class="body_info">
@@ -3203,9 +3203,9 @@ kleinvieh
 @@@LINK=Kleinvieh
 </>
 Kleinvieh
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026581"></a><div class="item_normal" id="id_00026581"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Klein<span class="kg_midasigo_gokosei">=</span>vieh</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>fiː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Großvieh</span></span>小型家畜（羊、山羊、兔子、鸡等）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00026581_Y001"></a><div class="mean_yoreiyaku" id="id_00026581_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Kleinvieh</span> macht auch Mist.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚语</span><span class="kg_senmon_box_par">〗</span></span>哪怕是无聊的东西，也有价值（有用）<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>小型家畜也是肥料的来源<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div></div></div></div>
-</div>
+
+Klein=vieh［—́fiː］∅～[e]s/ （Großvieh）小型家畜（羊、山羊、兔子、鸡等）.―Kleinvieh macht auch Mist.〖谚语〗哪怕是无聊的东西，也有价值（有用）（＜小型家畜也是肥料的来源）.
+
 </>
 kleinwagen
 @@@LINK=Kleinwagen
@@ -3723,9 +3723,9 @@ klippfisch
 @@@LINK=Klippfisch
 </>
 Klippfisch
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00026652"></a><div class="item_normal" id="id_00026652"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Klipp<span class="kg_midasigo_gokosei">=</span>fisch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">klɪ́pfɪʃ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">鱼（特别是<img src="CID7737.svg" class="gj_svg"><span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>敞开式晾晒<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Klipp=fisch［klɪ́pfɪʃ］♂～[e]s/～e鱼（特别是）敞开式晾晒。
+
 </>
 klirren
 <div class="body_info">

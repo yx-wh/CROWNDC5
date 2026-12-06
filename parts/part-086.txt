@@ -2626,9 +2626,9 @@ ss，eszett
 @@@LINK=语法ß（Eszett）
 </>
 s.t.
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045563"></a><div class="item_normal" id="id_00045563"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">s.t.</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛstéː</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">c.t.</span></span>按时<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>拉丁语<span class="mj_em_gothicbold">s</span>ine <span class="mj_em_gothicbold">t</span>empore<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+s.t.［ɛstéː］略（c.t.）按时（＜拉丁语sine tempore）.
+
 </>
 st
 @@@LINK=St
@@ -3493,9 +3493,9 @@ stadtauswarts
 @@@LINK=stadtauswärts
 </>
 stadtauswärts
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045667"></a><div class="item_normal" id="id_00045667"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">stadt<span class="kg_midasigo_gokosei">=</span>aus<span class="kg_wake">･</span>wärts</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃtat<span class="kg_haretuon">|</span><span class="mj_tie">áu</span>svɛr<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">副</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">stadteinwärts</span></span>从市中心到郊区<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+stadt=aus･wärts［ʃtat|áusvɛrts］副（stadteinwärts）从市中心到郊区。
+
 </>
 stadtbahn
 @@@LINK=Stadtbahn
@@ -3556,9 +3556,9 @@ stadteinwarts
 @@@LINK=stadteinwärts
 </>
 stadteinwärts
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045675"></a><div class="item_normal" id="id_00045675"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">stadt<span class="kg_midasigo_gokosei">=</span>ein<span class="kg_wake">･</span>wärts</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃtat<span class="kg_haretuon">|</span><span class="mj_tie">ái</span>nvɛr<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">副</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">stadtauswärts</span></span>（从郊外）到城镇中心<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+stadt=ein･wärts［ʃtat|áinvɛrts］副（stadtauswärts）（从郊外）到城镇中心。
+
 </>
 Stadtepartnerschaft
 @@@LINK=Städtepartnerschaft

@@ -1934,9 +1934,9 @@ Unikum
 </div>
 </>
 unilateral
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051493"></a><div class="item_normal" id="id_00051493"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">uni<span class="kg_wake">･</span>la<span class="kg_wake">･</span>te<span class="kg_wake">･</span>ral</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">unilateráːl</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">bilateral</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">multilateral</span></span>片面的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">片面性的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+uni･la･te･ral［unilateráːl］形（bilateral,multilateral）片面的,片面性的。
+
 </>
 uninteressant
 <div class="body_info">
@@ -3753,9 +3753,9 @@ unterbegriff
 @@@LINK=Unterbegriff
 </>
 Unterbegriff
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051747"></a><div class="item_normal" id="id_00051747"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Un<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>griff</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐbəɡrɪf</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Oberbegriff</span></span>下位概念<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Un･ter=be･griff［ᴜ́ntɐbəɡrɪf］♂～[e]s/～e（Oberbegriff）下位概念。
+
 </>
 unterbekleidung
 @@@LINK=Unterbekleidung
@@ -3771,9 +3771,9 @@ unterbelegen
 </div>
 </>
 unterbelichten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051750"></a><div class="item_normal" id="id_00051750"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>be<span class="kg_wake">･</span>lich<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐbəlɪçt(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box">过分: <span class="mj_dosihenka">unterbelichtet</span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box">zu 不定词: unterzubelichten<span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://unter-" class="link">unter-<span class="kg_logo_shosai">◆</span></a></span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">überbelichten</span></span>（使胶片、照片等）曝光不足<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00051750_Y001"></a><div class="mean_yoreiyaku" id="id_00051750_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">unterbelichtet</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">暴露不足。</span></span></span></div></div></div></div></div></div>
-</div>
+
+un･ter･be･lich･ten［ᴜ́ntɐbəlɪçt(ə)n］〔过分: unterbelichtet;zu 不定词: unterzubelichten;⇀unter-◆;⇨変化 4〕他〔h〕（überbelichten）（使胶片、照片等）曝光不足。―unterbelichtet sein暴露不足。
+
 </>
 unterbelichtung
 @@@LINK=Unterbelichtung
@@ -3795,9 +3795,9 @@ Unterbeschäftigung
 </div>
 </>
 unterbesetzt
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051753"></a><div class="item_normal" id="id_00051753"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>setzt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐbəzɛ<span class="mj_tie">ts</span>t</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">überbesetzt</span></span>未达到定员人数<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+un･ter=be･setzt［ᴜ́ntɐbəzɛtst］形（überbesetzt）未达到定员人数。
+
 </>
 unterbett
 @@@LINK=Unterbett
@@ -4045,9 +4045,9 @@ Unterdrückung
 </div>
 </>
 unterdurchschnittlich
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051792"></a><div class="item_normal" id="id_00051792"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>durch<span class="kg_wake">･</span>schnitt<span class="kg_wake">･</span>lich</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐdᴜrçʃnɪtlɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">überdurchschnittlich</span></span>低于平均水平的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+un･ter=durch･schnitt･lich［ᴜ́ntɐdᴜrçʃnɪtlɪç］形（überdurchschnittlich）低于平均水平的。
+
 </>
 untereinander
 <div class="body_info">
@@ -4089,9 +4089,9 @@ unterernährt
 </div>
 </>
 Unterernährung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051799"></a><div class="item_normal" id="id_00051799"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Un<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>er<span class="kg_wake">･</span>näh<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐ<span class="kg_haretuon">|</span>ɛɐ̆nɛːrᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Überernährung</span></span>营养不良（不足）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Un･ter･er･näh･rung［ᴜ́ntɐ|ɛɐ̆nɛːrᴜŋ］♀～/ （Überernährung）营养不良（不足）.
+
 </>
 unterfahren
 @@@LINK=unterfahren1

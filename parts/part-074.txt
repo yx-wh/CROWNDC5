@@ -1152,9 +1152,9 @@ Revers1
 </div>
 </>
 Revers2
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00039283"></a><div class="item_normal" id="id_00039283"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Re<span class="kg_wake">･</span>vers<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">revɛ́r<span class="mj_em_ita">s</span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…véːɐ̆</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛ́ːɐ̆</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">rəvɛ́ːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">revɛ́rzəs</span></span><span class="kg_hatuon_par">］</span></span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">revéːɐ̆(s)</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛ́ːɐ̆(s)</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">rəvɛ́ːɐ̆(s)</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">revɛ́rzə</span></span><span class="kg_hatuon_par">］</span></span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">revéːɐ̆s</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛ́ːɐ̆s</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">rəvɛ́ːɐ̆s</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Avers</span></span>（硬币或奖章的）背面<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Re･vers2［revɛ́rs,…véːɐ̆,…vɛ́ːɐ̆,rəvɛ́ːɐ̆］♂～es ［revɛ́rzəs］ （～ ［revéːɐ̆(s),…vɛ́ːɐ̆(s),rəvɛ́ːɐ̆(s)］）/～e ［revɛ́rzə］ （～ ［revéːɐ̆s,…vɛ́ːɐ̆s,rəvɛ́ːɐ̆s］）（Avers）（硬币或奖章的）背面。〚法语〛
+
 </>
 Revers3
 <div class="body_info">
@@ -1347,9 +1347,9 @@ Rezept
 </div>
 </>
 rezeptfrei
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00039310"></a><div class="item_normal" id="id_00039310"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">re<span class="kg_wake">･</span>zept<span class="kg_midasigo_gokosei">=</span>frei</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">re<span class="mj_tie">ts</span>ɛ́ptfr<span class="mj_tie">ai</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">rezeptpflichtig</span></span>（药物）处方<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>不需要<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+re･zept=frei［retsɛ́ptfrai］形（rezeptpflichtig）（药物）处方不需要。
+
 </>
 rezeption
 @@@LINK=Rezeption
@@ -1360,9 +1360,9 @@ Rezeption
 </div>
 </>
 rezeptpflichtig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00039312"></a><div class="item_normal" id="id_00039312"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">re<span class="kg_wake">･</span>zept<span class="kg_midasigo_gokosei">=</span>pflich<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">re<span class="mj_tie">ts</span>ɛ́pt<span class="mj_tie">pf</span>lɪçtɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">rezeptfrei</span></span>（药物）处方<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>所需的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+re･zept=pflich･tig［retsɛ́ptpflɪçtɪç］形（rezeptfrei）（药物）处方所需的。
+
 </>
 rezession
 @@@LINK=Rezession

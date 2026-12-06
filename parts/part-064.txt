@@ -1398,9 +1398,9 @@ niederwald
 @@@LINK=Niederwald
 </>
 Niederwald
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034103"></a><div class="item_normal" id="id_00034103"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Nie<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>wald</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">níːdɐval<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>wälder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛldɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hochwald</span></span>灌木林<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Nie･der=wald［níːdɐvalt］♂～[e]s/―wälder ［…vɛldɐ］（Hochwald）灌木林。
+
 </>
 niederwarts
 @@@LINK=niederwärts
@@ -2317,9 +2317,9 @@ Nomenklatura
 </div>
 </>
 nominal
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034227"></a><div class="item_normal" id="id_00034227"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">no<span class="kg_wake">･</span>mi<span class="kg_wake">･</span>nal</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">nomináːl</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">nominell</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">real</span></span>名义上的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">徒有虚名的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034227_Y001"></a><div class="mean_yoreiyaku" id="id_00034227_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Lohnsteigerung</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">名义工资上涨。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">名词类的<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+no･mi･nal［nomináːl］形❶（nominell; real）名义上的,徒有虚名的。―～e Lohnsteigerung名义工资上涨。❷〖话〗名词类的。〚法语〛
+
 </>
 nominaleinkommen
 @@@LINK=Nominaleinkommen
@@ -2365,9 +2365,9 @@ nominativ
 @@@LINK=语法1格
 </>
 nominell
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034233"></a><div class="item_normal" id="id_00034233"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">no<span class="kg_wake">･</span>mi<span class="kg_wake">･</span>nell</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210405.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">nominɛ́l</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">real</span></span>名义上的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">徒有虚名的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034233_Y001"></a><div class="mean_yoreiyaku" id="id_00034233_Y001"><span class="yorei_box"><span class="scope_yorei">Der Verein hat 200 <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Mitglieder.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">该团体的会员，公开称有200名。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">经</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">名义上的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">票面价格的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+no･mi･nell［nominɛ́l］形❶（real）名义上的;徒有虚名的。―Der Verein hat 200 ～e Mitglieder.该团体的会员，公开称有200名。❷〖经〗名义上的,票面价格的。
+
 </>
 nominieren
 <div class="body_info">
@@ -2402,9 +2402,9 @@ nonkonformismus
 @@@LINK=Nonkonformismus
 </>
 Nonkonformismus
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034238"></a><div class="item_normal" id="id_00034238"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Non<span class="kg_midasigo_gokosei">=</span>kon<span class="kg_wake">･</span>for<span class="kg_wake">･</span>mis<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">nɔnkɔnfɔrmɪ́smᴜs</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">noːn…</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Konformismus</span></span>（在政治、宗教等方面的）非从众（非协作）主义<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>英语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Non=kon･for･mis･mus［nɔnkɔnfɔrmɪ́smᴜs,noːn…］♂～/ （Konformismus）（在政治、宗教等方面的）非从众（非协作）主义。〚英语〛
+
 </>
 nonkonformist
 @@@LINK=Nonkonformist
@@ -2442,9 +2442,9 @@ nonnenkloster
 @@@LINK=Nonnenkloster
 </>
 Nonnenkloster
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034243"></a><div class="item_normal" id="id_00034243"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Non<span class="kg_wake">･</span>nen<span class="kg_midasigo_gokosei">=</span>klos<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">nɔ́nənkloːstɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>klöster</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…kløːstɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Mönchskloster</span></span>女子修道院<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">尼僧院<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Non･nen=klos･ter［nɔ́nənkloːstɐ］∅～s/―klöster ［…kløːstɐ］（Mönchskloster）女子修道院,尼僧院。
+
 </>
 non-paper
 @@@LINK=Non-Paper

@@ -3373,9 +3373,9 @@ Gefühllosigkeit
 </div>
 </>
 Gefühlsmensch
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017566"></a><div class="item_normal" id="id_00017566"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ge<span class="kg_wake">･</span>fühls<span class="kg_midasigo_gokosei">=</span>mensch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>mɛnʃ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Verstandesmensch</span></span>有情感的人类<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Ge･fühls=mensch［——́mɛnʃ］♂～en/～en（Verstandesmensch）有情感的人类。
+
 </>
 gefühlsmäßig
 <div class="body_info">
@@ -3854,9 +3854,9 @@ gegenstuck
 @@@LINK=Gegenstück
 </>
 gegenständlich
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017628"></a><div class="item_normal" id="id_00017628"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>gen<span class="kg_wake">･</span>ständ<span class="kg_midasigo_gokosei">=</span>lich</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201582.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡéːɡ(ə)nʃtɛntlɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">begrifflich</span></span>具象的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">切合事物实际情况的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">对象的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00017628_Y001"></a><div class="mean_yoreiyaku" id="id_00017628_Y001"><span class="yorei_box"><span class="scope_yorei">abstrakte und <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Kunst</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">抽象艺术与具象艺术。</span></span></span></div></div></div></div></div></div>
-</div>
+
+ge･gen･ständ=lich［ɡéːɡ(ə)nʃtɛntlɪç］形（begrifflich）具象的,切合事物实际情况的;对象的。―abstrakte und ～e Kunst抽象艺术与具象艺术。
+
 </>
 Gegenstück
 <div class="body_info">

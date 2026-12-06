@@ -488,9 +488,9 @@ Optronik
 </div>
 </>
 opulent
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035057"></a><div class="item_normal" id="id_00035057"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">opu<span class="kg_wake">･</span>lent</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">opulɛ́nt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span><span class="hikakuhenka_box"><span class="kg_hikakuhenka_par">〔</span><span class="hikakuhenka_sub_box"><span class="mj_hikakuhenka"><span class="kg_kiteigobu">―</span>est</span></span><span class="kg_hikakuhenka_par">〕</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">frugal</span></span>（餐食或饮品）豪华（高品质）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">üppig</span></span>）丰富的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">奢侈的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">花了钱的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+opu･lent［opulɛ́nt］形〔―est〕❶（frugal）（餐食或饮品）豪华（高品质）.❷（üppig）丰富的;奢侈的,花了钱的。
+
 </>
 opus
 @@@LINK=Opus
@@ -1617,9 +1617,9 @@ ortsgesprach
 @@@LINK=Ortsgespräch
 </>
 Ortsgespräch
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035202"></a><div class="item_normal" id="id_00035202"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Orts<span class="kg_midasigo_gokosei">=</span>ge<span class="kg_wake">･</span>spräch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɔ́r<span class="mj_tie">ts</span>ɡəʃprɛːç</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Ferngespräch</span></span>市内通话<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Orts=ge･spräch［ɔ́rtsɡəʃprɛːç］∅～[e]s/～e（Ferngespräch）市内通话。
+
 </>
 ortsgruppe
 @@@LINK=Ortsgruppe
@@ -1679,9 +1679,9 @@ ortsverkehr
 @@@LINK=Ortsverkehr
 </>
 Ortsverkehr
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035211"></a><div class="item_normal" id="id_00035211"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Orts<span class="kg_midasigo_gokosei">=</span>ver<span class="kg_wake">･</span>kehr</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>fɛɐ̆keːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">市内（城镇・村庄）交通<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">市内邮件<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Fernverkehr</span></span>市内通话<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+Orts=ver･kehr［—́fɛɐ̆keːɐ̆］♂～s/ ❶市内（城镇・村庄）交通。❷(a)市内邮件。(b)（Fernverkehr）市内通话。
+
 </>
 Ortsveränderung
 <div class="body_info">
@@ -3770,9 +3770,9 @@ paperback
 @@@LINK=Paperback
 </>
 Paperback
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035477"></a><div class="item_normal" id="id_00035477"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pa<span class="kg_wake">･</span>per<span class="kg_midasigo_gokosei">=</span>back</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1840.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">péːpɐbɛk</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">péɪpəbæk</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hardcover</span></span>平装书<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>英语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Pa･per=back［péːpɐbɛk,péɪpəbæk］∅～s/～s（Hardcover）平装书。〚英语〛
+
 </>
 papi
 @@@LINK=Papi

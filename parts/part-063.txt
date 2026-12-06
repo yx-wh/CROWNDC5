@@ -29,9 +29,9 @@ nadelwald
 @@@LINK=Nadelwald
 </>
 Nadelwald
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033359"></a><div class="item_normal" id="id_00033359"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>del<span class="kg_midasigo_gokosei">=</span>wald</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>val<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>wälder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛldɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Laubwald</span></span>针叶树林<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Na･del=wald［—́—valt］♂～[e]s/―wälder ［…vɛldɐ］（Laubwald）针叶树林。
+
 </>
 Nadelöhr
 <div class="body_info">
@@ -94,9 +94,9 @@ Nagellack
 </div>
 </>
 nageln
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033367"></a><div class="item_normal" id="id_00033367"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">na<span class="kg_wake">･</span>geln</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">náːɡ(ə)ln</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka11" class="link">変化 11</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> an<span class="kg_slash_sep">/</span>auf <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>到<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）钉<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>住<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>钉（铆钉<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>）猛击<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033367_Y001"></a><div class="mean_yoreiyaku" id="id_00033367_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">genagelte</span> Schuhe</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">钉鞋。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">用钉子钉合组装（箱子、椅子<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>等）<span class="kg_yakugo_period">.</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">nageln</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（发动机）发生爆震<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+na･geln［náːɡ(ə)ln］〔⇨変化 11〕他〔h〕❶｟et4 an/auf et4｠（啥4到啥4）钉）住。❷｟et4｠（啥4钉（铆钉）猛击。―genagelte Schuhe钉鞋。❸用钉子钉合组装（箱子、椅子等）.nageln自〔h〕（发动机）发生爆震。
+
 </>
 nagelneu
 <div class="body_info">
@@ -115,9 +115,9 @@ nagelprobe
 @@@LINK=Nagelprobe
 </>
 Nagelprobe
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033370"></a><div class="item_normal" id="id_00033370"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>gel<span class="kg_midasigo_gokosei">=</span>pro<span class="kg_wake">･</span>be</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>proːbə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>用下面的成语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><div class="yoreiyaku_box"><a name="00033370_Y001"></a><div class="mean_yoreiyaku" id="id_00033370_Y001"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span> machen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>（碰杯之后，将杯子置于左手拇指指甲上<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（倾斜向上）表明已将最后一滴也喝光了</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>彻底地（周密地）调查（检查）。</span></span></span></span></div></div></div></div></div></div>
-</div>
+
+Na･gel=pro･be［—́—proːbə］♀｟用下面的成语｠die ～ machenⅰ)（碰杯之后，将杯子置于左手拇指指甲上）（倾斜向上）表明已将最后一滴也喝光了;ⅱ)彻底地（周密地）调查（检查）。
+
 </>
 nagelschere
 @@@LINK=Nagelschere
@@ -144,9 +144,9 @@ Nagelzange
 </div>
 </>
 nagen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033374"></a><div class="item_normal" id="id_00033374"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>na<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050263.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">náː<span class="mj_em_ita">ɡ</span>(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">gnaw</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）<span class="mj_em_gothicbold">啃</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033374_Y001"></a><div class="mean_yoreiyaku" id="id_00033374_Y001"><span class="yorei_box"><span class="scope_yorei">Die Maus <span class="mj_em_ita">nagt</span> am Holz.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">老鼠啃木头。</span></span></span></div><a name="00033374_Y002"></a><div class="mean_yoreiyaku" id="id_00033374_Y002"><span class="yorei_box"><span class="scope_yorei">an der Unterlippe <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（陷入沉思<span class="kg_slash_sep">/</span>困惑不已）咬着下唇。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）侵蚀<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033374_Y003"></a><div class="mean_yoreiyaku" id="id_00033374_Y003"><span class="yorei_box"><span class="scope_yorei">Die Meeresbrandung <span class="mj_em_ita">nagt</span> am Deich.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">涌来的波浪侵蚀着堤坝。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span> 被）侵蚀<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">吃<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033374_Y004"></a><div class="mean_yoreiyaku" id="id_00033374_Y004"><span class="yorei_box"><span class="scope_yorei">Sorge <span class="mj_em_ita">nagt</span> an ihm.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">担忧折磨着他。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00033374_Y005"></a><div class="mean_yoreiyaku" id="id_00033374_Y005"><span class="yorei_box"><span class="scope_yorei">das <span class="mj_em_ita">nagende</span> Gewissen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">良心的谴责<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">nagen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> von <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>从<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>咬下来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033374_Y006"></a><div class="mean_yoreiyaku" id="id_00033374_Y006"><span class="yorei_box"><span class="scope_yorei">das Fleisch vom Knochen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">啃下粘在骨头上的肉。</span></span></span></div><a name="00033374_Y007"></a><div class="mean_yoreiyaku" id="id_00033374_Y007"><span class="yorei_box"><span class="scope_yorei">nichts zu <span class="kg_midasisoto">～</span> und zu beißen haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>没有什么可吃的东西。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（用牙）啃开（洞穴等）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
-</div>
+
+*na･gen［náːɡ(ə)n］（英gnaw）自〔h〕❶｟an et3｠（啥3）啃.―Die Maus nagt am Holz.老鼠啃木头。an der Unterlippe ～（陷入沉思/困惑不已）咬着下唇。❷(a)｟an et3｠（啥3）侵蚀。―Die Meeresbrandung nagt am Deich.涌来的波浪侵蚀着堤坝。(b)｟an j3/et3｠（人3/啥3 被）侵蚀,吃.―Sorge nagt an ihm.担忧折磨着他。―das nagende Gewissen良心的谴责）。nagen他〔h〕❶｟et4 von et3｠（啥3从啥4咬下来。―das Fleisch vom Knochen ～啃下粘在骨头上的肉。nichts zu ～ und zu beißen haben｟口语｠没有什么可吃的东西。❷（用牙）啃开（洞穴等）.
+
 </>
 nager
 @@@LINK=Nager
@@ -504,9 +504,9 @@ nahverkehr
 @@@LINK=Nahverkehr
 </>
 Nahverkehr
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033441"></a><div class="item_normal" id="id_00033441"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Nah<span class="kg_midasigo_gokosei">=</span>ver<span class="kg_wake">･</span>kehr</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">náːfɛɐ̆keːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Fernverkehr</span></span>近距离交通（运输）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Nah=ver･kehr［náːfɛɐ̆keːɐ̆］♂～[e]s/ （Fernverkehr）近距离交通（运输）.
+
 </>
 nahverkehrszug
 @@@LINK=Nahverkehrszug
@@ -1349,9 +1349,9 @@ Nationalität
 </div>
 </>
 Nationalitätenstaat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033557"></a><div class="item_normal" id="id_00033557"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>na<span class="kg_wake">･</span>li<span class="kg_wake">･</span>tä<span class="kg_wake">･</span>ten<span class="kg_midasigo_gokosei">=</span>staat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">na<span class="mj_tie">ts</span>ĭonalitɛ́ːt(ə)nʃtaːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Mehrvölkerstaat</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Nationalstaat</span></span>多民族国家<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Na･ti･o･na･li･tä･ten=staat［natsĭonalitɛ́ːt(ə)nʃtaːt］♂～[e]s/～en（Mehrvölkerstaat; Nationalstaat）多民族国家。
+
 </>
 nationalliteratur
 @@@LINK=Nationalliteratur
@@ -1416,9 +1416,9 @@ nationalstaat
 @@@LINK=Nationalstaat
 </>
 Nationalstaat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033566"></a><div class="item_normal" id="id_00033566"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>o<span class="kg_wake">･</span>nal<span class="kg_midasigo_gokosei">=</span>staat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>ʃtaːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Nationalitätenstaat</span></span>单一民族国家<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Na･ti･o･nal=staat［———́ʃtaːt］♂～[e]s/～en（Nationalitätenstaat）单一民族国家。
+
 </>
 nationaltheater
 @@@LINK=Nationaltheater
@@ -1533,9 +1533,9 @@ naturalisation
 @@@LINK=Naturalisation
 </>
 Naturalisation
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033580"></a><div class="item_normal" id="id_00033580"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>tu<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sa<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">naturaliza<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Denaturalisation</span></span>归化<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">国籍授予<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">生</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">归化<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Na･tu･ra･li･sa･ti･on［naturalizatsĭóːn］♀～/～en❶（Denaturalisation）归化,国籍授予。❷〖生〗归化。〚法语〛
+
 </>
 naturalisieren
 <div class="body_info">
@@ -1644,9 +1644,9 @@ naturfaser
 @@@LINK=Naturfaser
 </>
 Naturfaser
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033595"></a><div class="item_normal" id="id_00033595"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Na<span class="kg_wake">･</span>tur<span class="kg_midasigo_gokosei">=</span>fa<span class="kg_wake">･</span>ser</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>faːzɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Chemiefaser</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">Kunstfaser</span></span>天然纤维<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Na･tur=fa･ser［——́faːzɐ］♀～/～n（Chemiefaser,Kunstfaser）天然纤维。
+
 </>
 naturforscher
 @@@LINK=Naturforscher
@@ -2380,9 +2380,9 @@ nebeneingang
 @@@LINK=Nebeneingang
 </>
 Nebeneingang
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033694"></a><div class="item_normal" id="id_00033694"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ne<span class="kg_wake">･</span>ben<span class="kg_midasigo_gokosei">=</span>ein<span class="kg_wake">･</span>gang</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">néːb(ə)n<span class="kg_haretuon">|</span><span class="mj_tie">ai</span>nɡaŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>eingänge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…ɡɛŋə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Haupteingang</span></span>侧入口<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通用口<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Ne･ben=ein･gang［néːb(ə)n|ainɡaŋ］♂～[e]s/―eingänge ［…ɡɛŋə］（Haupteingang）侧入口,通用口。
+
 </>
 nebeneinkunfte
 @@@LINK=Nebeneinkünfte
@@ -2402,9 +2402,9 @@ nebenfach
 @@@LINK=Nebenfach
 </>
 Nebenfach
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033696"></a><div class="item_normal" id="id_00033696"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ne<span class="kg_wake">･</span>ben<span class="kg_midasigo_gokosei">=</span>fach</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fax</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>fächer</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…fɛçɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hauptfach</span></span>（大学的）辅修专业<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Ne･ben=fach［—́—fax］∅～[e]s/―fächer ［…fɛçɐ］（Hauptfach）（大学的）辅修专业。
+
 </>
 nebenfluss
 @@@LINK=Nebenfluss
@@ -2601,9 +2601,9 @@ nebenstraße
 @@@LINK=Nebenstraße
 </>
 Nebenstraße
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033721"></a><div class="item_normal" id="id_00033721"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ne<span class="kg_wake">･</span>ben<span class="kg_midasigo_gokosei">=</span>stra<span class="kg_wake">･</span>ße</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>ʃtraːsə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hauptstraße</span></span>（从大路分出来的）背街<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">旁道<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Ne･ben=stra･ße［—́—ʃtraːsə］♀～/～n（Hauptstraße）（从大路分出来的）背街,旁道。
+
 </>
 nebensächlich
 <div class="body_info">
@@ -2919,9 +2919,9 @@ neigungsehe
 @@@LINK=Neigungsehe
 </>
 Neigungsehe
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033762"></a><div class="item_normal" id="id_00033762"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Nei<span class="kg_wake">･</span>gungs<span class="kg_midasigo_gokosei">=</span>ehe</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">n<span class="mj_tie">ái</span>ɡᴜŋs<span class="kg_haretuon">|</span>eːə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vernunftehe</span></span>以爱情为基础的婚姻生活<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Nei･gungs=ehe［náiɡᴜŋs|eːə］♀～/～n（Vernunftehe）以爱情为基础的婚姻生活。
+
 </>
 neigungswinkel
 @@@LINK=Neigungswinkel
@@ -2932,9 +2932,9 @@ Neigungswinkel
 </div>
 </>
 Nein
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033765"></a><div class="item_normal" id="id_00033765"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Nein</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">n<span class="mj_tie">ai</span>n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[s]</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[s]</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Ja</span></span>“不”的答复<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">拒绝的话语（答复<span class="kg_slash_sep">/</span>态度）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033765_Y001"></a><div class="mean_yoreiyaku" id="id_00033765_Y001"><span class="yorei_box"><span class="scope_yorei">das Ja und das <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">赞成与反对，对与错。</span></span></span></div><a name="00033765_Y002"></a><div class="mean_yoreiyaku" id="id_00033765_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> sagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">拒绝。</span></span></span></div><a name="00033765_Y003"></a><div class="mean_yoreiyaku" id="id_00033765_Y003"><span class="yorei_box"><span class="scope_yorei">mit Ja oder <span class="kg_midasisoto">～</span> antworten <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">stimmen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">回答是肯定还是否定（进行赞成或反对的投票）。</span></span></span></div><a name="00033765_Y004"></a><div class="mean_yoreiyaku" id="id_00033765_Y004"><span class="yorei_box"><span class="scope_yorei">nicht Ja und nicht <span class="kg_midasisoto">～</span> sagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不明确表明立场（意见）。</span></span></span></div><a name="00033765_Y005"></a><div class="mean_yoreiyaku" id="id_00033765_Y005"><span class="yorei_box"><span class="scope_yorei">bei <span class="mj_em_ita">seinem</span> <span class="kg_midasisoto">～</span> bleiben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">持续拒绝。</span></span></span></div><a name="00033765_Y006"></a><div class="mean_yoreiyaku" id="id_00033765_Y006"><span class="yorei_box"><span class="scope_yorei">Ein <span class="kg_midasisoto">～</span> zur rechten Zeit erspart viel Widerwärtigkeit.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚</span><span class="kg_senmon_box_par">〗</span></span>该说“不”的时候就先说“不”，这样事后就不会惹上麻烦。</span></span></span></div></div></div></div></div></div>
-</div>
+
+Nein［nain］∅～[s]/～[s]（Ja）“不”的答复,拒绝的话语（答复/态度）.―das Ja und das ～赞成与反对，对与错。～ sagen拒绝。mit Ja oder ～ antworten （stimmen）回答是肯定还是否定（进行赞成或反对的投票）。nicht Ja und nicht ～ sagen不明确表明立场（意见）。bei seinem ～ bleiben持续拒绝。Ein ～ zur rechten Zeit erspart viel Widerwärtigkeit.〖谚〗该说“不”的时候就先说“不”，这样事后就不会惹上麻烦。
+
 </>
 nein
 <div class="body_info">

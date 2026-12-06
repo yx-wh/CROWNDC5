@@ -2093,9 +2093,9 @@ polytheismus
 @@@LINK=Polytheismus
 </>
 Polytheismus
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036808"></a><div class="item_normal" id="id_00036808"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Po<span class="kg_wake">･</span>ly<span class="kg_wake">･</span>the<span class="kg_wake">･</span>is<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">polyteɪ́smᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Monotheismus</span></span>多神论<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">多神教<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Po･ly･the･is･mus［polyteɪ́smᴜs］♂～/ （Monotheismus）多神论,多神教。
+
 </>
 Polyäthylen
 <div class="body_info">
@@ -3184,9 +3184,9 @@ pos．
 @@@LINK=Pos.
 </>
 potent
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036947"></a><div class="item_normal" id="id_00036947"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">po<span class="kg_wake">･</span>tent</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210592.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">potɛ́nt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span><span class="hikakuhenka_box"><span class="kg_hikakuhenka_par">〔</span><span class="hikakuhenka_sub_box"><span class="mj_hikakuhenka"><span class="kg_kiteigobu">―</span>est</span></span><span class="kg_hikakuhenka_par">〕</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">impotent</span></span>（男性）具有生殖（性交）能力<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">拥有财力（势力）的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">有力的<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+po･tent［potɛ́nt］形〔―est〕❶（impotent）（男性）具有生殖（性交）能力。❷拥有财力（势力）的,有力的。〚拉丁语〛
+
 </>
 potentat
 @@@LINK=Potentat

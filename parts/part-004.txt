@@ -594,9 +594,9 @@ arbeitseinkommen
 @@@LINK=Arbeitseinkommen
 </>
 Arbeitseinkommen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002507"></a><div class="item_normal" id="id_00002507"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ar<span class="kg_wake">･</span>beits<span class="kg_midasigo_gokosei">=</span>ein<span class="kg_wake">･</span>kom<span class="kg_wake">･</span>men</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span><span class="kg_haretuon">|</span><span class="mj_tie">ai</span>nkɔmən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Besitzeinkommen</span></span>劳动所得<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Ar･beits=ein･kom･men［—́—|ainkɔmən］∅～s/～（Besitzeinkommen）劳动所得。
+
 </>
 arbeitseinstellung
 @@@LINK=Arbeitseinstellung
@@ -634,9 +634,9 @@ Arbeitsfeld
 </div>
 </>
 arbeitsfähig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002511"></a><div class="item_normal" id="id_00002511"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ar<span class="kg_wake">･</span>beits<span class="kg_midasigo_gokosei">=</span>fä<span class="kg_wake">･</span>hig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fɛːɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">arbeitsunfähig</span></span>具有劳动能力的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">能胜任工作<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ar･beits=fä･hig［—́—fɛːɪç］形（arbeitsunfähig）具有劳动能力的,能胜任工作。
+
 </>
 arbeitsgang
 @@@LINK=Arbeitsgang
@@ -804,9 +804,9 @@ Arbeitsrecht
 </div>
 </>
 arbeitsscheu
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002534"></a><div class="item_normal" id="id_00002534"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ar<span class="kg_wake">･</span>beits<span class="kg_midasigo_gokosei">=</span>scheu</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>ʃ<span class="mj_tie">ɔy</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无副词用法<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">arbeitswillig</span></span>讨厌工作（劳动）的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ar･beits=scheu［—́—ʃɔy］形｟无副词用法｠（arbeitswillig）讨厌工作（劳动）的。
+
 </>
 arbeitsschutz
 @@@LINK=Arbeitsschutz
@@ -876,9 +876,9 @@ Arbeitsunfall
 </div>
 </>
 arbeitsunfähig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002542"></a><div class="item_normal" id="id_00002542"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ar<span class="kg_wake">･</span>beits<span class="kg_midasigo_gokosei">=</span>un<span class="kg_wake">･</span>fä<span class="kg_wake">･</span>hig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">árb<span class="mj_tie">ai</span><span class="mj_tie">ts</span><span class="kg_haretuon">|</span>ᴜnfɛːɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">arbeitsfähig</span></span>（因疾病等原因）无法劳动的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ar･beits=un･fä･hig［árbaits|ᴜnfɛːɪç］形（arbeitsfähig）（因疾病等原因）无法劳动的。
+
 </>
 Arbeitsverhaltnis
 @@@LINK=Arbeitsverhältnis
@@ -908,9 +908,9 @@ Arbeitsvertrag
 </div>
 </>
 arbeitswillig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002547"></a><div class="item_normal" id="id_00002547"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ar<span class="kg_wake">･</span>beits<span class="kg_midasigo_gokosei">=</span>wil<span class="kg_wake">･</span>lig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>vɪlɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">arbeitsscheu</span></span>有劳动意愿的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ar･beits=wil･lig［—́—vɪlɪç］形（arbeitsscheu）有劳动意愿的。
+
 </>
 arbeitswoche
 @@@LINK=Arbeitswoche
@@ -2615,9 +2615,9 @@ asymmetrie
 @@@LINK=Asymmetrie
 </>
 Asymmetrie
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002790"></a><div class="item_normal" id="id_00002790"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Asym<span class="kg_wake">･</span>me<span class="kg_wake">･</span>trie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">azʏmetríː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…tríːən</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Symmetrie</span></span>左右不对称<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">不均衡<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Asym･me･trie［azʏmetríː］♀～/～n ［…tríːən］（Symmetrie）左右不对称;不均衡。
+
 </>
 asymmetrisch
 <div class="body_info">
@@ -3281,9 +3281,9 @@ At-Zeichen
 </div>
 </>
 atzen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002884"></a><div class="item_normal" id="id_00002884"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">at<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">á<span class="mj_tie">ts</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">füttern<span class="hnum_box"><span class="mj_hnum">1</span></span></span></span>）</span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">狩</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>给［雏鸟］喂食<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>给予<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>）给食物<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+at･zen［áts(ə)n］〔⇨変化 9〕他〔h〕（füttern1）❶｟et4｠〖狩〗（啥4给［雏鸟］喂食）给予。❷｟j4｠｟口语｠（人4）给食物。
+
 </>
 atzen
 @@@LINK=ätzen
@@ -3458,9 +3458,9 @@ aufbekommen
 @@@LINK=aufbekommen2
 </>
 aufbekommen1
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002915"></a><div class="item_normal" id="id_00002915"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">be<span class="kg_wake">･</span>kom<span class="kg_wake">･</span>men<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fbəkɔmən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka88" class="link">変化 88</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zubekommen<span class="hnum_box"><span class="mj_hnum">1</span></span></span></span>（终于）把门、罐头等打开<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（被）布置（作业）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">吃完<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="yakugo_box"><span class="mean_yakugo">（帽子之类的）好不容易才戴上<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+aufbe･kom･men*1［áufbəkɔmən］〔⇨変化 88〕他〔h〕｟口语｠❶（zubekommen1）（终于）把门、罐头等打开。❷（被）布置（作业）.❸吃完。❹（帽子之类的）好不容易才戴上。
+
 </>
 aufbekommen2
 <div class="body_info">
@@ -3496,9 +3496,9 @@ aufbieten
 </div>
 </>
 aufbinden
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002922"></a><div class="item_normal" id="id_00002922"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">bin<span class="kg_wake">･</span>den<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fbɪn<span class="mj_em_ita">d</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka30" class="link">変化 30</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zubinden</span></span>解开（已结合之物）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">解开<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（把植物的藤蔓等）绑在支柱等上面<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（把头发等）盘起来<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">捆绑<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>auf <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）绑住，以免掉下来<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（把书）装订<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>递归地<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> ～<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>扛着<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）让…深信不疑<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+aufbin･den*［áufbɪnd(ə)n］〔⇨変化 30〕他〔h〕❶（zubinden）解开（已结合之物）,解开。❷(a)（把植物的藤蔓等）绑在支柱等上面。(b)（把头发等）盘起来,捆绑。(c)｟auf et4｠（啥4上）绑住，以免掉下来。❸（把书）装订。❹｟递归地｠sich3 et4 ～｟口语｠扛着啥4.❺｟j3 et4｠｟口语｠（人3把啥4）让…深信不疑。
+
 </>
 aufblahen
 @@@LINK=aufblähen
@@ -3509,9 +3509,9 @@ aufblasen
 </div>
 </>
 aufbleiben
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002925"></a><div class="item_normal" id="id_00002925"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">blei<span class="kg_wake">･</span>ben<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fbl<span class="mj_tie">ai</span><span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka33" class="link">変化 33</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zubleiben</span></span>（窗户等）处于打开状态<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（不上床）醒着<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+aufblei･ben*［áufblaib(ə)n］〔⇨変化 33〕自〔s〕｟口语｠❶（zubleiben）（窗户等）处于打开状态。❷（不上床）醒着。
+
 </>
 aufblicken
 <div class="body_info">
@@ -3612,9 +3612,9 @@ aufdrangen
 @@@LINK=aufdrängen
 </>
 aufdrehen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002941"></a><div class="item_normal" id="id_00002941"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">dre<span class="kg_wake">･</span>hen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fdreːən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zudrehen</span></span>转动（插销等）来打开<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00002941_Y001"></a><div class="mean_yoreiyaku" id="id_00002941_Y001"><span class="yorei_box"><span class="scope_yorei">die Heizung <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（拧一下阀门）打开暖气。</span></span></span></div><a name="00002941_Y002"></a><div class="mean_yoreiyaku" id="id_00002941_Y002"><span class="yorei_box"><span class="scope_yorei">das Radio <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>调大收音机的音量。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（把螺丝）松开<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（把头发）卷到卷发筒上<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（把胡须）向上捻<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">aufdrehen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（乘交通工具时）提速<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">加快节奏<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">奋起<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">海</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">逆着风（潮流）前进<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">变得格外开朗<span class="kg_yakugo_period">。</span></span></span><span class="sansho_kakobunsi_box"><span class="kg_sansho_kakobunsi_box">⇨</span><span class="scope_sansho"><a href="bword://aufgedreht" class="link">aufgedreht<span class="kg_sansho_period">.</span></a></span></span></div></div></div></div></div>
-</div>
+
+aufdre･hen［áufdreːən］他〔h〕❶（zudrehen）转动（插销等）来打开。―die Heizung ～（拧一下阀门）打开暖气。das Radio ～｟口语｠调大收音机的音量。❷（把螺丝）松开。❸（把头发）卷到卷发筒上;（把胡须）向上捻。aufdrehen自〔h〕❶｟口语｠（乘交通工具时）提速;加快节奏,奋起。❷〖海〗逆着风（潮流）前进。❸｟口语｠变得格外开朗。⇨aufgedreht.
+
 </>
 aufdringlich
 <div class="body_info">
@@ -3651,9 +3651,9 @@ aufdrängen
 </div>
 </>
 aufdrücken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002946"></a><div class="item_normal" id="id_00002946"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">drü<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fdrʏk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zudrücken</span></span>（把门等）推开<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（在室内）按按钮打开玄关门<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（把肿胀<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>的东西之类的）压扁<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（把帽子等）硬往头上套<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（给印章等）盖章<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00002946_Y001"></a><div class="mean_yoreiyaku" id="id_00002946_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> einen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>亲<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>没有宾语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">用力写<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+aufdrü･cken［áufdrʏk(ə)n］他〔h〕❶(a)（zudrücken）（把门等）推开;（在室内）按按钮打开玄关门。(b)（把肿胀的东西之类的）压扁。❷(a)｟口语｠（把帽子等）硬往头上套。(b)（给印章等）盖章。―j3 einen ～｟口语｠亲人3。❸｟没有宾语｠用力写。
+
 </>
 aufeinander
 <div class="body_info">

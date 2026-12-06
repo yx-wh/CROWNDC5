@@ -103,9 +103,9 @@ preisabschlag
 @@@LINK=Preisabschlag
 </>
 Preisabschlag
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037078"></a><div class="item_normal" id="id_00037078"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Preis<span class="kg_midasigo_gokosei">=</span>ab<span class="kg_wake">･</span>schlag</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pr<span class="mj_tie">ái</span>s<span class="kg_haretuon">|</span>apʃlaː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>abschläge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…ʃlɛːɡə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Preisaufschlag</span></span>降价<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Preis=ab･schlag［práis|apʃlaːk］♂～[e]s/―abschläge ［…ʃlɛːɡə］（Preisaufschlag）降价。
+
 </>
 preisangabe
 @@@LINK=Preisangabe
@@ -1278,9 +1278,9 @@ privatim
 </div>
 </>
 privatisieren
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037226"></a><div class="item_normal" id="id_00037226"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">pri<span class="kg_wake">･</span>va<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>sie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210615.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">privatizíːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">verstaatlichen</span></span>将（国有企业等）私有化<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">privatisieren</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（不从事固定职业，靠利息和养老金）以私人身份生活<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+pri･va･ti･sie･ren［privatizíːrən］〔⇨変化 12〕他〔h〕（verstaatlichen）将（国有企业等）私有化。privatisieren自〔h〕（不从事固定职业，靠利息和养老金）以私人身份生活。
+
 </>
 privatisierung
 @@@LINK=Privatisierung
@@ -2173,9 +2173,9 @@ proletariat
 @@@LINK=Proletariat
 </>
 Proletariat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037342"></a><div class="item_normal" id="id_00037342"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pro<span class="kg_wake">･</span>le<span class="kg_wake">･</span>ta<span class="kg_wake">･</span>ri<span class="kg_wake">･</span>at</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">proletarĭáːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>复数，罕见<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Bourgeoisie</span></span>（在马克思主义学说中）无产阶级<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">无产阶级<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">史</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">古罗马最低等的公民阶层<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Pro･le･ta･ri･at［proletarĭáːt］∅～[e]s/～e｟复数，罕见｠❶（Bourgeoisie）（在马克思主义学说中）无产阶级,无产阶级。❷〖史〗古罗马最低等的公民阶层。〚法语〛
+
 </>
 proletarier
 @@@LINK=Proletarier
@@ -3514,9 +3514,9 @@ Präsenz
 </div>
 </>
 Präsenzbibliothek
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037049"></a><div class="item_normal" id="id_00037049"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Prä<span class="kg_wake">･</span>senz<span class="kg_midasigo_gokosei">=</span>bi<span class="kg_wake">･</span>blio<span class="kg_wake">･</span>thek</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">prɛzɛ́n<span class="mj_tie">ts</span>biblioteːk</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Ausleihbibliothek</span></span>（不对外借出）仅限馆内阅览的图书馆<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Prä･senz=bi･blio･thek［prɛzɛ́ntsbiblioteːk］♀～/～en（Ausleihbibliothek）（不对外借出）仅限馆内阅览的图书馆。
+
 </>
 Präsenzdienst
 <div class="body_info">

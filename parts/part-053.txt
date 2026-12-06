@@ -773,9 +773,9 @@ kunstfaser
 @@@LINK=Kunstfaser
 </>
 Kunstfaser
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028372"></a><div class="item_normal" id="id_00028372"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Kunst<span class="kg_midasigo_gokosei">=</span>fa<span class="kg_wake">･</span>ser</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>faːzɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Naturfaser</span></span>化学（合成）纤维<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Kunst=fa･ser［—́faːzɐ］♀～/～n（Naturfaser）化学（合成）纤维。
+
 </>
 kunstfehler
 @@@LINK=Kunstfehler
@@ -1918,9 +1918,9 @@ kurzgetreten
 </div>
 </>
 kurzhaarig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028532"></a><div class="item_normal" id="id_00028532"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">kurz<span class="kg_midasigo_gokosei">=</span>haa<span class="kg_wake">･</span>rig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kᴜ́r<span class="mj_tie">ts</span>haːrɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无副词用法<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">langhaarig</span></span>（狗等）毛发短的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">把头发剪短了<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+kurz=haa･rig［kᴜ́rtshaːrɪç］形｟无副词用法｠（langhaarig）（狗等）毛发短的;把头发剪短了。
+
 </>
 kurzhalten
 <div class="body_info">
@@ -2070,9 +2070,9 @@ Kurzweil
 </div>
 </>
 kurzweilig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028553"></a><div class="item_normal" id="id_00028553"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">kurz<span class="kg_wake">･</span>wei<span class="kg_wake">･</span>lig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kᴜ́r<span class="mj_tie">ts</span>v<span class="mj_tie">ai</span>lɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">langweilig</span></span>能打发无聊时光<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">不会让人感到无聊<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+kurz･wei･lig［kᴜ́rtsvailɪç］形（langweilig）能打发无聊时光,不会让人感到无聊。
+
 </>
 kurzwelle
 @@@LINK=Kurzwelle
@@ -2514,9 +2514,9 @@ kältebeständig
 </div>
 </>
 Kälteferien
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025318"></a><div class="item_normal" id="id_00025318"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Käl<span class="kg_wake">･</span>te<span class="kg_midasigo_gokosei">=</span>fe<span class="kg_wake">･</span>ri<span class="kg_wake">･</span>en</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>feːrĭən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">复</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hitzeferien</span></span>因燃料不足等原因导致的寒冷天气致使学校临时停课<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Käl･te=fe･ri･en［—́—feːrĭən］复（Hitzeferien）因燃料不足等原因导致的寒冷天气致使学校临时停课。
+
 </>
 Kältegrad
 <div class="body_info">
@@ -2544,9 +2544,9 @@ Kältetod
 </div>
 </>
 Kältewelle
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025324"></a><div class="item_normal" id="id_00025324"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Käl<span class="kg_wake">･</span>te<span class="kg_midasigo_gokosei">=</span>wel<span class="kg_wake">･</span>le</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>vɛlə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hitzewelle</span></span>寒潮<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Käl･te=wel･le［—́—vɛlə］♀～/～n（Hitzewelle）寒潮。
+
 </>
 käme
 <div class="body_info">
@@ -3419,9 +3419,9 @@ Küste
 </div>
 </>
 Küstenfischerei
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00028575"></a><div class="item_normal" id="id_00028575"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Küs<span class="kg_wake">･</span>ten<span class="kg_midasigo_gokosei">=</span>fi<span class="kg_wake">･</span>sche<span class="kg_wake">･</span>rei</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kʏ́st(ə)nfɪʃər<span class="mj_tie">ai</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hochseefischerei</span></span>沿岸渔业<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Küs･ten=fi･sche･rei［kʏ́st(ə)nfɪʃərai］♀～/ （Hochseefischerei）沿岸渔业。
+
 </>
 Küstengebiet
 <div class="body_info">

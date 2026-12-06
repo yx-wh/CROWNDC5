@@ -2128,9 +2128,9 @@ patriarchat
 @@@LINK=Patriarchat
 </>
 Patriarchat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035773"></a><div class="item_normal" id="id_00035773"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pa<span class="kg_wake">･</span>tri<span class="kg_wake">･</span>ar<span class="kg_wake">･</span>chat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">patriarçáːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_hinsi g-m">♂</span>也）</span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天主教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">总大主教职<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">希腊正教</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">宗主教职位<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Matriarchat</span></span>父权（家长制）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Pa･tri･ar･chat［patriarçáːt］∅～[e]s/～e❶（♂也）(a)〖天主教〗总大主教职。(b)〖希腊正教〗宗主教职位。❷（Matriarchat）父权（家长制）.
+
 </>
 patrick
 @@@LINK=Patrick
@@ -3741,17 +3741,17 @@ person
 @@@LINK=语法人称
 </>
 Persona grata
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035985"></a><div class="item_normal" id="id_00035985"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Per<span class="kg_wake">･</span>so<span class="kg_wake">･</span>na gra<span class="kg_wake">･</span>ta</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pɛrzóːna ɡráːta</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span> <span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Persona ingrata</span></span>受欢迎之人<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">令人满意的人物<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">对驻在国而言受欢迎的外交官<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Per･so･na gra･ta［pɛrzóːna ɡráːta］♀～ ～/ （Persona ingrata）受欢迎之人,令人满意的人物;对驻在国而言受欢迎的外交官。〚拉丁语〛
+
 </>
 personagrata
 @@@LINK=Persona grata
 </>
 Persona ingrata
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035986"></a><div class="item_normal" id="id_00035986"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Per<span class="kg_wake">･</span>so<span class="kg_wake">･</span>na in<span class="kg_wake">･</span>gra<span class="kg_wake">･</span>ta</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pɛrzóːna ɪnɡráːta</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span> <span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Persona grata</span></span>不受欢迎的人物<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">不受欢迎的人物<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">遭驻在国回避的外交官<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Per･so･na in･gra･ta［pɛrzóːna ɪnɡráːta］♀～ ～/ （Persona grata）不受欢迎的人物,不受欢迎的人物;遭驻在国回避的外交官。〚拉丁语〛
+
 </>
 personaingrata
 @@@LINK=Persona ingrata
@@ -3907,9 +3907,9 @@ personenaufzug
 @@@LINK=Personenaufzug
 </>
 Personenaufzug
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00036006"></a><div class="item_normal" id="id_00036006"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Per<span class="kg_wake">･</span>so<span class="kg_wake">･</span>nen<span class="kg_midasigo_gokosei">=</span>auf<span class="kg_wake">･</span>zug</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pɛrzóːnən<span class="kg_haretuon">|</span><span class="mj_tie">au</span>f<span class="mj_tie">ts</span>uː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>aufzüge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…<span class="mj_tie">ts</span>yːɡə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Lastenaufzug</span></span>乘用电梯<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Per･so･nen=auf･zug［pɛrzóːnən|auftsuːk］♂～[e]s/―aufzüge ［…tsyːɡə］（Lastenaufzug）乘用电梯。
+
 </>
 Personenbeforderung
 @@@LINK=Personenbeförderung

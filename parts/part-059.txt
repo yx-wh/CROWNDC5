@@ -425,9 +425,9 @@ mehrbändig
 </div>
 </>
 mehrdeutig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031325"></a><div class="item_normal" id="id_00031325"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">mehr<span class="kg_midasigo_gokosei">=</span>deu<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210240.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>d<span class="mj_tie">ɔy</span>tɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">eindeutig</span></span>多义的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">可以有种种解释<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">暧昧<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+mehr=deu･tig［—́dɔytɪç］形（eindeutig）多义的;可以有种种解释,暧昧的。
+
 </>
 mehrdimensional
 <div class="body_info">
@@ -511,9 +511,9 @@ mehrheitsprinzip
 @@@LINK=Mehrheitsprinzip
 </>
 Mehrheitsprinzip
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031338"></a><div class="item_normal" id="id_00031338"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mehr<span class="kg_wake">･</span>heits<span class="kg_midasigo_gokosei">=</span>prin<span class="kg_wake">･</span>zip</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>prɪn<span class="mj_tie">ts</span>iːp</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">政</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Einstimmigkeitsprinzip</span></span>多数决原则<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Mehr･heits=prin･zip［—́—prɪntsiːp］∅～s/ 〖政〗（Einstimmigkeitsprinzip）多数决原则。
+
 </>
 mehrheitswahl
 @@@LINK=Mehrheitswahl
@@ -605,9 +605,9 @@ mehrwegflasche
 @@@LINK=Mehrwegflasche
 </>
 Mehrwegflasche
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031352"></a><div class="item_normal" id="id_00031352"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mehr<span class="kg_wake">･</span>weg<span class="kg_midasigo_gokosei">=</span>fla<span class="kg_wake">･</span>sche</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">méːɐ̆veːkflaʃə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Einwegflasche</span></span>可反复回收再利用的瓶子<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">回收瓶<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Mehr･weg=fla･sche［méːɐ̆veːkflaʃə］♀～/～n（Einwegflasche）可反复回收再利用的瓶子,回收瓶。
+
 </>
 mehrwert
 @@@LINK=Mehrwert
@@ -1600,9 +1600,9 @@ meniskus
 @@@LINK=Meniskus
 </>
 Meniskus
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031479"></a><div class="item_normal" id="id_00031479"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Me<span class="kg_wake">･</span>nis<span class="kg_wake">･</span>kus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">menɪ́skᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Menisken</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…k(ə)n</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（膝盖<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（关节等的）半月板<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">理</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">凹凸透镜<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">Meniscus（毛细管内的液体形成凹面或凸面）<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>希腊语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">月牙形的东西<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Me･nis･kus［menɪ́skᴜs］♂～/Menisken ［…k(ə)n］❶〖医〗（膝盖）（关节等的）半月板。❷〖理〗凹凸透镜;Meniscus（毛细管内的液体形成凹面或凸面）.〚希腊语月牙形的东西〛
+
 </>
 mennige
 @@@LINK=Mennige

@@ -1003,9 +1003,9 @@ zurückschieben
 </div>
 </>
 zurückschlagen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059841"></a><div class="item_normal" id="id_00059841"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>rück<img src="bunri.png" alt="|" class="ico_bunri">schla<span class="kg_wake">･</span>gen<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212249.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>urʏ́kʃlaː<span class="mj_em_ita">ɡ</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka136" class="link">変化 136</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">回击<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">报复<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（击退敌人的攻击）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（把球等）击（踢）回<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（把覆盖物等）撕掉<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">弹开<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（把门、窗帘等）打开<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059841_Y001"></a><div class="mean_yoreiyaku" id="id_00059841_Y001"><span class="yorei_box"><span class="scope_yorei">den Kragen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">将襟<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>翻折过来。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">zurückschlagen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s<span class="kg_sihai_comma">,</span></span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（摆）摆回<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（波浪）破碎后又退回<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">回击<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>auf <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>对…产生（不利的）影响<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+zu･rückschla･gen*［tsurʏ́kʃlaːɡ(ə)n］〔⇨変化 136〕他〔h〕❶回击;报复;（击退敌人的攻击）.❷（把球等）击（踢）回。❸（把覆盖物等）撕掉,弹开;（把门、窗帘等）打开。―den Kragen ～将襟）翻折过来。zurückschlagen自〔s,h〕❶〔s〕（摆）摆回;（波浪）破碎后又退回。❷〔h〕回击。❸〔h〕｟auf et4｠（啥4对…产生（不利的）影响。
+
 </>
 zurückschnellen
 <div class="body_info">
@@ -2333,9 +2333,9 @@ zuschicken
 </div>
 </>
 zuschieben
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060066"></a><div class="item_normal" id="id_00060066"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">schie<span class="kg_wake">･</span>ben<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212282.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːʃiː<span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka132" class="link">変化 132</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufschieben</span></span>（推拉门等）推着关上<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>）推着把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>递过去<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">强加<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">蹭<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00060066_Y001"></a><div class="mean_yoreiyaku" id="id_00060066_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> die Schuld <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Verantwortung</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把罪责（责任）强加给<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div></div></div></div></div></div>
-</div>
+
+zuschie･ben*［tsúːʃiːb(ə)n］〔⇨変化 132〕他〔h〕❶（aufschieben）（推拉门等）推着关上。❷｟j3 et4｠（向人3）推着把啥4递过去;强加,蹭。―j3 die Schuld （Verantwortung） ～把罪责（责任）强加给人3。
+
 </>
 zuschiessen
 @@@LINK=zuschießen
@@ -2390,9 +2390,9 @@ zuschmieren
 </div>
 </>
 zuschnallen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060075"></a><div class="item_normal" id="id_00060075"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">schnal<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːʃnalən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufschnallen</span></span>用搭扣扣紧<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zuschnal･len［tsúːʃnalən］他〔h〕（aufschnallen）用搭扣扣紧。
+
 </>
 zuschnappen
 <div class="body_info">
@@ -2421,9 +2421,9 @@ zuschnuren
 @@@LINK=zuschnüren
 </>
 zuschnüren
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060080"></a><div class="item_normal" id="id_00060080"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">schnü<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212285.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːʃnyːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufschnüren</span></span>用绳子捆起来<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zuschnü･ren［tsúːʃnyːrən］他〔h〕（aufschnüren）用绳子捆起来。
+
 </>
 zuschrauben
 <div class="body_info">
@@ -2927,9 +2927,9 @@ zuungunsten
 </div>
 </>
 zuunterst
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060158"></a><div class="item_normal" id="id_00060158"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_midasigo_gokosei">=</span>un<span class="kg_wake">･</span>terst</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>u<span class="kg_haretuon">|</span>ᴜ́ntɐst</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">副</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zuoberst</span></span>在最下面<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zu=un･terst［tsu|ᴜ́ntɐst］副（zuoberst）在最下面。
+
 </>
 zuverlassig
 @@@LINK=zuverlässig
@@ -3108,9 +3108,9 @@ zuwenig
 </div>
 </>
 zuwerfen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060188"></a><div class="item_normal" id="id_00060188"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">wer<span class="kg_wake">･</span>fen<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːvɛrf(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka202" class="link">変化 202</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufwerfen</span></span>（把门等）“砰”地关上<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（在<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［洞穴之类］里）把土扔进去埋上<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>向<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）投掷递过去<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zuwer･fen*［tsúːvɛrf(ə)n］〔⇨変化 202〕他〔h〕❶（aufwerfen）（把门等）“砰”地关上。❷｟et4｠（在啥4［洞穴之类］里）把土扔进去埋上。❸｟j3 et4｠（人3向啥4）投掷递过去。
+
 </>
 zuwider
 <div class="body_info">
@@ -3604,9 +3604,9 @@ Zweckverband
 </div>
 </>
 zweckwidrig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060260"></a><div class="item_normal" id="id_00060260"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zweck<span class="kg_midasigo_gokosei">=</span>wid<span class="kg_wake">･</span>rig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>viːdrɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zweckmäßig</span></span>不符合目的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">没用<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zweck=wid･rig［—́viːdrɪç］形（zweckmäßig）不符合目的;没用。
+
 </>
 Zwei
 <div class="body_info">
@@ -4083,9 +4083,9 @@ zweihäusig
 </div>
 </>
 zweihöckerig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00060322"></a><div class="item_normal" id="id_00060322"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zwei<span class="kg_midasigo_gokosei">=</span>hö<span class="kg_wake">･</span>cke<span class="kg_wake">･</span>rig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>hœkərɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zwei<span class="kg_midasigo_gokosei">=</span>höck<span class="kg_wake">･</span>rig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>hœkrɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">einhöck［e］rig</span></span>（骆驼等）双峰的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+zwei=hö･cke･rig［—́hœkərɪç］,zwei=höck･rig［—́hœkrɪç］形（einhöck［e］rig）（骆驼等）双峰的。
+
 </>
 zweijahrig
 @@@LINK=zweijährig

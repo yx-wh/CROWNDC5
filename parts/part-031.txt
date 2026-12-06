@@ -1908,9 +1908,9 @@ fußtritt
 @@@LINK=Fußtritt
 </>
 Fußtritt
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00016945"></a><div class="item_normal" id="id_00016945"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Fuß<span class="kg_midasigo_gokosei">=</span>tritt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>trɪt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">用脚踢<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>这件事<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（脚踢<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（搞成那样的）冷漠（侮辱性）对待<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00016945_Y001"></a><div class="mean_yoreiyaku" id="id_00016945_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> einen <span class="kg_midasisoto">～</span> versetzen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">geben</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用脚踢<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">步伐<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">脚步<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Fuß=tritt［—́trɪt］♂～[e]s/～e❶用脚踢）这件事;（脚踢（搞成那样的）冷漠（侮辱性）对待。―j3 einen ～ versetzen （geben）用脚踢人3。❷｟雅｠步伐,脚步。
+
 </>
 fußvolk
 @@@LINK=Fußvolk
@@ -2173,9 +2173,9 @@ föchte
 </div>
 </>
 Föderalismus
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015931"></a><div class="item_normal" id="id_00015931"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Fö<span class="kg_wake">･</span>de<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>lis<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">føderalɪ́smᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Zentralismus</span></span>联邦主义<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">联邦制<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+Fö･de･ra･lis･mus［føderalɪ́smᴜs］♂～/ （Zentralismus）联邦主义;联邦制。〚法语〛
+
 </>
 Föderalist
 <div class="body_info">

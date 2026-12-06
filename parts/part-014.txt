@@ -653,9 +653,9 @@ bursche
 @@@LINK=Bursche
 </>
 Bursche
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008268"></a><div class="item_normal" id="id_00008268"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Bur<span class="kg_wake">･</span>sche</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020306.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bᴜ́rʃə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">boy</span><span class="kg_eigo_sep">,</span><span class="mj_eigo">guy</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Bürschchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Bürschlein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">年轻人</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">青年<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">少年<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（带着亲昵或轻蔑的意味）那家伙<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00008268_Y001"></a><div class="mean_yoreiyaku" id="id_00008268_Y001"><span class="yorei_box"><span class="scope_yorei">ein toller <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">übler</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">鲁莽的年轻人（坏家伙）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Fuchs</span></span>学生组合正式会员<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（酒店等的）男服务员<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">史</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">随从<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+*Bur･sche［bᴜ́rʃə］♂～n/～n（英boy,guy;小Bürschchen,Bürschlein）❶年轻人,青年;少年;（带着亲昵或轻蔑的意味）那家伙。―ein toller （übler） ～鲁莽的年轻人（坏家伙）。❷（Fuchs）学生组合正式会员。❸（酒店等的）男服务员。❹〖史〗随从。
+
 </>
 burschenschaft
 @@@LINK=Burschenschaft
@@ -1753,9 +1753,9 @@ Bühnenwirkung
 </div>
 </>
 Bündchen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008156"></a><div class="item_normal" id="id_00008156"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bünd<span class="kg_midasigo_gokosei">=</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bʏ́ntçən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Bund<sup>1</sup><span class="kg_sansho_gogi">❺</span><span class="kg_ryakugozenkei_par">）</span></span>翻边（袖子<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（口部或领口的）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Bünd=chen［bʏ́ntçən］∅～s/～（＜Bund1❺）翻边（袖子）（口部或领口的）.
+
 </>
 Bünde
 <div class="body_info">
@@ -3385,9 +3385,9 @@ chemiefaser
 @@@LINK=Chemiefaser
 </>
 Chemiefaser
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008509"></a><div class="item_normal" id="id_00008509"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Che<span class="kg_wake">･</span>mie<span class="kg_midasigo_gokosei">=</span>fa<span class="kg_wake">･</span>ser</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>faːzɐ</span>（奥地利: <span class="mj_hatuon">ke…</span>）</span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Naturfaser</span></span>化学纤维<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">合成纤维<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Che･mie=fa･ser［——́faːzɐ（奥地利: ke…）］♀～/～n（Naturfaser）化学纤维,合成纤维。
+
 </>
 chemieingenieur
 @@@LINK=Chemieingenieur

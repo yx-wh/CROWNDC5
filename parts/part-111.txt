@@ -147,9 +147,9 @@ Zivi
 </div>
 </>
 Zivil
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059160"></a><div class="item_normal" id="id_00059160"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Zi<span class="kg_wake">･</span>vil</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ivíːl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Uniform</span></span>便服<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">平服<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059160_Y001"></a><div class="mean_yoreiyaku" id="id_00059160_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> tragen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">穿着便服。</span></span></span></div><a name="00059160_Y002"></a><div class="mean_yoreiyaku" id="id_00059160_Y002"><span class="yorei_box"><span class="scope_yorei">ein Kriminalbeamter in <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">便装刑警。</span></span></span></div></div></div></div></div></div>
-</div>
+
+Zi･vil［tsivíːl］∅～s/ （Uniform）便服,平服。―～ tragen穿着便服。ein Kriminalbeamter in ～便装刑警。
+
 </>
 zivil
 <div class="body_info">
@@ -1118,9 +1118,9 @@ Zubilligung
 </div>
 </>
 zubinden
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059291"></a><div class="item_normal" id="id_00059291"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">bin<span class="kg_wake">･</span>den<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːbɪn<span class="mj_em_ita">d</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka30" class="link">変化 30</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufbinden</span></span>（用绳子等）捆绑<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">卷起来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059291_Y001"></a><div class="mean_yoreiyaku" id="id_00059291_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> die Schuhe <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（自己）系自己的鞋带。</span></span></span></div><a name="00059291_Y002"></a><div class="mean_yoreiyaku" id="id_00059291_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> die Augen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>蒙上眼睛。</span></span></span></div></div></div></div></div></div>
-</div>
+
+zubin･den*［tsúːbɪnd(ə)n］〔⇨変化 30〕他〔h〕（aufbinden）（用绳子等）捆绑,卷起来。―j3 （sich3） die Schuhe ～人3（自己）系自己的鞋带。j3 die Augen ～给人3蒙上眼睛。
+
 </>
 zubleiben
 <div class="body_info">
@@ -1587,9 +1587,9 @@ zudrucken
 @@@LINK=zudrücken
 </>
 zudrücken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059357"></a><div class="item_normal" id="id_00059357"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">drü<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212220.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːdrʏk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufdrücken</span></span>（将门、盖子等）按压关闭<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059357_Y001"></a><div class="mean_yoreiyaku" id="id_00059357_Y001"><span class="yorei_box"><span class="scope_yorei">dem Toten die Augen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给死者闭上眼睛。</span></span></span></div><a name="00059357_Y002"></a><div class="mean_yoreiyaku" id="id_00059357_Y002"><span class="yorei_box"><span class="scope_yorei">bei <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> ein Auge <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">beide Augen</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）睁一只眼闭一只眼。</span></span></span></div><a name="00059357_Y003"></a><div class="mean_yoreiyaku" id="id_00059357_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> die Kehle <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">勒住<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的脖子。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">zudrücken</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">紧紧握住<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+zudrü･cken［tsúːdrʏk(ə)n］他〔h〕（aufdrücken）（将门、盖子等）按压关闭。―dem Toten die Augen ～给死者闭上眼睛。bei j3 （et3） ein Auge （beide Augen） ～对人3（啥3）睁一只眼闭一只眼。j3 die Kehle ～勒住人3的脖子。zudrücken自〔h〕紧紧握住。
+
 </>
 zueignen
 <div class="body_info">
@@ -2923,9 +2923,9 @@ zukehren
 </div>
 </>
 zuklappen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059558"></a><div class="item_normal" id="id_00059558"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<img src="bunri.png" alt="|" class="ico_bunri">klap<span class="kg_wake">･</span>pen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːklap(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">aufklappen</span></span>（把盖子、书等）啪的一声关上<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">zuklappen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（门、盖子等）啪嗒（干脆利落地）关上<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+zuklap･pen［tsúːklap(ə)n］他〔h〕（aufklappen）（把盖子、书等）啪的一声关上。zuklappen自〔s〕（门、盖子等）啪嗒（干脆利落地）关上。
+
 </>
 zukleben
 <div class="body_info">
@@ -3639,9 +3639,9 @@ zunähen
 </div>
 </>
 zuoberst
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059669"></a><div class="item_normal" id="id_00059669"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_midasigo_gokosei">=</span>oberst</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212238.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>u<span class="kg_haretuon">|</span>óːbɐst</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">副</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zuunterst</span></span>在最上面<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">处于最高位的是<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059669_Y001"></a><div class="mean_yoreiyaku" id="id_00059669_Y001"><span class="yorei_box"><span class="scope_yorei">das Unterste <span class="kg_midasisoto">～</span> kehren</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">搞得乱七八糟（翻个底朝天）。</span></span></span></div></div></div></div></div></div>
-</div>
+
+zu=oberst［tsu|óːbɐst］副（zuunterst）在最上面;处于最高位的是。―das Unterste ～ kehren搞得乱七八糟（翻个底朝天）。
+
 </>
 zuordnen
 <div class="body_info">

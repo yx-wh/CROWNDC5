@@ -738,9 +738,9 @@ Emigration
 </div>
 </>
 emigrieren
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012577"></a><div class="item_normal" id="id_00012577"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>emi<span class="kg_wake">･</span>grie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0688.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">emiɡríːrən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">亡命</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">immigrieren</span></span>; <span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">auswandern</span></span>移居国外<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012577_Y001"></a><div class="mean_yoreiyaku" id="id_00012577_Y001"><span class="yorei_box"><span class="scope_yorei">nach England <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">in die USA</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">流亡到英国（美国）。</span></span></span></div></div></div></div></div></div>
-</div>
+
+*emi･grie･ren［emiɡríːrən］〔⇨変化 12〕自〔s〕亡命;（immigrieren; auswandern）移居国外。―nach England （in die USA） ～流亡到英国（美国）。
+
 </>
 emil
 @@@LINK=Emil
@@ -1599,9 +1599,9 @@ endogamie
 @@@LINK=Endogamie
 </>
 Endogamie
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012695"></a><div class="item_normal" id="id_00012695"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">En<span class="kg_wake">･</span>do<span class="kg_wake">･</span>ga<span class="kg_wake">･</span>mie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛndoɡamíː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…míːən</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Exogamie</span></span>族内（同族）通婚<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+En･do･ga･mie［ɛndoɡamíː］♀～/～n ［…míːən］（Exogamie）族内（同族）通婚。
+
 </>
 endogen
 <div class="body_info">
@@ -2065,9 +2065,9 @@ enklave
 @@@LINK=Enklave
 </>
 Enklave
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012754"></a><div class="item_normal" id="id_00012754"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">En<span class="kg_wake">･</span>kla<span class="kg_wake">･</span>ve</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛnkláːvə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Exklave</span></span>（位于本国境内的他国）飞地<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
+
+En･kla･ve［ɛnkláːvə］♀～/～n（Exklave）（位于本国境内的他国）飞地。〚法语〛
+
 </>
 en masse
 <div class="body_info">
@@ -3454,17 +3454,17 @@ entließe
 </div>
 </>
 entloben
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012980"></a><div class="item_normal" id="id_00012980"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ent<span class="kg_wake">･</span>lo<span class="kg_wake">･</span>ben</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛntlóː<span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo"><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span> verloben</span></span>解除婚约<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ent･lo･ben［ɛntlóːb(ə)n］反身〔h〕｟sich4｠（sich4 verloben）解除婚约。
+
 </>
 entlobung
 @@@LINK=Entlobung
 </>
 Entlobung
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012981"></a><div class="item_normal" id="id_00012981"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ent<span class="kg_wake">･</span>lo<span class="kg_wake">･</span>bung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛntlóːbᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Verlobung</span></span>婚约解除（废弃）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Ent･lo･bung［ɛntlóːbᴜŋ］♀～/～en（Verlobung）婚约解除（废弃）.
+
 </>
 entlocken
 <div class="body_info">
@@ -4137,9 +4137,9 @@ entschlüpfen
 </div>
 </>
 entschlüsseln
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013085"></a><div class="item_normal" id="id_00013085"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ent<span class="kg_wake">･</span>schlüs<span class="kg_wake">･</span>seln</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201261.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɛntʃlʏ́s(ə)ln</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka11" class="link">変化 11</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">verschlüsseln</span></span>（破译密码等）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（谜<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>之类）解开<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+ent･schlüs･seln［ɛntʃlʏ́s(ə)ln］〔⇨変化 11〕他〔h〕（verschlüsseln）（破译密码等）;（谜之类）解开。
+
 </>
 entschuldbar
 <div class="body_info">

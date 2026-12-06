@@ -417,9 +417,9 @@ hinfahrt
 @@@LINK=Hinfahrt
 </>
 Hinfahrt
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022530"></a><div class="item_normal" id="id_00022530"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_midasigo_gokosei">=</span>fahrt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́nfaːrt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Herfahrt</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">Rückfahrt</span></span>（乘交通工具）到那边去<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（乘交通工具的）去<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">去程<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin=fahrt［hɪ́nfaːrt］♀～/～en（Herfahrt,Rückfahrt）（乘交通工具）到那边去;（乘交通工具的）去,去程。
+
 </>
 hinfallen
 <div class="body_info">
@@ -783,9 +783,9 @@ hinreise
 @@@LINK=Hinreise
 </>
 Hinreise
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022593"></a><div class="item_normal" id="id_00022593"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́nr<span class="mj_tie">ai</span>zə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Rückreise</span></span>（去程的）旅程<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">去程<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin=rei･se［hɪ́nraizə］♀～/～n（Rückreise）（去程的）旅程,去程。
+
 </>
 hinreisen
 <div class="body_info">
@@ -1056,9 +1056,9 @@ hinterbein
 @@@LINK=Hinterbein
 </>
 Hinterbein
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022636"></a><div class="item_normal" id="id_00022636"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>bein</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>b<span class="mj_tie">ai</span>n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderbein</span></span>（四足动物的）后腿<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00022636_Y001"></a><div class="mean_yoreiyaku" id="id_00022636_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span> auf die <span class="mj_em_ita">Hinterbeine</span> stellen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">setzen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>用后腿站立</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>反抗</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅲ<span class="kg_yoyaku_kubun_par">)</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>奋斗。</span></span></span></span></div></div></div></div></div></div>
-</div>
+
+Hin･ter=bein［—́—bain］∅～[e]s/～e（Vorderbein）（四足动物的）后腿。―sich4 auf die Hinterbeine stellen （setzen）ⅰ)用后腿站立;ⅱ)｟口语｠反抗;ⅲ)｟口语｠奋斗。
+
 </>
 hinterbliebene
 @@@LINK=Hinterbliebene
@@ -1171,9 +1171,9 @@ hinterfuß
 @@@LINK=Hinterfuß
 </>
 Hinterfuß
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022652"></a><div class="item_normal" id="id_00022652"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>fuß</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fuːs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>füße</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…fyːsə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderfuß</span></span>（四足动物的）后腿<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter=fuß［—́—fuːs］♂～es/―füße ［…fyːsə］（Vorderfuß）（四足动物的）后腿。
+
 </>
 hintergangen
 <div class="body_info">
@@ -1265,9 +1265,9 @@ hintergrundig
 @@@LINK=hintergründig
 </>
 hintergründig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022666"></a><div class="item_normal" id="id_00022666"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hin<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>grün<span class="kg_wake">･</span>dig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́ntɐɡrʏndɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">vordergründig</span></span>看似有隐情<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">意味深长的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+hin･ter･grün･dig［hɪ́ntɐɡrʏndɪç］形（vordergründig）看似有隐情,意味深长的。
+
 </>
 hinterhalt
 @@@LINK=Hinterhalt
@@ -1500,25 +1500,25 @@ hinterrad
 @@@LINK=Hinterrad
 </>
 Hinterrad
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022699"></a><div class="item_normal" id="id_00022699"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>rad</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́ntɐraː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>räder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…rɛːdɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderrad</span></span>（汽车等的）后轮<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter=rad［hɪ́ntɐraːt］∅～[e]s/―räder ［…rɛːdɐ］（Vorderrad）（汽车等的）后轮。
+
 </>
 hinterradantrieb
 @@@LINK=Hinterradantrieb
 </>
 Hinterradantrieb
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022700"></a><div class="item_normal" id="id_00022700"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>rad<span class="kg_midasigo_gokosei">=</span>an<span class="kg_wake">･</span>trieb</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́ntɐraːt<span class="kg_haretuon">|</span>antriː<span class="mj_em_ita">p</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderradantrieb</span></span>（汽车等的）后轮驱动<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter･rad=an･trieb［hɪ́ntɐraːt|antriːp］♂～[e]s/ （Vorderradantrieb）（汽车等的）后轮驱动。
+
 </>
 hinterreifen
 @@@LINK=Hinterreifen
 </>
 Hinterreifen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022701"></a><div class="item_normal" id="id_00022701"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́ntɐr<span class="mj_tie">ai</span>f(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderreifen</span></span>（汽车的）后轮轮胎<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter=rei･fen［hɪ́ntɐraif(ə)n］♂～s/～（Vorderreifen）（汽车的）后轮轮胎。
+
 </>
 hinterrucks
 @@@LINK=hinterrücks
@@ -1537,9 +1537,9 @@ hinterseite
 @@@LINK=Hinterseite
 </>
 Hinterseite
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022704"></a><div class="item_normal" id="id_00022704"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>sei<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɪ́ntɐz<span class="mj_tie">ai</span>tə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vorderseite</span></span>（建筑物、橱柜、画作等的）背面<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">背面<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">臀部<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter=sei･te［hɪ́ntɐzaitə］♀～/～n❶（Vorderseite）（建筑物、橱柜、画作等的）背面,背面。❷｟口语｠臀部。
+
 </>
 hintersinn
 @@@LINK=Hintersinn
@@ -1553,9 +1553,9 @@ hintersitz
 @@@LINK=Hintersitz
 </>
 Hintersitz
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022706"></a><div class="item_normal" id="id_00022706"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hin<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>sitz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>zɪ<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Vordersitz</span></span>（汽车等的）后排座位<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hin･ter=sitz［—́—zɪts］♂～es/～e（Vordersitz）（汽车等的）后排座位。
+
 </>
 hintersteven
 @@@LINK=Hintersteven
@@ -2605,9 +2605,9 @@ hitzeferien
 @@@LINK=Hitzeferien
 </>
 Hitzeferien
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022851"></a><div class="item_normal" id="id_00022851"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hit<span class="kg_wake">･</span>ze<span class="kg_midasigo_gokosei">=</span>fe<span class="kg_wake">･</span>ri<span class="kg_wake">･</span>en</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>feːrĭən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">复</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Kälteferien</span></span>（学校等的）酷暑假期<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hit･ze=fe･ri･en［—́—feːrĭən］复（Kälteferien）（学校等的）酷暑假期。
+
 </>
 hitzefrei
 <div class="body_info">
@@ -3029,9 +3029,9 @@ hochformat
 @@@LINK=Hochformat
 </>
 Hochformat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022911"></a><div class="item_normal" id="id_00022911"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hoch<span class="kg_midasigo_gokosei">=</span>for<span class="kg_wake">･</span>mat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>fɔrmaːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Querformat</span></span>（绘画、照片等的）竖长尺寸<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hoch=for･mat［—́fɔrmaːt］∅～[e]s/～e（Querformat）（绘画、照片等的）竖长尺寸。
+
 </>
 hochfrequent
 <div class="body_info">
@@ -3058,9 +3058,9 @@ hochgarage
 @@@LINK=Hochgarage
 </>
 Hochgarage
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022915"></a><div class="item_normal" id="id_00022915"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hoch<span class="kg_midasigo_gokosei">=</span>ga<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>ge</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1184.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ɡaraːʒə</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Tiefgarage</span></span>立体停车场<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hoch=ga･ra･ge［—́ɡaraːʒə］♀～/～n（Tiefgarage）立体停车场。
+
 </>
 hochgebildet
 <div class="body_info">
@@ -3815,9 +3815,9 @@ hochwald
 @@@LINK=Hochwald
 </>
 Hochwald
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023033"></a><div class="item_normal" id="id_00023033"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hoch<span class="kg_midasigo_gokosei">=</span>wald</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hóːxval<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>wälder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…vɛldɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Niederwald</span></span>（树龄80年以上的）乔木<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（高木）林<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Hoch=wald［hóːxvalt］♂～[e]s/―wälder ［…vɛldɐ］（Niederwald）（树龄80年以上的）乔木（高木）林。
+
 </>
 hochwasser
 @@@LINK=Hochwasser

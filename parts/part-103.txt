@@ -468,9 +468,9 @@ vogelperspektive
 @@@LINK=Vogelperspektive
 </>
 Vogelperspektive
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054867"></a><div class="item_normal" id="id_00054867"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vo<span class="kg_wake">･</span>gel<span class="kg_midasigo_gokosei">=</span>per<span class="kg_wake">･</span>spek<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>ve</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fóːɡ(ə)lpɛrspɛktiːvə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Froschperspektive</span></span>鸟瞰<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054867_Y001"></a><div class="mean_yoreiyaku" id="id_00054867_Y001"><span class="yorei_box"><span class="scope_yorei">aus der <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">从上空。</span></span></span></div></div></div></div></div></div>
-</div>
+
+Vo･gel=per･spek･ti･ve［fóːɡ(ə)lpɛrspɛktiːvə］♀～/～n（Froschperspektive）鸟瞰.―aus der ～从上空。
+
 </>
 vogelschau
 @@@LINK=Vogelschau
@@ -1280,9 +1280,9 @@ vollbad
 @@@LINK=Vollbad
 </>
 Vollbad
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054973"></a><div class="item_normal" id="id_00054973"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Voll<span class="kg_midasigo_gokosei">=</span>bad</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>baː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>bäder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…bɛːdɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Sitzbad</span></span>全身浴<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Voll=bad［—́baːt］∅～[e]s/―bäder ［…bɛːdɐ］（Sitzbad）全身浴。
+
 </>
 vollbart
 @@@LINK=Vollbart
@@ -1634,9 +1634,9 @@ vollpension
 @@@LINK=Vollpension
 </>
 Vollpension
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055021"></a><div class="item_normal" id="id_00055021"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Voll<span class="kg_midasigo_gokosei">=</span>pen<span class="kg_wake">･</span>si<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2643.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>pãzĭoːn</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>paŋ…</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>pɛn…</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…sĭoːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Halbpension</span></span>3. 含餐住宿<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055021_Y001"></a><div class="mean_yoreiyaku" id="id_00055021_Y001"><span class="yorei_box"><span class="scope_yorei">ein Zimmer mit <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">含三餐的房间。</span></span></span></div></div></div></div></div></div>
-</div>
+
+Voll=pen･si･on［—́pãzĭoːn,—́paŋ…,—́pɛn…,…sĭoːn］♀～/ （Halbpension）3. 含餐住宿。―ein Zimmer mit ～含三餐的房间。
+
 </>
 vollpfropfen
 <div class="body_info">
@@ -2043,9 +2043,9 @@ Vorarbeit
 </div>
 </>
 vorarbeiten
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055080"></a><div class="item_normal" id="id_00055080"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">vor<img src="bunri.png" alt="|" class="ico_bunri">ar<span class="kg_wake">･</span>bei<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fóːɐ̆<span class="kg_haretuon">|</span>arb<span class="mj_tie">ai</span>t(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与时间的副词性第四格<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">nacharbeiten</span></span>事先把工作做完<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055080_Y001"></a><div class="mean_yoreiyaku" id="id_00055080_Y001"><span class="yorei_box"><span class="scope_yorei">Er will für Weihnachten einen Tag <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他打算因为圣诞假期，事先多工作一天。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>为了…）进行准备工作<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">vorarbeiten</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（接连克服障碍的同时）前进<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">获得更好的地位<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
-</div>
+
+vorar･bei･ten［fóːɐ̆|arbait(ə)n］〔⇨変化 4〕自〔h〕❶｟与时间的副词性第四格｠（nacharbeiten）事先把工作做完。―Er will für Weihnachten einen Tag ～.他打算因为圣诞假期，事先多工作一天。❷｟j3/et3｠（人3/啥3为了…）进行准备工作。vorarbeiten反身〔h〕｟sich4｠（接连克服障碍的同时）前进;获得更好的地位。
+
 </>
 vorarbeiter
 @@@LINK=Vorarbeiter
@@ -2619,9 +2619,9 @@ vorderansicht
 @@@LINK=Vorderansicht
 </>
 Vorderansicht
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055173"></a><div class="item_normal" id="id_00055173"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>an<span class="kg_wake">･</span>sicht</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span><span class="kg_haretuon">|</span>anzɪçt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinteransicht</span></span>（建筑物的）正面<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">正面<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=an･sicht［—́—|anzɪçt］♀～/～en（Hinteransicht）（建筑物的）正面,正面。
+
 </>
 vorderasien
 @@@LINK=Vorderasien
@@ -2635,9 +2635,9 @@ vorderbein
 @@@LINK=Vorderbein
 </>
 Vorderbein
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055175"></a><div class="item_normal" id="id_00055175"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>bein</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>b<span class="mj_tie">ai</span>n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterbein</span></span>）（四足<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（动物的）前肢<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=bein［—́—bain］∅～[e]s/～e（Hinterbein）（四足）（动物的）前肢。
+
 </>
 vorderdeck
 @@@LINK=Vorderdeck
@@ -2659,9 +2659,9 @@ vorderfront
 @@@LINK=Vorderfront
 </>
 Vorderfront
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055178"></a><div class="item_normal" id="id_00055178"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>front</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>frɔnt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterfront</span></span>（建筑物的）正面<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">正面<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=front［—́—frɔnt］♀～/～en（Hinterfront）（建筑物的）正面,正面。
+
 </>
 vorderfuss
 @@@LINK=Vorderfuß
@@ -2670,9 +2670,9 @@ vorderfuß
 @@@LINK=Vorderfuß
 </>
 Vorderfuß
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055179"></a><div class="item_normal" id="id_00055179"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>fuß</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fuːs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>füße</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…fyːsə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterfuß</span></span>）（四足<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（动物的）前肢<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=fuß［—́—fuːs］♂～es/―füße ［…fyːsə］（Hinterfuß）（四足）（动物的）前肢。
+
 </>
 vordergaumen
 @@@LINK=Vordergaumen
@@ -2702,9 +2702,9 @@ vordergrundig
 @@@LINK=vordergründig
 </>
 vordergründig
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055183"></a><div class="item_normal" id="id_00055183"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>grün<span class="kg_wake">･</span>dig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdɐɡrʏndɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">hintergründig</span></span>没有深层含义<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">可以轻易看穿<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">表面化的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+vor･der=grün･dig［fɔ́rdɐɡrʏndɪç］形（hintergründig）没有深层含义,可以轻易看穿,表面化的。
+
 </>
 vorderhand
 <div class="body_info">
@@ -2715,9 +2715,9 @@ vorderhaus
 @@@LINK=Vorderhaus
 </>
 Vorderhaus
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055185"></a><div class="item_normal" id="id_00055185"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>haus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdɐh<span class="mj_tie">au</span><span class="mj_em_ita">s</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>häuser</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…h<span class="mj_tie">ɔy</span>zɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterhaus</span></span>（相对较大的房屋的）直接临街的部分<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=haus［fɔ́rdɐhaus］∅～es/―häuser ［…hɔyzɐ］（Hinterhaus）（相对较大的房屋的）直接临街的部分。
+
 </>
 vorderhesse
 @@@LINK=Vorderhesse
@@ -2739,25 +2739,25 @@ vorderrad
 @@@LINK=Vorderrad
 </>
 Vorderrad
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055188"></a><div class="item_normal" id="id_00055188"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>rad</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>raː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>räder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…rɛːdɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterrad</span></span>（汽车等的）前轮<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=rad［—́—raːt］∅～[e]s/―räder ［…rɛːdɐ］（Hinterrad）（汽车等的）前轮。
+
 </>
 vorderradantrieb
 @@@LINK=Vorderradantrieb
 </>
 Vorderradantrieb
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055189"></a><div class="item_normal" id="id_00055189"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_wake">･</span>rad<span class="kg_midasigo_gokosei">=</span>an<span class="kg_wake">･</span>trieb</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdɐraːt<span class="kg_haretuon">|</span>antriː<span class="mj_em_ita">p</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterradantrieb</span></span>（汽车等的）前轮驱动<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der･rad=an･trieb［fɔ́rdɐraːt|antriːp］♂～[e]s/ （Hinterradantrieb）（汽车等的）前轮驱动。
+
 </>
 vorderreifen
 @@@LINK=Vorderreifen
 </>
 Vorderreifen
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055190"></a><div class="item_normal" id="id_00055190"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rdɐr<span class="mj_tie">ai</span>f(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinterreifen</span></span>汽车的前轮轮胎<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=rei･fen［fɔ́rdɐraif(ə)n］♂～s/～（Hinterreifen）汽车的前轮轮胎。
+
 </>
 vordersatz
 @@@LINK=Vordersatz
@@ -2782,9 +2782,9 @@ vordersitz
 @@@LINK=Vordersitz
 </>
 Vordersitz
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055193"></a><div class="item_normal" id="id_00055193"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>sitz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>zɪ<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Rücksitz</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">Hintersitz</span></span>（汽车等的）前排座椅<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=sitz［—́—zɪts］♂～es/～e（Rücksitz,Hintersitz）（汽车等的）前排座椅。
+
 </>
 vorderteil
 @@@LINK=Vorderteil
@@ -2809,9 +2809,9 @@ vordertur
 @@@LINK=Vordertür
 </>
 Vordertür
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055196"></a><div class="item_normal" id="id_00055196"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_wake">･</span>der<span class="kg_midasigo_gokosei">=</span>tür</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>tyːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hintertür</span></span>正面（玄关）的入口（门）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
+
+Vor･der=tür［—́—tyːɐ̆］♀～/～en（Hintertür）正面（玄关）的入口（门）.
+
 </>
 vorderzahn
 @@@LINK=Vorderzahn
@@ -3016,9 +3016,9 @@ vorfeier
 @@@LINK=Vorfeier
 </>
 Vorfeier
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055223"></a><div class="item_normal" id="id_00055223"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Vor<span class="kg_midasigo_gokosei">=</span>fei<span class="kg_wake">･</span>er</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fóːɐ̆f<span class="mj_tie">ai</span>ɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Nachfeier</span></span>前夜祭<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
+
+Vor=fei･er［fóːɐ̆faiɐ］♀～/～n（Nachfeier）前夜祭。
+
 </>
 vorfeld
 @@@LINK=Vorfeld
