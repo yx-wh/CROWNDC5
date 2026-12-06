@@ -105,7 +105,7 @@ vermessen
 @@@LINK=vermessen1
 </>
 vermessen
-@@@LINK=vermessen2
+@@@LINK=vermessen1
 </>
 vermessen1
 <div class="body_info">
@@ -235,13 +235,13 @@ vermisst
 @@@LINK=du,ervermisst
 </>
 vermisst
-@@@LINK=vermisst2
+@@@LINK=du,ervermisst
 </>
 vermisst
-@@@LINK=vermißt1
+@@@LINK=du,ervermisst
 </>
 vermisst
-@@@LINK=vermißt2
+@@@LINK=du,ervermisst
 </>
 vermisst2
 <div class="body_info">
@@ -297,7 +297,7 @@ Vermittlungsausschuss
 </div>
 </>
 vermittlungsausschuss
-@@@LINK=Vermittlungsausschuß
+@@@LINK=Vermittlungsausschuss
 </>
 vermittlungsausschuß
 @@@LINK=Vermittlungsausschuß
@@ -335,7 +335,7 @@ vermißt
 @@@LINK=vermißt1
 </>
 vermißt
-@@@LINK=vermißt2
+@@@LINK=vermißt1
 </>
 vermißt1
 <div class="body_info">
@@ -358,7 +358,9 @@ vermochte
 </div>
 </>
 vermochte
-@@@LINK=vermöchte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00053637"></a><div class="item_normal" id="id_00053637"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>moch<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://vermogen" class="link">vermögen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 vermodern
 <div class="body_info">
@@ -660,7 +662,7 @@ Verneinung
 </div>
 </>
 verneinung
-@@@LINK=语法否定句
+@@@LINK=Verneinung
 </>
 verneinungsfall
 @@@LINK=Verneinungsfall
@@ -1243,7 +1245,7 @@ verrat
 @@@LINK=erverrät
 </>
 verrat
-@@@LINK=Verrat
+@@@LINK=erverrät
 </>
 Verrat
 <div class="body_info">
@@ -1254,7 +1256,7 @@ verraten
 @@@LINK=verraten1
 </>
 verraten
-@@@LINK=verraten2
+@@@LINK=verraten1
 </>
 verraten1
 <div class="body_info">
@@ -1917,7 +1919,7 @@ verschaffen
 @@@LINK=verschaffen1
 </>
 verschaffen
-@@@LINK=verschaffen2
+@@@LINK=verschaffen1
 </>
 verschaffen1
 <div class="body_info">
@@ -2068,7 +2070,7 @@ verschieden
 @@@LINK=verschieden1
 </>
 verschieden
-@@@LINK=verschieden2
+@@@LINK=verschieden1
 </>
 verschieden1
 <div class="body_info">
@@ -2143,7 +2145,7 @@ Verschiss
 </div>
 </>
 verschiss
-@@@LINK=Verschiß
+@@@LINK=Verschiss
 </>
 verschiß
 @@@LINK=Verschiß
@@ -2162,7 +2164,7 @@ verschlafen
 @@@LINK=verschlafen1
 </>
 verschlafen
-@@@LINK=verschlafen2
+@@@LINK=verschlafen1
 </>
 verschlafen1
 <div class="body_info">
@@ -2200,7 +2202,7 @@ verschlagen
 @@@LINK=verschlagen1
 </>
 verschlagen
-@@@LINK=verschlagen2
+@@@LINK=verschlagen1
 </>
 verschlagen1
 <div class="body_info">
@@ -2411,7 +2413,7 @@ verschlingen
 @@@LINK=verschlingen1
 </>
 verschlingen
-@@@LINK=verschlingen2
+@@@LINK=verschlingen1
 </>
 verschlingen1
 <div class="body_info">
@@ -2486,7 +2488,7 @@ Verschluss
 </div>
 </>
 verschluss
-@@@LINK=Verschluß
+@@@LINK=Verschluss
 </>
 verschlusseln
 @@@LINK=verschlüsseln
@@ -2768,7 +2770,9 @@ verschonen
 </div>
 </>
 verschonen
-@@@LINK=verschönen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054012"></a><div class="item_normal" id="id_00054012"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>scho<span class="kg_wake">･</span>nen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00070631.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆ʃóːnən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">spare</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">完好无损地留下<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">使免于受害<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054012_Y001"></a><div class="mean_yoreiyaku" id="id_00054012_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不用<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>打扰<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>，对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>有所顾忌，不涉及<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div><a name="00054012_Y002"></a><div class="mean_yoreiyaku" id="id_00054012_Y002"><span class="yorei_box"><span class="scope_yorei">Der Krieg hat kaum eine Familie <span class="mj_em_ita">verschont</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">几乎没有什么家庭能幸免于战祸。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 verschonern
 @@@LINK=verschönern
@@ -3088,7 +3092,9 @@ verschworen
 </div>
 </>
 verschworen
-@@@LINK=verschwören
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054074"></a><div class="item_normal" id="id_00054074"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>schwo<span class="kg_wake">･</span>ren</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://verschworen" class="link">verschwören</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 Verschworer
 @@@LINK=Verschwörer
@@ -3221,10 +3227,10 @@ Versehen
 </div>
 </>
 versehen
-@@@LINK=versehen1
+@@@LINK=Versehen
 </>
 versehen
-@@@LINK=versehen2
+@@@LINK=Versehen
 </>
 versehen1
 <div class="body_info">

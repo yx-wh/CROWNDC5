@@ -522,7 +522,7 @@ Paranuss
 </div>
 </>
 paranuss
-@@@LINK=Paranuß
+@@@LINK=Paranuss
 </>
 paranuß
 @@@LINK=Paranuß
@@ -626,7 +626,7 @@ Parenthese
 </div>
 </>
 parenthese
-@@@LINK=语法插入句
+@@@LINK=Parenthese
 </>
 par excellence
 <div class="body_info">
@@ -653,10 +653,12 @@ Parfum
 </div>
 </>
 Parfum
-@@@LINK=Parfüm
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035587"></a><div class="item_normal" id="id_00035587"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Par<span class="kg_wake">･</span>fum</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1850.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">parfœ́̃ː</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://Parfum" class="link">Parfüm</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 parfum
-@@@LINK=Parfüm
+@@@LINK=Parfum
 </>
 Parfumerie
 @@@LINK=Parfümerie
@@ -699,7 +701,7 @@ parieren
 @@@LINK=parieren1
 </>
 parieren
-@@@LINK=parieren2
+@@@LINK=parieren1
 </>
 parieren1
 <div class="body_info">
@@ -718,10 +720,10 @@ paris
 @@@LINK=Paris1
 </>
 Paris
-@@@LINK=Paris2
+@@@LINK=Paris1
 </>
 paris
-@@@LINK=Paris2
+@@@LINK=Paris1
 </>
 Paris1
 <div class="body_info">
@@ -1266,16 +1268,16 @@ partikel
 @@@LINK=Partikel1
 </>
 Partikel
-@@@LINK=Partikel2
+@@@LINK=Partikel1
 </>
 partikel
-@@@LINK=Partikel2
+@@@LINK=Partikel1
 </>
 Partikel
-@@@LINK=语法不变词
+@@@LINK=Partikel1
 </>
 partikel
-@@@LINK=语法不变词
+@@@LINK=Partikel1
 </>
 Partikel1
 <div class="body_info">
@@ -1325,7 +1327,7 @@ Partizip
 </div>
 </>
 partizip
-@@@LINK=语法分词
+@@@LINK=Partizip
 </>
 partizipation
 @@@LINK=Partizipation
@@ -1356,7 +1358,7 @@ Partizipialkonstruktion
 </div>
 </>
 partizipialkonstruktion
-@@@LINK=语法分词结构
+@@@LINK=Partizipialkonstruktion
 </>
 partizipieren
 <div class="body_info">
@@ -1461,7 +1463,7 @@ PASCAL
 </div>
 </>
 pascal
-@@@LINK=Pascal
+@@@LINK=PASCAL
 </>
 Pascal
 <div class="body_info">
@@ -1506,7 +1508,7 @@ Pass
 </div>
 </>
 pass
-@@@LINK=Paß
+@@@LINK=Pass
 </>
 passabel
 <div class="body_info">
@@ -1616,7 +1618,9 @@ passe
 @@@LINK=passé
 </>
 Passe
-@@@LINK=Pässe
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035704"></a><div class="item_normal" id="id_00035704"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Pas<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pásə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">服</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">约克（肩部等处的拼接布料）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 passee
 <div class="body_info">
@@ -2279,7 +2283,7 @@ patschenass
 @@@LINK=patschenass, patschnass
 </>
 patschenass
-@@@LINK=patschenaß
+@@@LINK=patschenass, patschnass
 </>
 patschenass, patschnass
 <div class="body_info">
@@ -2480,10 +2484,10 @@ pause
 @@@LINK=Pause1
 </>
 Pause
-@@@LINK=Pause2
+@@@LINK=Pause1
 </>
 pause
-@@@LINK=Pause2
+@@@LINK=Pause1
 </>
 Pause1
 <div class="body_info">
@@ -2612,7 +2616,7 @@ PC
 @@@LINK=PC1
 </>
 PC
-@@@LINK=PC2
+@@@LINK=PC1
 </>
 PC1
 <div class="body_info">
@@ -3135,10 +3139,10 @@ penne
 @@@LINK=Penne1
 </>
 Penne
-@@@LINK=Penne2
+@@@LINK=Penne1
 </>
 penne
-@@@LINK=Penne2
+@@@LINK=Penne1
 </>
 Penne1
 <div class="body_info">
@@ -3515,7 +3519,7 @@ perlen
 @@@LINK=perlen1
 </>
 perlen
-@@@LINK=perlen2
+@@@LINK=perlen1
 </>
 perlen1
 <div class="body_info">
@@ -3738,7 +3742,7 @@ Person
 </div>
 </>
 person
-@@@LINK=语法人称
+@@@LINK=Person
 </>
 Persona grata
 <div class="body_info">
@@ -3831,7 +3835,7 @@ Personalform
 </div>
 </>
 personalform
-@@@LINK=语法人称变位形式
+@@@LINK=Personalform
 </>
 personalgesellschaft
 @@@LINK=Personalgesellschaft
@@ -3874,7 +3878,7 @@ Personalpronomen
 </div>
 </>
 personalpronomen
-@@@LINK=语法人称代词
+@@@LINK=Personalpronomen
 </>
 personalunion
 @@@LINK=Personalunion

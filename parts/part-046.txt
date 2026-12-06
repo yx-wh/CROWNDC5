@@ -73,7 +73,7 @@ Irre
 </>
 Irre
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024613"></a><div class="item_normal" id="id_00024613"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ir<span class="kg_wake">･</span>r<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɪ́rə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">狂人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024612"></a><div class="item_normal" id="id_00024612"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ir<span class="kg_wake">･</span>re</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɪ́rə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">迷茫<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">错误<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00024612_Y001"></a><div class="mean_yoreiyaku" id="id_00024612_Y001"><span class="yorei_box"><span class="scope_yorei">in die <span class="kg_midasisoto">～</span> gehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>迷路</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>产生误解。</span></span></span></span></div><a name="00024612_Y002"></a><div class="mean_yoreiyaku" id="id_00024612_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> in die <span class="kg_midasisoto">～</span> locken</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>使人误入歧途</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>欺骗。</span></span></span></span></div></div></div></div></div></div>
 </div>
 </>
 irre
@@ -107,7 +107,7 @@ Irrealis
 @@@LINK=语法非现实引语
 </>
 irrealis
-@@@LINK=语法非现实引语
+@@@LINK=Irreal
 </>
 irrefuhren
 @@@LINK=irreführen
@@ -849,7 +849,7 @@ i．e．
 @@@LINK=I.E.
 </>
 i．e．
-@@@LINK=i.e.
+@@@LINK=I.E.
 </>
 i．h．s．
 @@@LINK=I.H.S.
@@ -881,7 +881,7 @@ J
 </div>
 </>
 j
-@@@LINK=j, J
+@@@LINK=J
 </>
 J.
 <div class="body_info">
@@ -1102,7 +1102,7 @@ Jagdschloss
 </div>
 </>
 jagdschloss
-@@@LINK=Jagdschloß
+@@@LINK=Jagdschloss
 </>
 jagdschloß
 @@@LINK=Jagdschloß
@@ -1208,7 +1208,7 @@ Jahresabschluss
 </div>
 </>
 jahresabschluss
-@@@LINK=Jahresabschluß
+@@@LINK=Jahresabschluss
 </>
 jahresabschluß
 @@@LINK=Jahresabschluß
@@ -1982,7 +1982,7 @@ je
 @@@LINK=je1
 </>
 je
-@@@LINK=je2
+@@@LINK=je1
 </>
 je1
 <div class="body_info">
@@ -2256,10 +2256,10 @@ jersey
 @@@LINK=Jersey1
 </>
 Jersey
-@@@LINK=Jersey2
+@@@LINK=Jersey1
 </>
 jersey
-@@@LINK=Jersey2
+@@@LINK=Jersey1
 </>
 Jersey1
 <div class="body_info">
@@ -2361,10 +2361,10 @@ jet
 @@@LINK=Jet1
 </>
 Jet
-@@@LINK=Jet2
+@@@LINK=Jet1
 </>
 jet
-@@@LINK=Jet2
+@@@LINK=Jet1
 </>
 Jet1
 <div class="body_info">
@@ -3679,7 +3679,7 @@ junge
 </>
 Junge
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025089"></a><div class="item_normal" id="id_00025089"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Jun<span class="kg_wake">･</span>g<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">jᴜ́ŋə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅱ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（动物的）刚出生的幼崽<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025088"></a><div class="item_normal" id="id_00025088"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>Jun<span class="kg_wake">･</span>ge</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040322.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">jᴜ́ŋə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu">Jung[en]s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">boy</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Mädchen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>北部・中部 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mj_em_gothicbold">少年</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">男孩<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025088_Y001"></a><div class="mean_yoreiyaku" id="id_00025088_Y001"><span class="yorei_box"><span class="scope_yorei">Als <span class="kg_midasisoto">～</span> war ich oft dort.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我少年的时候，常去那儿。</span></span></span></div><a name="00025088_Y002"></a><div class="mean_yoreiyaku" id="id_00025088_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> wie einen dummen <span class="mj_em_ita">Jungen</span> behandeln</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>当小毛孩看待。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与所有代词<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">儿子<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025088_Y003"></a><div class="mean_yoreiyaku" id="id_00025088_Y003"><span class="yorei_box"><span class="scope_yorei">Er kam mit seinen beiden <span class="mj_em_ita">Jungen</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他带着两个儿子来了。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">年轻男子<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">那家伙<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025088_Y004"></a><div class="mean_yoreiyaku" id="id_00025088_Y004"><span class="yorei_box"><span class="scope_yorei">Er ist ein netter <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他是个给人感觉不错的男人。</span></span></span></div><a name="00025088_Y005"></a><div class="mean_yoreiyaku" id="id_00025088_Y005"><span class="yorei_box"><span class="scope_yorei">die blauen <span class="mj_em_ita">Jungs</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">水夫（海员）们。</span></span></span></div><a name="00025088_Y006"></a><div class="mean_yoreiyaku" id="id_00025088_Y006"><span class="yorei_box"><span class="scope_yorei">ein grüner <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">青二才。</span></span></span></div><a name="00025088_Y007"></a><div class="mean_yoreiyaku" id="id_00025088_Y007"><span class="yorei_box"><span class="scope_yorei">Mein <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">alter</span><span class="kg_shoryaku_sep">/</span><span class="mj_shoryaku">lieber</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（带着亲昵意味的招呼）嘿，你。</span></span></span></div><a name="00025088_Y008"></a><div class="mean_yoreiyaku" id="id_00025088_Y008"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Junge</span>, <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（吃惊地）哎呀呀，这可真是。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">见习<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">少年店员（工人）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Bube</span></span>）<span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">扑克</span><span class="kg_senmon_box_par">〗</span></span>杰克<span class="kg_yakugo_period">。</span></span></span><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span>相当于奥地利南部的 Bub。</span></div></div></div></div>
 </div>
 </>
 jungen
@@ -3759,7 +3759,7 @@ Jungfrau
 @@@LINK=Jungfrau1
 </>
 jungfrau
-@@@LINK=Jungfrau1
+@@@LINK=dieJungfrau
 </>
 Jungfrau1
 <div class="body_info">
@@ -3934,10 +3934,10 @@ juno
 @@@LINK=Juno1
 </>
 Juno
-@@@LINK=Juno2
+@@@LINK=Juno1
 </>
 juno
-@@@LINK=Juno2
+@@@LINK=Juno1
 </>
 Juno1
 <div class="body_info">
@@ -3983,13 +3983,13 @@ Jura
 @@@LINK=Jura1
 </>
 jura
-@@@LINK=Jura1
+@@@LINK=derJura
 </>
 Jura
-@@@LINK=Jura2
+@@@LINK=Jura1
 </>
 jura
-@@@LINK=Jura2
+@@@LINK=derJura
 </>
 Jura1
 <div class="body_info">

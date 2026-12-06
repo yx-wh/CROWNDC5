@@ -1286,7 +1286,7 @@ Missbrauch
 </div>
 </>
 missbrauch
-@@@LINK=Mißbrauch
+@@@LINK=Missbrauch
 </>
 missbrauchen
 <div class="body_info">
@@ -1363,10 +1363,10 @@ Missfallen
 </div>
 </>
 missfallen
-@@@LINK=missfallen1
+@@@LINK=Missfallen
 </>
 missfallen
-@@@LINK=missfallen2
+@@@LINK=Missfallen
 </>
 missfallen1
 <div class="body_info">
@@ -1530,10 +1530,12 @@ Missionar
 </div>
 </>
 Missionar
-@@@LINK=Missionär
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031991"></a><div class="item_normal" id="id_00031991"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mis<span class="kg_wake">･</span>si<span class="kg_wake">･</span>o<span class="kg_wake">･</span>nar</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mɪsĭonáːr</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Missionarin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">宣教（传道）师<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 missionar
-@@@LINK=Missionär
+@@@LINK=Missionar
 </>
 missionarisch
 <div class="body_info">
@@ -1627,7 +1629,7 @@ missraten
 @@@LINK=missraten1
 </>
 missraten
-@@@LINK=missraten2
+@@@LINK=missraten1
 </>
 missraten1
 <div class="body_info">
@@ -1946,7 +1948,7 @@ mitbekommen
 @@@LINK=mitbekommen1
 </>
 mitbekommen
-@@@LINK=mitbekommen2
+@@@LINK=mitbekommen1
 </>
 mitbekommen1
 <div class="body_info">
@@ -2683,7 +2685,7 @@ Mittag
 @@@LINK=Mittag1
 </>
 Mittag
-@@@LINK=Mittag2
+@@@LINK=Mittag1
 </>
 Mittag1
 <div class="body_info">
@@ -3078,7 +3080,7 @@ mittelst
 @@@LINK=mittelst1
 </>
 mittelst
-@@@LINK=mittelst2
+@@@LINK=mittelst1
 </>
 mittelst1
 <div class="body_info">
@@ -3678,7 +3680,9 @@ mochte
 </div>
 </>
 mochte
-@@@LINK=möchte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032294"></a><div class="item_normal" id="id_00032294"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">moch<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1690.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">mɔ́xtə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://mögen" class="link">mögen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 Mochtegern
 @@@LINK=Möchtegern
@@ -3719,7 +3723,7 @@ Modalpartikel
 </div>
 </>
 modalpartikel
-@@@LINK=语法语气词
+@@@LINK=Modalpartikel
 </>
 modalverb
 @@@LINK=Modalverb
@@ -3730,7 +3734,7 @@ Modalverb
 </div>
 </>
 modalverb
-@@@LINK=语法引语助动词
+@@@LINK=Modalverb
 </>
 modalwort
 @@@LINK=Modalwort
@@ -3741,7 +3745,7 @@ Modalwort
 </div>
 </>
 modalwort
-@@@LINK=语法引语词
+@@@LINK=Modalwort
 </>
 mode
 @@@LINK=Mode
@@ -3785,10 +3789,10 @@ model
 @@@LINK=Model1
 </>
 Model
-@@@LINK=Model2
+@@@LINK=Model1
 </>
 model
-@@@LINK=Model2
+@@@LINK=Model1
 </>
 Model1
 <div class="body_info">
@@ -3914,7 +3918,7 @@ modern
 @@@LINK=modern1
 </>
 modern
-@@@LINK=modern2
+@@@LINK=modern1
 </>
 modern1
 <div class="body_info">
@@ -4063,10 +4067,10 @@ modul
 @@@LINK=Modul1
 </>
 Modul
-@@@LINK=Modul2
+@@@LINK=Modul1
 </>
 modul
-@@@LINK=Modul2
+@@@LINK=Modul1
 </>
 Modul1
 <div class="body_info">

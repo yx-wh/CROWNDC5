@@ -70,7 +70,7 @@ einladen
 @@@LINK=einladen1
 </>
 einladen
-@@@LINK=einladen2
+@@@LINK=einladen1
 </>
 einladen1
 <div class="body_info">
@@ -94,10 +94,10 @@ einladung
 @@@LINK=Einladung1
 </>
 Einladung
-@@@LINK=Einladung2
+@@@LINK=Einladung1
 </>
 einladung
-@@@LINK=Einladung2
+@@@LINK=Einladung1
 </>
 Einladung1
 <div class="body_info">
@@ -155,7 +155,7 @@ Einlass
 </div>
 </>
 einlass
-@@@LINK=Einlaß
+@@@LINK=Einlass
 </>
 einlassen
 <div class="body_info">
@@ -874,10 +874,10 @@ Eins
 </div>
 </>
 eins
-@@@LINK=eins1
+@@@LINK=Eins
 </>
 eins
-@@@LINK=eins2
+@@@LINK=Eins
 </>
 eins1
 <div class="body_info">
@@ -1194,7 +1194,7 @@ Einschluss
 </div>
 </>
 einschluss
-@@@LINK=Einschluß
+@@@LINK=Einschluss
 </>
 einschluß
 @@@LINK=Einschluß
@@ -1421,7 +1421,7 @@ Einschuss
 </div>
 </>
 einschuss
-@@@LINK=Einschuß
+@@@LINK=Einschuss
 </>
 einschuß
 @@@LINK=Einschuß
@@ -2420,7 +2420,7 @@ einwachsen
 @@@LINK=einwachsen1
 </>
 einwachsen
-@@@LINK=einwachsen2
+@@@LINK=einwachsen1
 </>
 einwachsen1
 <div class="body_info">
@@ -2621,7 +2621,7 @@ einwiegen
 @@@LINK=einwiegen1
 </>
 einwiegen
-@@@LINK=einwiegen2
+@@@LINK=einwiegen1
 </>
 einwiegen1
 <div class="body_info">
@@ -3084,7 +3084,7 @@ Eis
 @@@LINK=Eis2
 </>
 eis
-@@@LINK=Eis2
+@@@LINK=eis, Eis1
 </>
 Eis2
 <div class="body_info">
@@ -3341,7 +3341,7 @@ Eisenguss
 </div>
 </>
 eisenguss
-@@@LINK=Eisenguß
+@@@LINK=Eisenguss
 </>
 eisenguß
 @@@LINK=Eisenguß
@@ -3984,7 +3984,7 @@ Elativ
 </div>
 </>
 elativ
-@@@LINK=语法绝对最高级
+@@@LINK=Elativ
 </>
 elbe
 @@@LINK=dieElbe

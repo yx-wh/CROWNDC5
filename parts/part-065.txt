@@ -12,7 +12,7 @@ Nuss
 </div>
 </>
 nuss
-@@@LINK=Nuß
+@@@LINK=Nuss
 </>
 nussbaum
 @@@LINK=Nussbaum
@@ -162,7 +162,9 @@ nutzen
 </div>
 </>
 nutzen
-@@@LINK=nützen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034482"></a><div class="item_normal" id="id_00034482"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>nut<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210421.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">nᴜ́<span class="mj_tie">ts</span>(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://nutzen" class="link">nützen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 nutzer
 @@@LINK=Nutzer
@@ -392,7 +394,7 @@ nächst
 </>
 nächst
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033234"></a><div class="item_normal" id="id_00033234"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">nächst<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">nɛːçst</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">介</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与第三格<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>在空间上<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…的正旁边<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…之后<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…旁边<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033234_Y001"></a><div class="mean_yoreiyaku" id="id_00033234_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> der Kirche</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">就在教会旁边。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>表示顺序<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…之后<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（在同一列中）与…并排<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033234_Y002"></a><div class="mean_yoreiyaku" id="id_00033234_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Nächst</span> dem Vater bin ich ihr am meisten verpflichtet.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">若不算父亲的话，我最受恩惠的人就是她。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00033233"></a><div class="item_normal" id="id_00033233"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>nächst<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050246.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">nɛːçst</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">最高级</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://nahe" class="link">nahe</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div><div class="item_sub_betuhinsi item_sub_pri_3"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">nächst</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">nearest</span><span class="kg_eigo_sep">,</span><span class="mj_eigo">next</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>在空间上<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">紧接着的</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">最近的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">旁边的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">最近的亲属<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">最亲近的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033233_Y001"></a><div class="mean_yoreiyaku" id="id_00033233_Y001"><span class="yorei_box"><span class="scope_yorei">das <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Dorf</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">最近的村子，邻村。</span></span></span></div><a name="00033233_Y002"></a><div class="mean_yoreiyaku" id="id_00033233_Y002"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Weg in die Stadt</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">去镇上的最短路线。</span></span></span></div><a name="00033233_Y003"></a><div class="mean_yoreiyaku" id="id_00033233_Y003"><span class="yorei_box"><span class="scope_yorei">die <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Verwandten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">非常亲近的亲属们。</span></span></span></div><a name="00033233_Y004"></a><div class="mean_yoreiyaku" id="id_00033233_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> am <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> sitzen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">坐在离<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>最近的地方。</span></span></span></div><a name="00033233_Y005"></a><div class="mean_yoreiyaku" id="id_00033233_Y005"><span class="yorei_box"><span class="scope_yorei">Wo die Not am größten, ist die Hilfe am <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚语</span><span class="kg_senmon_box_par">〗</span></span>有丢弃的神，就有捡拾的神<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>当苦难达到极致时，援救之手也最为近在咫尺。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>从时间上看<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">紧接着之后跟随的</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">下一个的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00033233_Y006"></a><div class="mean_yoreiyaku" id="id_00033233_Y006"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Zug</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下一趟列车。</span></span></span></div><a name="00033233_Y007"></a><div class="mean_yoreiyaku" id="id_00033233_Y007"><span class="yorei_box"><span class="scope_yorei">am <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Tag</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">第二天；次日。</span></span></span></div><a name="00033233_Y008"></a><div class="mean_yoreiyaku" id="id_00033233_Y008"><span class="yorei_box"><span class="scope_yorei">am <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Freitag</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下周五（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span></span></span>）。</span></span></span></div><a name="00033233_Y009"></a><div class="mean_yoreiyaku" id="id_00033233_Y009"><span class="yorei_box"><span class="scope_yorei">am ersten Tag <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Monats</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（<span class="kg_logo_ryaku">略</span>n.M.）在下个月的1日。</span></span></span></div><a name="00033233_Y010"></a><div class="mean_yoreiyaku" id="id_00033233_Y010"><span class="yorei_box"><span class="scope_yorei">im Mai <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Jahres</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（<span class="kg_logo_ryaku">略</span>n.J.）在翌年5月。</span></span></span></div><a name="00033233_Y011"></a><div class="mean_yoreiyaku" id="id_00033233_Y011"><span class="yorei_box"><span class="scope_yorei">bei <span class="kg_midasisoto">～</span><span class="mj_em_ita">er</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">bei der <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span></span><span class="kg_iikae_box_par">）</span></span> Gelegenheit</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下次吧。</span></span></span></div><a name="00033233_Y012"></a><div class="mean_yoreiyaku" id="id_00033233_Y012"><span class="yorei_box"><span class="scope_yorei">in den <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Tagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">近日内。</span></span></span></div><a name="00033233_Y013"></a><div class="mean_yoreiyaku" id="id_00033233_Y013"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Beste <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://nachstbest" class="link">nächstbest</a></span></span></span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">偶遇的（随手可得的）人。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00033233_Y014"></a><div class="mean_yoreiyaku" id="id_00033233_Y014"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与第四格名词<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Donnerstag</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下周四（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span></span></span>）。</span></span></span></div><a name="00033233_Y015"></a><div class="mean_yoreiyaku" id="id_00033233_Y015"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Woche</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下周来。</span></span></span></div><a name="00033233_Y016"></a><div class="mean_yoreiyaku" id="id_00033233_Y016"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Monat</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在下个月。</span></span></span></div><a name="00033233_Y017"></a><div class="mean_yoreiyaku" id="id_00033233_Y017"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Winter</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在来（翌）年的冬天。</span></span></span></div><a name="00033233_Y018"></a><div class="mean_yoreiyaku" id="id_00033233_Y018"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">es</span> Jahr</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">到（翌）年。</span></span></span></div><a name="00033233_Y019"></a><div class="mean_yoreiyaku" id="id_00033233_Y019"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">es</span> Mal</span><span class="kg_yorei_sep">/</span><span class="scope_yorei">das <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Mal</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">下次吧。</span></span></span></div></div><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span>将“nächst”与星期名、月份名、季节名搭配使用时，容易引起误解。例如，在一周之初，Am<span class="mj_em_ita">nächsten</span>如果说“Freitag werde ich Sie besuchen.（下个星期五我会去拜访您。）”，很多人会理解为下周的星期五，而不是当周的星期五。若对当周的星期几使用 dieser，就不会产生误解。An<span class="mj_em_ita">diesem</span>周五我会去拜访您。（本周五我会去拜访您。）</span></div></div></div></div></div>
 </div>
 </>
 nächstbest
@@ -794,7 +796,7 @@ n．
 @@@LINK=N.
 </>
 n．
-@@@LINK=n.
+@@@LINK=N.
 </>
 n．br．
 @@@LINK=n.Br.
@@ -809,7 +811,7 @@ n．n．
 @@@LINK=N.N.2
 </>
 n．n．
-@@@LINK=NN
+@@@LINK=N.N.2
 </>
 O
 <div class="body_info">
@@ -823,7 +825,7 @@ o
 </>
 o
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034512"></a><div class="item_normal" id="id_00034512"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">o</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">O</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1787.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">oː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">O<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">O形的东西<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034512_Y001"></a><div class="mean_yoreiyaku" id="id_00034512_Y001"><span class="yorei_box"><span class="scope_yorei">ein großes <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">kleines</span><span class="kg_iikae_box_par">）</span></span> <span class="mj_em_ita">O</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">大写（小写）的O。</span></span></span></div><a name="00034512_Y002"></a><div class="mean_yoreiyaku" id="id_00034512_Y002"><span class="yorei_box"><span class="scope_yorei">das A und <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">das</span><span class="kg_shoryaku_box_par">］</span></span> <span class="mj_em_ita">O</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">开端与终结，（事物的）核心。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00034512_Y003"></a><div class="mean_yoreiyaku" id="id_00034512_Y003"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> wie Otto</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">奥托的奥（国内用）。</span></span></span></div><a name="00034512_Y004"></a><div class="mean_yoreiyaku" id="id_00034512_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> wie Oslo</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">奥斯陆的奥（国际用）。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034514"></a><div class="item_normal" id="id_00034514"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>o</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00050380.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">oː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">叹</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通常与其他词语一起<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">大</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">啊<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">嗯<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00034514_Y001"></a><div class="mean_yoreiyaku" id="id_00034514_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>呼告的强调<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> Gott!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">啊，神明啊。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00034514_Y002"></a><div class="mean_yoreiyaku" id="id_00034514_Y002"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>肯定与否定的强调<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> ja <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">nein</span><span class="kg_iikae_box_par">）</span></span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那当然啦（不，哪儿的话）。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00034514_Y003"></a><div class="mean_yoreiyaku" id="id_00034514_Y003"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>针对否定疑问句<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> doch!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不，不是的。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00034514_Y004"></a><div class="mean_yoreiyaku" id="id_00034514_Y004"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>喜悦、叹息、愿望等表达<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> wie schön!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">哎呀，多么美丽（多么精彩）啊！</span></span></span></div><a name="00034514_Y005"></a><div class="mean_yoreiyaku" id="id_00034514_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">O</span> weh!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>好疼啊</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>哎呀，真麻烦（太糟了）啊。</span></span></span></span></div></div></div></div></div></div>
 </div>
 </>
 o.
@@ -983,10 +985,10 @@ Ober
 </div>
 </>
 ober
-@@@LINK=ober1
+@@@LINK=Ober
 </>
 ober
-@@@LINK=ober2
+@@@LINK=Ober
 </>
 ober-
 <div class="body_info">
@@ -1226,7 +1228,7 @@ Obergeschoss
 </div>
 </>
 obergeschoss
-@@@LINK=Obergeschoß
+@@@LINK=Obergeschoss
 </>
 obergeschoß
 @@@LINK=Obergeschoß
@@ -1793,7 +1795,7 @@ Objekt
 </div>
 </>
 objekt
-@@@LINK=语法宾语
+@@@LINK=Objekt
 </>
 Objektiv
 <div class="body_info">
@@ -1838,7 +1840,7 @@ Objektsatz
 </div>
 </>
 objektsatz
-@@@LINK=语法宾语句
+@@@LINK=Objektsatz
 </>
 objektsprache
 @@@LINK=Objektsprache
@@ -1874,10 +1876,10 @@ oblate
 @@@LINK=Oblate1
 </>
 Oblate
-@@@LINK=Oblate2
+@@@LINK=Oblate1
 </>
 oblate
-@@@LINK=Oblate2
+@@@LINK=Oblate1
 </>
 Oblate1
 <div class="body_info">
@@ -2348,7 +2350,7 @@ Odem
 </div>
 </>
 odem
-@@@LINK=Ödem
+@@@LINK=Odem
 </>
 oder
 <div class="body_info">
@@ -2454,7 +2456,7 @@ Ofen
 </div>
 </>
 ofen
-@@@LINK=Öfen
+@@@LINK=Ofen
 </>
 ofenbank
 @@@LINK=Ofenbank
@@ -2907,7 +2909,7 @@ Ohr
 </div>
 </>
 ohr
-@@@LINK=Öhr
+@@@LINK=Ohr
 </>
 ohrchen
 @@@LINK=Öhrchen
@@ -3258,10 +3260,10 @@ oktav
 @@@LINK=Oktav1
 </>
 Oktav
-@@@LINK=Oktav2
+@@@LINK=Oktav1
 </>
 oktav
-@@@LINK=Oktav2
+@@@LINK=Oktav1
 </>
 Oktav1
 <div class="body_info">
@@ -3867,10 +3869,10 @@ onkel
 @@@LINK=Onkel1
 </>
 Onkel
-@@@LINK=Onkel2
+@@@LINK=Onkel1
 </>
 onkel
-@@@LINK=Onkel2
+@@@LINK=Onkel1
 </>
 Onkel1
 <div class="body_info">
@@ -4001,10 +4003,10 @@ op
 @@@LINK=OP1
 </>
 OP
-@@@LINK=OP2
+@@@LINK=OP1
 </>
 op
-@@@LINK=OP2
+@@@LINK=OP1
 </>
 op.
 <div class="body_info">

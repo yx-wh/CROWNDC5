@@ -126,10 +126,10 @@ schelle
 @@@LINK=Schelle1
 </>
 Schelle
-@@@LINK=Schelle2
+@@@LINK=Schelle1
 </>
 schelle
-@@@LINK=Schelle2
+@@@LINK=Schelle1
 </>
 Schelle1
 <div class="body_info">
@@ -290,10 +290,10 @@ schemen
 @@@LINK=Schemen1
 </>
 Schemen
-@@@LINK=Schemen2
+@@@LINK=Schemen1
 </>
 schemen
-@@@LINK=Schemen2
+@@@LINK=Schemen1
 </>
 Schemen1
 <div class="body_info">
@@ -417,7 +417,7 @@ scheren
 @@@LINK=scheren()1
 </>
 scheren
-@@@LINK=scheren2
+@@@LINK=scheren()1
 </>
 scheren()
 @@@LINK=scheren()1
@@ -982,7 +982,7 @@ schiefern
 @@@LINK=schiefern1
 </>
 schiefern
-@@@LINK=schiefern2
+@@@LINK=schiefern1
 </>
 schiefern1
 <div class="body_info">
@@ -1143,7 +1143,7 @@ schier
 @@@LINK=schier1
 </>
 schier
-@@@LINK=schier2
+@@@LINK=schier1
 </>
 schier1
 <div class="body_info">
@@ -1185,7 +1185,7 @@ schiessen
 @@@LINK=Schießen
 </>
 schiessen
-@@@LINK=schießen
+@@@LINK=Schießen
 </>
 schiessengelassen
 @@@LINK=schießengelassen
@@ -1194,7 +1194,7 @@ schiessenlassen
 @@@LINK=schießenlassen1
 </>
 schiessenlassen
-@@@LINK=schießenlassen2
+@@@LINK=schießenlassen1
 </>
 schiesserei
 @@@LINK=Schießerei
@@ -1271,7 +1271,7 @@ schießenlassen
 @@@LINK=schießenlassen1
 </>
 schießenlassen
-@@@LINK=schießenlassen2
+@@@LINK=schießenlassen1
 </>
 schießenlassen1
 <div class="body_info">
@@ -1678,10 +1678,10 @@ schild
 @@@LINK=Schild1
 </>
 Schild
-@@@LINK=Schild2
+@@@LINK=Schild1
 </>
 schild
-@@@LINK=Schild2
+@@@LINK=Schild1
 </>
 Schild1
 <div class="body_info">
@@ -1859,10 +1859,10 @@ schiller
 @@@LINK=Schiller1
 </>
 Schiller
-@@@LINK=Schiller2
+@@@LINK=Schiller1
 </>
 schiller
-@@@LINK=Schiller2
+@@@LINK=Schiller1
 </>
 Schiller1
 <div class="body_info">
@@ -1912,7 +1912,7 @@ schilt
 @@@LINK=er schilt1
 </>
 schilt
-@@@LINK=schilt2
+@@@LINK=er schilt1
 </>
 schilt2
 <div class="body_info">
@@ -2486,7 +2486,7 @@ schlacken
 @@@LINK=schlacken1
 </>
 schlacken
-@@@LINK=schlacken2
+@@@LINK=schlacken1
 </>
 schlacken1
 <div class="body_info">
@@ -2507,7 +2507,7 @@ schlackig
 @@@LINK=schlackig1
 </>
 schlackig
-@@@LINK=schlackig2
+@@@LINK=schlackig1
 </>
 schlackig1
 <div class="body_info">
@@ -2902,10 +2902,12 @@ Schlager
 </div>
 </>
 Schlager
-@@@LINK=Schläger
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041496"></a><div class="item_normal" id="id_00041496"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Schla<span class="kg_wake">･</span>ger</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060224.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃláːɡɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">ヒットソング</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">流行歌<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">ベストセラー<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ヒット商品<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">大当たりの芝居（映画）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 schlager
-@@@LINK=Schläger
+@@@LINK=Schlager
 </>
 Schlagerei
 @@@LINK=Schlägerei
@@ -3198,7 +3200,7 @@ Schlangenbiss
 </div>
 </>
 schlangenbiss
-@@@LINK=Schlangenbiß
+@@@LINK=Schlangenbiss
 </>
 schlangenbiß
 @@@LINK=Schlangenbiß
@@ -3524,10 +3526,10 @@ schlegel
 @@@LINK=Schlegel1
 </>
 Schlegel
-@@@LINK=Schlegel2
+@@@LINK=Schlegel1
 </>
 schlegel
-@@@LINK=Schlegel2
+@@@LINK=Schlegel1
 </>
 Schlegel1
 <div class="body_info">
@@ -3681,7 +3683,7 @@ schleifen
 @@@LINK=schleifen1
 </>
 schleifen
-@@@LINK=schleifen2
+@@@LINK=schleifen1
 </>
 schleifen1
 <div class="body_info">
@@ -3697,7 +3699,7 @@ schleifenlassen
 @@@LINK=schleifenlassen1
 </>
 schleifenlassen
-@@@LINK=schleifenlassen2
+@@@LINK=schleifenlassen1
 </>
 schleifenlassen1
 <div class="body_info">

@@ -257,7 +257,7 @@ gasschen
 @@@LINK=Gässchen
 </>
 gasschen
-@@@LINK=Gäßchen
+@@@LINK=Gässchen
 </>
 gasse
 @@@LINK=Gasse
@@ -652,7 +652,7 @@ Gattungsname
 </div>
 </>
 gattungsname
-@@@LINK=语法普通名词
+@@@LINK=Gattungsname
 </>
 gau
 @@@LINK=GAU
@@ -663,7 +663,7 @@ GAU
 </div>
 </>
 gau
-@@@LINK=Gau
+@@@LINK=GAU
 </>
 Gau
 <div class="body_info">
@@ -1199,7 +1199,7 @@ Gebiss
 </div>
 </>
 gebiss
-@@@LINK=Gebiß
+@@@LINK=Gebiss
 </>
 gebissen
 <div class="body_info">
@@ -1312,7 +1312,7 @@ geboten
 @@@LINK=geboten1
 </>
 geboten
-@@@LINK=geboten2
+@@@LINK=geboten1
 </>
 geboten1
 <div class="body_info">
@@ -1457,7 +1457,7 @@ gebraucht
 @@@LINK=gebraucht1
 </>
 gebraucht
-@@@LINK=gebraucht2
+@@@LINK=gebraucht1
 </>
 gebraucht1
 <div class="body_info">
@@ -1523,7 +1523,7 @@ gebrochen
 @@@LINK=gebrochen1
 </>
 gebrochen
-@@@LINK=gebrochen2
+@@@LINK=gebrochen1
 </>
 gebrochen1
 <div class="body_info">
@@ -1966,7 +1966,7 @@ gedacht
 @@@LINK=gedacht1
 </>
 gedacht
-@@@LINK=gedacht2
+@@@LINK=gedacht1
 </>
 gedacht1
 <div class="body_info">
@@ -1984,7 +1984,9 @@ gedachte
 </div>
 </>
 gedachte
-@@@LINK=gedächte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00017392"></a><div class="item_normal" id="id_00017392"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>dach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://gedenken" class="link">gedenken</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 Gedachtnis
 @@@LINK=Gedächtnis
@@ -2102,7 +2104,7 @@ Gedankenstrich
 </div>
 </>
 gedankenstrich
-@@@LINK=语法破折号
+@@@LINK=Gedankenstrich
 </>
 Gedankenubertragung
 @@@LINK=Gedankenübertragung
@@ -2555,19 +2557,19 @@ gefallen
 @@@LINK=Gefallen1
 </>
 gefallen
-@@@LINK=gefallen1
+@@@LINK=Gefallen1
 </>
 Gefallen
-@@@LINK=Gefallen2
+@@@LINK=Gefallen1
 </>
 gefallen
-@@@LINK=Gefallen2
+@@@LINK=Gefallen1
 </>
 gefallen
-@@@LINK=gefallen2
+@@@LINK=Gefallen1
 </>
 gefallen
-@@@LINK=gefallen3
+@@@LINK=Gefallen1
 </>
 Gefallen1
 <div class="body_info">
@@ -3129,7 +3131,7 @@ gefroren
 @@@LINK=gefroren1
 </>
 gefroren
-@@@LINK=gefroren2
+@@@LINK=gefroren1
 </>
 gefroren1
 <div class="body_info">

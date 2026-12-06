@@ -276,7 +276,7 @@ Generalbass
 </div>
 </>
 generalbass
-@@@LINK=Generalbaß
+@@@LINK=Generalbass
 </>
 generalbaß
 @@@LINK=Generalbaß
@@ -570,7 +570,7 @@ genesen
 @@@LINK=genesen1
 </>
 genesen
-@@@LINK=genesen2
+@@@LINK=genesen1
 </>
 genesen1
 <div class="body_info">
@@ -687,10 +687,10 @@ genie
 @@@LINK=Genie1
 </>
 Genie
-@@@LINK=Genie2
+@@@LINK=Genie1
 </>
 genie
-@@@LINK=Genie2
+@@@LINK=Genie1
 </>
 Genie1
 <div class="body_info">
@@ -785,7 +785,7 @@ Genitiv
 </div>
 </>
 genitiv
-@@@LINK=语法2格
+@@@LINK=Genitiv
 </>
 genitivattribut
 @@@LINK=Genitivattribut
@@ -804,7 +804,7 @@ Genitivobjekt
 </div>
 </>
 genitivobjekt
-@@@LINK=语法2格宾语
+@@@LINK=Genitivobjekt
 </>
 genius
 @@@LINK=Genius
@@ -1005,7 +1005,9 @@ genugsam
 </div>
 </>
 genugsam
-@@@LINK=genügsam
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00018290"></a><div class="item_normal" id="id_00018290"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>nug<span class="kg_midasigo_gokosei">=</span>sam</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡənúːkzaːm</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">充分的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Genugsamkeit
 @@@LINK=Genügsamkeit
@@ -1035,7 +1037,7 @@ Genus
 </div>
 </>
 genus
-@@@LINK=语法性（语法上的）
+@@@LINK=Genus
 </>
 genuss
 @@@LINK=Genuss
@@ -1046,7 +1048,7 @@ Genuss
 </div>
 </>
 genuss
-@@@LINK=Genuß
+@@@LINK=Genuss
 </>
 Genusse
 @@@LINK=Genüsse
@@ -1831,13 +1833,13 @@ Gerade
 </div>
 </>
 gerade
-@@@LINK=gerade1
+@@@LINK=Gerade
 </>
 gerade
-@@@LINK=gerade2
+@@@LINK=Gerade
 </>
 gerade
-@@@LINK=gerade3
+@@@LINK=Gerade
 </>
 gerade1
 <div class="body_info">
@@ -1990,16 +1992,16 @@ Gerat
 @@@LINK=Gerät
 </>
 gerat
-@@@LINK=Gerät
+@@@LINK=ergerät
 </>
 geraten
 @@@LINK=geraten1
 </>
 geraten
-@@@LINK=geraten2
+@@@LINK=geraten1
 </>
 geraten
-@@@LINK=geraten3
+@@@LINK=geraten1
 </>
 geraten1
 <div class="body_info">
@@ -2284,10 +2286,10 @@ gericht
 @@@LINK=Gericht1
 </>
 Gericht
-@@@LINK=Gericht2
+@@@LINK=Gericht1
 </>
 gericht
-@@@LINK=Gericht2
+@@@LINK=Gericht1
 </>
 Gericht1
 <div class="body_info">
@@ -2755,7 +2757,7 @@ geronnen
 @@@LINK=geronnen1
 </>
 geronnen
-@@@LINK=geronnen2
+@@@LINK=geronnen1
 </>
 geronnen1
 <div class="body_info">
@@ -2952,7 +2954,7 @@ Gerundivum
 @@@LINK=语法将来被动分词
 </>
 gerundivum
-@@@LINK=语法将来被动分词
+@@@LINK=Gerundiv
 </>
 gerungen
 <div class="body_info">
@@ -3010,7 +3012,7 @@ Geräusch
 </>
 Geräusch
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00018428"></a><div class="item_normal" id="id_00018428"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ge<span class="kg_wake">･</span>räusch<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡər<span class="mj_tie">ɔ́y</span>ʃ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">狩</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（鹿、野猪等的）内脏<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00018427"></a><div class="item_normal" id="id_00018427"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Ge<span class="kg_wake">･</span>räusch<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030568.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡər<span class="mj_tie">ɔ́y</span>ʃ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">物体声音</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">噪声<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00018427_Y001"></a><div class="mean_yoreiyaku" id="id_00018427_Y001"><span class="yorei_box"><span class="scope_yorei">ein verdächtiges <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">奇怪的声响。</span></span></span></div><a name="00018427_Y002"></a><div class="mean_yoreiyaku" id="id_00018427_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Geräusche</span> machen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">发出声响。</span></span></span></div><a name="00018427_Y003"></a><div class="mean_yoreiyaku" id="id_00018427_Y003"><span class="yorei_box"><span class="scope_yorei">mit viel <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>发出嘈杂的声响</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>装腔作势。</span></span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>rauschen<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 Geräuschkulisse
@@ -3072,7 +3074,9 @@ gesagt
 </div>
 </>
 gesagt
-@@@LINK=gesägt
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00018556"></a><div class="item_normal" id="id_00018556"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>sagt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəzáːkt</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://sagen" class="link">sagen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 gesalzen
 <div class="body_info">
@@ -3491,7 +3495,7 @@ geschaftsschluss
 @@@LINK=Geschäftsschluss
 </>
 geschaftsschluss
-@@@LINK=Geschäftsschluß
+@@@LINK=Geschäftsschluss
 </>
 Geschaftsschluß
 @@@LINK=Geschäftsschluß
@@ -3566,10 +3570,10 @@ Geschehen
 </div>
 </>
 geschehen
-@@@LINK=geschehen1
+@@@LINK=Geschehen
 </>
 geschehen
-@@@LINK=geschehen2
+@@@LINK=Geschehen
 </>
 geschehen1
 <div class="body_info">
@@ -3661,7 +3665,7 @@ Geschichtsbewusstsein
 </div>
 </>
 geschichtsbewusstsein
-@@@LINK=Geschichtsbewußtsein
+@@@LINK=Geschichtsbewusstsein
 </>
 geschichtsbewußtsein
 @@@LINK=Geschichtsbewußtsein
@@ -3718,10 +3722,10 @@ geschick
 @@@LINK=Geschick1
 </>
 Geschick
-@@@LINK=Geschick2
+@@@LINK=Geschick1
 </>
 geschick
-@@@LINK=Geschick2
+@@@LINK=Geschick1
 </>
 Geschick1
 <div class="body_info">

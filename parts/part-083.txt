@@ -357,7 +357,7 @@ Semikolon
 </div>
 </>
 semikolon
-@@@LINK=语法分号
+@@@LINK=Semikolon
 </>
 seminar
 @@@LINK=Seminar
@@ -804,7 +804,7 @@ Senne
 @@@LINK=Senne2
 </>
 senne
-@@@LINK=Senne2
+@@@LINK=Senn
 </>
 Senne2
 <div class="body_info">
@@ -1187,10 +1187,10 @@ sequester
 @@@LINK=Sequester1
 </>
 Sequester
-@@@LINK=Sequester2
+@@@LINK=Sequester1
 </>
 sequester
-@@@LINK=Sequester2
+@@@LINK=Sequester1
 </>
 Sequester1
 <div class="body_info">
@@ -1432,10 +1432,10 @@ service
 @@@LINK=Service1
 </>
 Service
-@@@LINK=Service2
+@@@LINK=Service1
 </>
 service
-@@@LINK=Service2
+@@@LINK=Service1
 </>
 Service1
 <div class="body_info">
@@ -2052,7 +2052,7 @@ Showbusiness
 </div>
 </>
 showbusiness
-@@@LINK=Showbusineß
+@@@LINK=Showbusiness
 </>
 showbusineß
 @@@LINK=Showbusineß
@@ -2304,7 +2304,7 @@ Sicherheitsschloss
 </div>
 </>
 sicherheitsschloss
-@@@LINK=Sicherheitsschloß
+@@@LINK=Sicherheitsschloss
 </>
 sicherheitsschloß
 @@@LINK=Sicherheitsschloß
@@ -2468,22 +2468,22 @@ sie
 @@@LINK=Sie1
 </>
 sie
-@@@LINK=sie1
+@@@LINK=Sie1
 </>
 Sie
-@@@LINK=Sie2
+@@@LINK=Sie1
 </>
 sie
-@@@LINK=Sie2
+@@@LINK=Sie1
 </>
 sie
-@@@LINK=sie2
+@@@LINK=Sie1
 </>
 Sie
-@@@LINK=Sie3
+@@@LINK=Sie1
 </>
 sie
-@@@LINK=Sie3
+@@@LINK=Sie1
 </>
 Sie1
 <div class="body_info">
@@ -2535,10 +2535,10 @@ Sieben
 </div>
 </>
 sieben
-@@@LINK=sieben1
+@@@LINK=Sieben
 </>
 sieben
-@@@LINK=sieben2
+@@@LINK=Sieben
 </>
 sieben1
 <div class="body_info">
@@ -3221,7 +3221,7 @@ Silbe
 </div>
 </>
 silbe
-@@@LINK=语法音节
+@@@LINK=Silbe
 </>
 silbenmass
 @@@LINK=Silbenmaß
@@ -3254,7 +3254,7 @@ Silbentrennung
 </div>
 </>
 silbentrennung
-@@@LINK=语法音节划分法
+@@@LINK=Silbentrennung
 </>
 silber
 @@@LINK=Silber
@@ -3940,16 +3940,16 @@ single
 @@@LINK=Single1
 </>
 Single
-@@@LINK=Single2
+@@@LINK=Single1
 </>
 single
-@@@LINK=Single2
+@@@LINK=Single1
 </>
 Single
-@@@LINK=Single3
+@@@LINK=Single1
 </>
 single
-@@@LINK=Single3
+@@@LINK=Single1
 </>
 Single1
 <div class="body_info">
@@ -4007,7 +4007,7 @@ Singularetantum
 </div>
 </>
 singularetantum
-@@@LINK=语法单数名词
+@@@LINK=Singularetantum
 </>
 singularisch
 <div class="body_info">

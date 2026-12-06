@@ -295,7 +295,7 @@ Zivilprozess
 </div>
 </>
 zivilprozess
-@@@LINK=Zivilprozeß
+@@@LINK=Zivilprozess
 </>
 zivilprozessordnung
 @@@LINK=Zivilprozessordnung
@@ -484,10 +484,10 @@ zoll
 @@@LINK=Zoll1
 </>
 Zoll
-@@@LINK=Zoll2
+@@@LINK=Zoll1
 </>
 zoll
-@@@LINK=Zoll2
+@@@LINK=Zoll1
 </>
 Zoll1
 <div class="body_info">
@@ -1053,7 +1053,7 @@ zubekommen
 @@@LINK=zubekommen1
 </>
 zubekommen
-@@@LINK=zubekommen2
+@@@LINK=zubekommen1
 </>
 zubekommen1
 <div class="body_info">
@@ -1348,7 +1348,9 @@ zucken
 </div>
 </>
 zucken
-@@@LINK=zücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059324"></a><div class="item_normal" id="id_00059324"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>zu<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080500.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ᴜ́k(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h<span class="kg_sihai_comma">,</span></span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">twitch</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（无意识地）<span class="mj_em_gothicbold">微微一动</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">痉挛<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>发生<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">抽搐<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">僵硬<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">微微动一下<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059324_Y001"></a><div class="mean_yoreiyaku" id="id_00059324_Y001"><span class="yorei_box"><span class="scope_yorei">Seine Hand <span class="mj_em_ita">zuckte</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他的手微微一动。</span></span></span></div><a name="00059324_Y002"></a><div class="mean_yoreiyaku" id="id_00059324_Y002"><span class="yorei_box"><span class="scope_yorei">Ihre Lippen <span class="mj_em_ita">zuckten</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">她的嘴唇微微颤抖着。</span></span></span></div><a name="00059324_Y003"></a><div class="mean_yoreiyaku" id="id_00059324_Y003"><span class="yorei_box"><span class="scope_yorei">mit den Achseln <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">耸肩（表示漠不关心、拒绝等）。</span></span></span></div><a name="00059324_Y004"></a><div class="mean_yoreiyaku" id="id_00059324_Y004"><span class="yorei_box"><span class="scope_yorei">ohne mit der Wimper zu <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">平静地<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>连一根睫毛都不动一下<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00059324_Y005"></a><div class="mean_yoreiyaku" id="id_00059324_Y005"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以非人称方式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Es <span class="mj_em_ita">zuckte</span> um seinen Mund.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他的嘴角抽搐了一下。</span></span></span></div><a name="00059324_Y006"></a><div class="mean_yoreiyaku" id="id_00059324_Y006"><span class="yorei_box"><span class="scope_yorei">Es <span class="mj_em_ita">zuckt</span> ihm in den Händen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">den Fäusten</span><span class="kg_iikae_box_par">）</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（想揍对方一顿）他手痒痒的。</span></span></span></div><a name="00059324_Y007"></a><div class="mean_yoreiyaku" id="id_00059324_Y007"><span class="yorei_box"><span class="scope_yorei">Es <span class="mj_em_ita">zuckt</span> ihm in den Beinen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">den Füßen</span><span class="kg_iikae_box_par">）</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（想跳起来）他觉得脚痒痒的，坐不住。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（光等）<span class="mj_em_gothicbold">闪闪发亮</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">一闪<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（火焰等）熊熊燃烧<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059324_Y008"></a><div class="mean_yoreiyaku" id="id_00059324_Y008"><span class="yorei_box"><span class="scope_yorei">Blitze <span class="mj_em_ita">zuckten</span> am Himmel.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">天空中闪过一道闪电。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与表示方向的词语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">迅速地动起来（跑、疾跑）</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（想法等）灵光一现<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（痛苦之类）倏地掠过<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059324_Y009"></a><div class="mean_yoreiyaku" id="id_00059324_Y009"><span class="yorei_box"><span class="scope_yorei">Seine Hand <span class="mj_em_ita">zuckte</span> zur Waffe.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他的手迅速抓住了武器。</span></span></span></div><a name="00059324_Y010"></a><div class="mean_yoreiyaku" id="id_00059324_Y010"><span class="yorei_box"><span class="scope_yorei">Ein Gedanke <span class="mj_em_ita">zuckte</span> durch seinen Kopf.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">一个念头突然闪现在他的脑海里。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">zucken</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（身体）微微一抽动（一抽一抽地动）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059324_Y011"></a><div class="mean_yoreiyaku" id="id_00059324_Y011"><span class="yorei_box"><span class="scope_yorei">die Achseln <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">die Schultern</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">耸肩。</span></span></span></div></div></div></div></div></div></div>
+</div>
 </>
 zucker
 @@@LINK=Zucker
@@ -1391,7 +1393,7 @@ Zuckerguss
 </div>
 </>
 zuckerguss
-@@@LINK=Zuckerguß
+@@@LINK=Zuckerguss
 </>
 zuckerguß
 @@@LINK=Zuckerguß
@@ -1766,7 +1768,7 @@ Zufluss
 </div>
 </>
 zufluss
-@@@LINK=Zufluß
+@@@LINK=Zufluss
 </>
 zuflustern
 @@@LINK=zuflüstern
@@ -1948,10 +1950,10 @@ zug
 @@@LINK=Zug1
 </>
 Zug
-@@@LINK=Zug2
+@@@LINK=Zug1
 </>
 zug
-@@@LINK=Zug2
+@@@LINK=Zug1
 </>
 Zug1
 <div class="body_info">
@@ -2333,7 +2335,7 @@ zugestanden
 @@@LINK=zugestanden1
 </>
 zugestanden
-@@@LINK=zugestanden2
+@@@LINK=zugestanden1
 </>
 zugestanden1
 <div class="body_info">
@@ -2502,7 +2504,9 @@ zugig
 </div>
 </>
 zugig
-@@@LINK=zügig
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059498"></a><div class="item_normal" id="id_00059498"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">zu<span class="kg_wake">･</span>gig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212228.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>úːɡɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">缝隙风钻进来<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">风穿行而过<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 zugkraft
 @@@LINK=Zugkraft
@@ -2789,7 +2793,7 @@ zuhanden
 @@@LINK=zuhanden1
 </>
 zuhanden
-@@@LINK=zuhanden2
+@@@LINK=zuhanden1
 </>
 zuhanden1
 <div class="body_info">
@@ -3370,10 +3374,12 @@ Zunder
 </div>
 </>
 Zunder
-@@@LINK=Zünder
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00059628"></a><div class="item_normal" id="id_00059628"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Zun<span class="kg_wake">･</span>der</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00212234.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ᴜ́ndɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">火山口<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军</span><span class="kg_senmon_box_par">〗</span></span>炮击<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00059628_Y001"></a><div class="mean_yoreiyaku" id="id_00059628_Y001"><span class="yorei_box"><span class="scope_yorei">Das brennt wie <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那个很容易燃烧。</span></span></span></div><a name="00059628_Y002"></a><div class="mean_yoreiyaku" id="id_00059628_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span> geben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>狠狠地殴打一顿</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>严厉斥责，谩骂</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅲ<span class="kg_yoyaku_kubun_par">)</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>催促。</span></span></span></span></div><a name="00059628_Y003"></a><div class="mean_yoreiyaku" id="id_00059628_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> bekommen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">kriegen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>被狠狠揍一顿</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>遭到狠狠训斥，被破口大骂</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅲ<span class="kg_yoyaku_kubun_par">)</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军队</span><span class="kg_senmon_box_par">〗</span></span>遭到炮击。</span></span></span></span></div><a name="00059628_Y004"></a><div class="mean_yoreiyaku" id="id_00059628_Y004"><span class="yorei_box"><span class="scope_yorei">Es gibt <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>我非揍你一顿不可！</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军队</span><span class="kg_senmon_box_par">〗</span></span>要挨炮火了。</span></span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">冶金</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（在锻造过程中剥落的）氧化层<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">尺度<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>zünden<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 zunder
-@@@LINK=Zünder
+@@@LINK=Zunder
 </>
 Zundholz
 @@@LINK=Zündholz
@@ -3418,7 +3424,7 @@ zundschloss
 @@@LINK=Zündschloss
 </>
 zundschloss
-@@@LINK=Zündschloß
+@@@LINK=Zündschloss
 </>
 Zundschloß
 @@@LINK=Zündschloß
@@ -3539,7 +3545,7 @@ Zungenkuss
 </div>
 </>
 zungenkuss
-@@@LINK=Zungenkuß
+@@@LINK=Zungenkuss
 </>
 zungenkuß
 @@@LINK=Zungenkuß

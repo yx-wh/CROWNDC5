@@ -171,7 +171,7 @@ halt
 @@@LINK=erhält
 </>
 halt
-@@@LINK=Halt
+@@@LINK=erhält
 </>
 Halt
 <div class="body_info">
@@ -179,10 +179,10 @@ Halt
 </div>
 </>
 halt
-@@@LINK=halt1
+@@@LINK=erhält
 </>
 halt
-@@@LINK=halt2
+@@@LINK=erhält
 </>
 halt1
 <div class="body_info">
@@ -412,10 +412,12 @@ Hammer
 </div>
 </>
 Hammer
-@@@LINK=Hämmer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020722"></a><div class="item_normal" id="id_00020722"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Ham<span class="kg_wake">･</span>mer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040020.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">hámɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Hämmer</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɛ́mɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">hammer</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Hämmerchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Hämmerlein</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">锤子</span> （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Werkzeug" class="link">Werkzeug<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020722_Y001"></a><div class="mean_yoreiyaku" id="id_00020722_Y001"><span class="yorei_box"><span class="scope_yorei">mit dem <span class="kg_midasisoto">～</span> einen Nagel einschlagen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用锤子把钉子<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>敲进去。</span></span></span></div><a name="00020722_Y002"></a><div class="mean_yoreiyaku" id="id_00020722_Y002"><span class="yorei_box"><span class="scope_yorei">zwischen <span class="kg_midasisoto">～</span> und Amboss geraten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">陷入困境<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>进入锤子与铁砧之间<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div><a name="00020722_Y003"></a><div class="mean_yoreiyaku" id="id_00020722_Y003"><span class="yorei_box"><span class="scope_yorei">Amboss oder <span class="kg_midasisoto">～</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">是支配他人，还是被他人支配？<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>是成为被打的一方，还是转而成为打人的一方？<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div><a name="00020722_Y004"></a><div class="mean_yoreiyaku" id="id_00020722_Y004"><span class="yorei_box"><span class="scope_yorei">unter den <span class="kg_midasisoto">～</span> kommen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">将被拍卖。</span></span></span></div><a name="00020722_Y005"></a><div class="mean_yoreiyaku" id="id_00020722_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> unter den <span class="kg_midasisoto">～</span> bringen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">将<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>拿去拍卖。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（竞技用）锤子<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（钢琴的）土<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（中耳的）锤骨<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 hammer
-@@@LINK=Hämmer
+@@@LINK=Hammer
 </>
 hammerklavier
 @@@LINK=Hammerklavier
@@ -628,14 +630,16 @@ handel
 </>
 Handel
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020753"></a><div class="item_normal" id="id_00020753"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Han<span class="kg_wake">･</span>del<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hánd(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Händel</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɛ́nd(ə)l</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通常以复数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">争执<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">吵架<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">诉讼<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020753_Y001"></a><div class="mean_yoreiyaku" id="id_00020753_Y001"><span class="yorei_box"><span class="scope_yorei">mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="mj_em_ita">Händel</span> suchen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>挑起争斗。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020752"></a><div class="item_normal" id="id_00020752"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Han<span class="kg_wake">･</span>del<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040022.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">hánd(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">trade</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Geschäft</span></span>）<span class="mj_em_gothicbold">商业</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">生意<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">贸易</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通商<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y001"></a><div class="mean_yoreiyaku" id="id_00020752_Y001"><span class="yorei_box"><span class="scope_yorei">der überseeische <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">海外贸易。</span></span></span></div><a name="00020752_Y002"></a><div class="mean_yoreiyaku" id="id_00020752_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> und Gewerbe</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">工商业。</span></span></span></div><a name="00020752_Y003"></a><div class="mean_yoreiyaku" id="id_00020752_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> treiben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">做生意。</span></span></span></div><a name="00020752_Y004"></a><div class="mean_yoreiyaku" id="id_00020752_Y004"><span class="yorei_box"><span class="scope_yorei">Diese Geräte sind nicht mehr im <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这些器具已经不再销售了。</span></span></span></div><a name="00020752_Y005"></a><div class="mean_yoreiyaku" id="id_00020752_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> in den <span class="kg_midasisoto">～</span> bringen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>拿出来卖。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">商业交易</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">商务洽谈<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">买卖合同<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y006"></a><div class="mean_yoreiyaku" id="id_00020752_Y006"><span class="yorei_box"><span class="scope_yorei">mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> einen <span class="kg_midasisoto">～</span> abschließen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">与<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>订立买卖合同。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Laden</span></span>）商店<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y007"></a><div class="mean_yoreiyaku" id="id_00020752_Y007"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> aufmachen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">开店（开始）。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 Handel
-@@@LINK=Händel
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020752"></a><div class="item_normal" id="id_00020752"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Han<span class="kg_wake">･</span>del<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040022.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">hánd(ə)l</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">trade</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Geschäft</span></span>）<span class="mj_em_gothicbold">商业</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">生意<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">贸易</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通商<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y001"></a><div class="mean_yoreiyaku" id="id_00020752_Y001"><span class="yorei_box"><span class="scope_yorei">der überseeische <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">海外贸易。</span></span></span></div><a name="00020752_Y002"></a><div class="mean_yoreiyaku" id="id_00020752_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> und Gewerbe</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">工商业。</span></span></span></div><a name="00020752_Y003"></a><div class="mean_yoreiyaku" id="id_00020752_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> treiben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">做生意。</span></span></span></div><a name="00020752_Y004"></a><div class="mean_yoreiyaku" id="id_00020752_Y004"><span class="yorei_box"><span class="scope_yorei">Diese Geräte sind nicht mehr im <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这些器具已经不再销售了。</span></span></span></div><a name="00020752_Y005"></a><div class="mean_yoreiyaku" id="id_00020752_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> in den <span class="kg_midasisoto">～</span> bringen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>拿出来卖。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">商业交易</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">商务洽谈<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">买卖合同<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y006"></a><div class="mean_yoreiyaku" id="id_00020752_Y006"><span class="yorei_box"><span class="scope_yorei">mit <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> einen <span class="kg_midasisoto">～</span> abschließen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">与<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>订立买卖合同。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Laden</span></span>）商店<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020752_Y007"></a><div class="mean_yoreiyaku" id="id_00020752_Y007"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> aufmachen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">开店（开始）。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 handel
-@@@LINK=Händel
+@@@LINK=Handel
 </>
 Handel2
 @@@LINK=Handel
@@ -1116,7 +1120,7 @@ Handkuss
 </div>
 </>
 handkuss
-@@@LINK=Handkuß
+@@@LINK=Handkuss
 </>
 handkuß
 @@@LINK=Handkuß
@@ -1202,7 +1206,7 @@ Handlungspassiv
 </div>
 </>
 handlungspassiv
-@@@LINK=语法动作被动
+@@@LINK=Handlungspassiv
 </>
 handlungsweise
 @@@LINK=Handlungsweise
@@ -2261,7 +2265,7 @@ hartz
 </>
 Hartz
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020974"></a><div class="item_normal" id="id_00020974"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hartz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hár<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无冠词<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">劳动力市场改革法案<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">失业救济金法<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_sansho_gogi">❶</span>（基于……的）失业救济金<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020974_Y001"></a><div class="mean_yoreiyaku" id="id_00020974_Y001"><span class="yorei_box"><span class="scope_yorei">Er bekommt <span class="kg_midasisoto">～</span> IV.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他正在领取失业救济金。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>源自提案人大众汽车董事长彼得·哈茨之名<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020974"></a><div class="item_normal" id="id_00020974"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hartz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hár<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无冠词<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">劳动力市场改革法案<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">失业救济金法<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（基于<span class="kg_sansho_gogi">❶</span>的）失业救济金<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020974_Y001"></a><div class="mean_yoreiyaku" id="id_00020974_Y001"><span class="yorei_box"><span class="scope_yorei">Er bekommt <span class="kg_midasisoto">～</span> IV.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他正在领取失业救济金。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>源自提案人大众汽车董事长彼得·哈茨之名<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 harz
@@ -2271,7 +2275,7 @@ Harz
 @@@LINK=Harz1
 </>
 harz
-@@@LINK=Harz1
+@@@LINK=derHarz
 </>
 Harz1
 <div class="body_info">
@@ -2335,7 +2339,7 @@ haschen
 @@@LINK=haschen1
 </>
 haschen
-@@@LINK=haschen2
+@@@LINK=haschen1
 </>
 haschen1
 <div class="body_info">
@@ -2385,7 +2389,7 @@ Haselnuss
 </div>
 </>
 haselnuss
-@@@LINK=Haselnuß
+@@@LINK=Haselnuss
 </>
 haselnuß
 @@@LINK=Haselnuß
@@ -2457,7 +2461,7 @@ Hass
 </div>
 </>
 hass
-@@@LINK=Haß
+@@@LINK=Hass
 </>
 hassen
 <div class="body_info">
@@ -2498,7 +2502,7 @@ hast
 @@@LINK=du hast
 </>
 hast
-@@@LINK=Hast
+@@@LINK=du hast
 </>
 Hast
 <div class="body_info">
@@ -2537,7 +2541,9 @@ hatte
 </div>
 </>
 hatte
-@@@LINK=hätte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00021016"></a><div class="item_normal" id="id_00021016"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hat<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1114.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">hátə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://haben" class="link">haben</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 hattrick
 @@@LINK=Hattrick
@@ -2890,10 +2896,10 @@ hauptmann
 @@@LINK=Hauptmann1
 </>
 Hauptmann
-@@@LINK=Hauptmann2
+@@@LINK=Hauptmann1
 </>
 hauptmann
-@@@LINK=Hauptmann2
+@@@LINK=Hauptmann1
 </>
 Hauptmann1
 <div class="body_info">
@@ -2997,7 +3003,7 @@ Hauptsatz
 </div>
 </>
 hauptsatz
-@@@LINK=语法主句
+@@@LINK=Hauptsatz
 </>
 hauptschlagader
 @@@LINK=Hauptschlagader
@@ -3102,7 +3108,7 @@ Hauptverb
 </div>
 </>
 hauptverb
-@@@LINK=语法实义动词
+@@@LINK=Hauptverb
 </>
 hauptverhandlung
 @@@LINK=Hauptverhandlung

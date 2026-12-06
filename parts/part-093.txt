@@ -61,10 +61,10 @@ ton
 @@@LINK=Ton1
 </>
 Ton
-@@@LINK=Ton2
+@@@LINK=Ton1
 </>
 ton
-@@@LINK=Ton2
+@@@LINK=Ton1
 </>
 Ton1
 <div class="body_info">
@@ -627,10 +627,10 @@ tor
 @@@LINK=Tor1
 </>
 Tor
-@@@LINK=Tor2
+@@@LINK=Tor1
 </>
 tor
-@@@LINK=Tor2
+@@@LINK=Tor1
 </>
 Tor1
 <div class="body_info">
@@ -659,7 +659,7 @@ Toresschluss
 </div>
 </>
 toresschluss
-@@@LINK=Toresschluß
+@@@LINK=Toresschluss
 </>
 toresschluß
 @@@LINK=Toresschluß
@@ -866,7 +866,7 @@ Torschlusspanik
 </div>
 </>
 torschlusspanik
-@@@LINK=Torschlußpanik
+@@@LINK=Torschlusspanik
 </>
 torschlußpanik
 @@@LINK=Torschlußpanik
@@ -2169,7 +2169,7 @@ trans-europ-express
 </>
 Trans-Europ-Express
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049019"></a><div class="item_normal" id="id_00049019"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Trans-Eu<span class="kg_wake">･</span>rop-Ex<span class="kg_wake">･</span>press</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">trans<span class="kg_haretuon">|</span><span class="mj_tie">ɔy</span>róːp<span class="kg_haretuon">|</span>ɛksprɛs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>züge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…<span class="mj_tie">ts</span>yːɡə</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">欧洲国际特快列车 （<span class="kg_logo_ryaku">略</span>TEE。仅由一等车厢组成的编组，在20世纪后半叶曾活跃使用。<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049019"></a><div class="item_normal" id="id_00049019"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Trans-Eu<span class="kg_wake">･</span>rop-Ex<span class="kg_wake">･</span>press</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">trans<span class="kg_haretuon">|</span><span class="mj_tie">ɔy</span>róːp<span class="kg_haretuon">|</span>ɛksprɛs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>züge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…<span class="mj_tie">ts</span>yːɡə</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">欧洲国际特快列车 （<span class="kg_logo_ryaku">略</span>TEE。仅由一等车厢组成的编组，在20世纪后半叶曾活跃使用）。<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 transfer
@@ -3038,10 +3038,10 @@ treff
 @@@LINK=Treff1
 </>
 Treff
-@@@LINK=Treff2
+@@@LINK=Treff1
 </>
 treff
-@@@LINK=Treff2
+@@@LINK=Treff1
 </>
 Treff1
 <div class="body_info">

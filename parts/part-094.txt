@@ -348,10 +348,10 @@ triton
 @@@LINK=Triton1
 </>
 Triton
-@@@LINK=Triton2
+@@@LINK=Triton1
 </>
 triton
-@@@LINK=Triton2
+@@@LINK=Triton1
 </>
 Triton1
 <div class="body_info">
@@ -375,7 +375,7 @@ tritt
 @@@LINK=er tritt1
 </>
 tritt
-@@@LINK=Tritt
+@@@LINK=er tritt1
 </>
 Tritt
 <div class="body_info">
@@ -383,7 +383,7 @@ Tritt
 </div>
 </>
 tritt
-@@@LINK=tritt2
+@@@LINK=er tritt1
 </>
 tritt2
 <div class="body_info">
@@ -1135,7 +1135,7 @@ Tross
 </div>
 </>
 tross
-@@@LINK=Troß
+@@@LINK=Tross
 </>
 trosse
 @@@LINK=Trosse
@@ -1345,7 +1345,7 @@ Trub
 </div>
 </>
 trub
-@@@LINK=trüb
+@@@LINK=Trub
 </>
 trube
 @@@LINK=trüb
@@ -1409,7 +1409,7 @@ Truchsess
 </div>
 </>
 truchsess
-@@@LINK=Truchseß
+@@@LINK=Truchsess
 </>
 truchseß
 @@@LINK=Truchseß
@@ -1466,7 +1466,7 @@ Trugschluss
 </div>
 </>
 trugschluss
-@@@LINK=Trugschluß
+@@@LINK=Trugschluss
 </>
 trugschluß
 @@@LINK=Trugschluß
@@ -1499,7 +1499,7 @@ Trumm
 @@@LINK=Trumm2
 </>
 trumm
-@@@LINK=Trumm2
+@@@LINK=Trum
 </>
 Trumm2
 <div class="body_info">
@@ -1813,7 +1813,7 @@ Tränke
 </>
 Tränke
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049013"></a><div class="item_normal" id="id_00049013"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Trän<span class="kg_wake">･</span>ke<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">trɛ́ŋkə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（家畜的）饮水处<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049012"></a><div class="item_normal" id="id_00049012"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Trän<span class="kg_wake">･</span>ke<span class="kg_hw_hnum">1</span></span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">复</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://Trank" class="link">Trank</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 tränke
@@ -2105,7 +2105,7 @@ tschuss
 @@@LINK=tschüs
 </>
 tschuss
-@@@LINK=tschüß
+@@@LINK=tschüs
 </>
 tschus, tschuss
 @@@LINK=tschüs
@@ -2520,7 +2520,7 @@ tunika
 </>
 Tunika
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049573"></a><div class="item_normal" id="id_00049573"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tu<span class="kg_wake">･</span>ni<span class="kg_wake">･</span>ka</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">túːnika</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Tuniken</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…k(ə)n</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">服</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">束腰外衣（<span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span>稍长款的女式夹克；<span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">史</span><span class="kg_senmon_box_par">〗</span></span>古罗马时期的内衣<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049573"></a><div class="item_normal" id="id_00049573"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tu<span class="kg_wake">･</span>ni<span class="kg_wake">･</span>ka</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">túːnika</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Tuniken</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…k(ə)n</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">服</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">束腰外衣（<span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span>稍长款的女式夹克；<span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">史</span><span class="kg_senmon_box_par">〗</span></span>古罗马时期的内衣<span class="kg_yakugo_period">）。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 tunke
@@ -2838,10 +2838,10 @@ Turnen
 </div>
 </>
 turnen
-@@@LINK=turnen1
+@@@LINK=Turnen
 </>
 turnen
-@@@LINK=turnen2
+@@@LINK=Turnen
 </>
 turnen1
 <div class="body_info">
@@ -3079,7 +3079,7 @@ tuschen
 @@@LINK=tuschen1
 </>
 tuschen
-@@@LINK=tuschen2
+@@@LINK=tuschen1
 </>
 tuschen1
 <div class="body_info">
@@ -3121,10 +3121,12 @@ Tute
 </div>
 </>
 Tute
-@@@LINK=Tüte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049659"></a><div class="item_normal" id="id_00049659"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tu<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">túːtə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（汽车等的）警笛<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">喇叭<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Tüte</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>方言<span class="kg_hosokusetumei_par">｠</span></span>纸袋<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 tute
-@@@LINK=Tüte
+@@@LINK=Tute
 </>
 tuten
 <div class="body_info">
@@ -3856,7 +3858,7 @@ türmen
 </>
 türmen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049615"></a><div class="item_normal" id="id_00049615"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">tür<span class="kg_wake">･</span>men<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">tʏ́rmən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">fliehen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>逃跑<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00049615_Y001"></a><div class="mean_yoreiyaku" id="id_00049615_Y001"><span class="yorei_box"><span class="scope_yorei">Er ist aus dem Gefängnis <span class="mj_em_ita">getürmt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他从监狱里逃跑了。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00049614"></a><div class="item_normal" id="id_00049614"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>tür<span class="kg_wake">･</span>men<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211523.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">tʏ́rmən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">累积（搭建）起来</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00049614_Y001"></a><div class="mean_yoreiyaku" id="id_00049614_Y001"><span class="yorei_box"><span class="scope_yorei">die Bücher zu einem großen Haufen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把书高高摞起来。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">türmen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">层层叠加</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00049614_Y002"></a><div class="mean_yoreiyaku" id="id_00049614_Y002"><span class="yorei_box"><span class="scope_yorei">Die Akten <span class="mj_em_ita">türmen</span> <span class="mj_em_ita">sich</span> auf dem Tisch.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">文件在桌子上堆成了小山。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（山等）<span class="mj_em_gothicbold">巍然耸立</span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
 </div>
 </>
 Türmer
@@ -3913,10 +3915,10 @@ U
 </div>
 </>
 u
-@@@LINK=u, U
+@@@LINK=U
 </>
 u
-@@@LINK=ü
+@@@LINK=U
 </>
 u.
 <div class="body_info">

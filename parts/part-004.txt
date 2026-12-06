@@ -90,7 +90,7 @@ Apostroph
 </div>
 </>
 apostroph
-@@@LINK=语法撇号
+@@@LINK=Apostroph
 </>
 apostrophieren
 <div class="body_info">
@@ -164,7 +164,7 @@ Appellativ
 </div>
 </>
 appellativ
-@@@LINK=语法普通名词
+@@@LINK=Appellativ
 </>
 appellieren
 <div class="body_info">
@@ -251,7 +251,7 @@ Apposition
 </div>
 </>
 apposition
-@@@LINK=语法同位语
+@@@LINK=Apposition
 </>
 appretieren
 <div class="body_info">
@@ -397,10 +397,10 @@ ar
 @@@LINK=Ar1
 </>
 Ar
-@@@LINK=Ar2
+@@@LINK=Ar1
 </>
 ar
-@@@LINK=Ar2
+@@@LINK=Ar1
 </>
 Ar1
 <div class="body_info">
@@ -1877,7 +1877,7 @@ Artikel
 </div>
 </>
 artikel
-@@@LINK=语法冠词
+@@@LINK=Artikel
 </>
 artikulation
 @@@LINK=Artikulation
@@ -2045,13 +2045,13 @@ As
 @@@LINK=As2
 </>
 as
-@@@LINK=As2
+@@@LINK=as, As1
 </>
 As
-@@@LINK=As3
+@@@LINK=As2
 </>
 as
-@@@LINK=As3
+@@@LINK=as, As1
 </>
 As2
 <div class="body_info">
@@ -2299,7 +2299,7 @@ Ass
 </div>
 </>
 ass
-@@@LINK=aß
+@@@LINK=Ass
 </>
 asse
 @@@LINK=äße
@@ -2792,7 +2792,7 @@ ather
 @@@LINK=Äther1
 </>
 ather
-@@@LINK=Äther2
+@@@LINK=Äther1
 </>
 atherisch
 @@@LINK=ätherisch
@@ -3254,7 +3254,7 @@ Attribut
 </div>
 </>
 attribut
-@@@LINK=语法附加语
+@@@LINK=Attribut
 </>
 attributiv
 <div class="body_info">
@@ -3270,7 +3270,7 @@ Attributsatz
 </div>
 </>
 attributsatz
-@@@LINK=语法附加语句
+@@@LINK=Attributsatz
 </>
 at-zeichen
 @@@LINK=At-Zeichen
@@ -3286,7 +3286,9 @@ atzen
 </div>
 </>
 atzen
-@@@LINK=ätzen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002884"></a><div class="item_normal" id="id_00002884"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">at<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">á<span class="mj_tie">ts</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">füttern<span class="hnum_box"><span class="mj_hnum">1</span></span></span></span>）</span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">狩</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>给［雏鸟］喂食<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>给予<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>）给食物<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 atzend
 @@@LINK=ätzend
@@ -3309,7 +3311,7 @@ Atzung
 </div>
 </>
 atzung
-@@@LINK=Ätzung
+@@@LINK=Atzung
 </>
 Au
 <div class="body_info">
@@ -3455,7 +3457,7 @@ aufbekommen
 @@@LINK=aufbekommen1
 </>
 aufbekommen
-@@@LINK=aufbekommen2
+@@@LINK=aufbekommen1
 </>
 aufbekommen1
 <div class="body_info">
@@ -3643,7 +3645,9 @@ aufdrucken
 </div>
 </>
 aufdrucken
-@@@LINK=aufdrücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00002945"></a><div class="item_normal" id="id_00002945"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">auf<img src="bunri.png" alt="|" class="ico_bunri">dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>fdrᴜk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（给印章等）盖章<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（将图案等）印刷<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 aufdrängen
 <div class="body_info">
@@ -3873,7 +3877,7 @@ Aufforderung
 </div>
 </>
 aufforderung
-@@@LINK=语法要求式引语
+@@@LINK=Aufforderung
 </>
 aufforderungssatz
 @@@LINK=Aufforderungssatz
@@ -3884,7 +3888,7 @@ Aufforderungssatz
 </div>
 </>
 aufforderungssatz
-@@@LINK=语法命令句
+@@@LINK=Aufforderungssatz
 </>
 aufforsten
 <div class="body_info">

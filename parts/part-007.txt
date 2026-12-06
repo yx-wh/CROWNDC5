@@ -198,7 +198,9 @@ außer
 </div>
 </>
 außer
-@@@LINK=äußer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004049"></a><div class="item_normal" id="id_00004049"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>au<span class="kg_wake">･</span>ßer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00010481.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">介</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与第三格连用；在特定固定短语中与第二格连用；表示状态变化时与第四格连用<span class="kg_hosokusetumei_par">｠</span></span><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">out of</span></span></span><span class="kg_betukei_box_par">）</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>空间的<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…之外（在…之中）</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y001"></a><div class="mean_yoreiyaku" id="id_00004049_Y001"><span class="yorei_box"><span class="scope_yorei">Er ist <span class="kg_midasisoto">～</span> Haus<span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">e</span><span class="kg_shoryaku_box_par">］</span></span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他不在家，出去了。</span></span></span></div><a name="00004049_Y002"></a><div class="mean_yoreiyaku" id="id_00004049_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Sichtweite sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不在视野内。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00004049_Y003"></a><div class="mean_yoreiyaku" id="id_00004049_Y003"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>在短语中为第二格<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Landes gehen <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">leben</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">去国外（在国外生活）。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>时间的<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…以外的时候<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y004"></a><div class="mean_yoreiyaku" id="id_00004049_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> der Zeit kommen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在工作时间之外（在不方便的时候）来。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>表示在范围之外；与表示状态变化的 bringen、setzen、stellen 等连用时，与第四格连用<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…之外（在…之外）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…摆脱<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">处于…不存在的状态（下）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y005"></a><div class="mean_yoreiyaku" id="id_00004049_Y005"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与第三格<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Atem sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">气喘吁吁。</span></span></span></div><a name="00004049_Y006"></a><div class="mean_yoreiyaku" id="id_00004049_Y006"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Betrieb sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">正在停业中。</span></span></span></div><a name="00004049_Y007"></a><div class="mean_yoreiyaku" id="id_00004049_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Dienst</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">已退役 （<span class="kg_logo_ryaku">略</span>a.D.）.</span></span></span></div><a name="00004049_Y008"></a><div class="mean_yoreiyaku" id="id_00004049_Y008"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> Frage stehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">根本不在考虑范围之内。</span></span></span></div><a name="00004049_Y009"></a><div class="mean_yoreiyaku" id="id_00004049_Y009"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">aller</span><span class="kg_shoryaku_box_par">］</span></span> Gefahr sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">已脱离危机。</span></span></span></div><a name="00004049_Y010"></a><div class="mean_yoreiyaku" id="id_00004049_Y010"><span class="yorei_box"><span class="scope_yorei">Das Geld ist <span class="kg_midasisoto">～</span> Kurs.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这种钱已经不流通了。</span></span></span></div><a name="00004049_Y011"></a><div class="mean_yoreiyaku" id="id_00004049_Y011"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">allem</span><span class="kg_shoryaku_box_par">］</span></span> Zweifel stehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">毫无疑问。</span></span></span></div><a name="00004049_Y012"></a><div class="mean_yoreiyaku" id="id_00004049_Y012"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> Acht lassen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不在意<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00004049_Y013"></a><div class="mean_yoreiyaku" id="id_00004049_Y013"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与4格<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> alle Fassung bringen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">让<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>彻底暴怒<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div><a name="00004049_Y014"></a><div class="mean_yoreiyaku" id="id_00004049_Y014"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> jeden Zweifel setzen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">确保就<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>而言，不会产生任何疑义。</span></span></span></div><a name="00004049_Y015"></a><div class="mean_yoreiyaku" id="id_00004049_Y015"><span class="yorei_box"><span class="scope_yorei">ein Schiff <span class="kg_midasisoto">～</span> Dienst stellen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把船报废。</span></span></span></div></div></div></div><div class="mean_gogi"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>表示除外；与第三格<span class="kg_hosokusetumei_par">｠</span></span><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">except</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…除外</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…之外是<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…以外<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y016"></a><div class="mean_yoreiyaku" id="id_00004049_Y016"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与 all、jeder 或 nichts、niemand 等类似<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Ich esse <span class="mj_em_gothicbold">alles</span> gern <span class="kg_midasisoto">～</span> Fisch.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了鱼，我什么都喜欢。</span></span></span></div><a name="00004049_Y017"></a><div class="mean_yoreiyaku" id="id_00004049_Y017"><span class="yorei_box"><span class="scope_yorei">Alle <span class="kg_midasisoto">～</span> ihm haben das verstanden.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了他，其他人都明白这个了。</span></span></span></div><a name="00004049_Y018"></a><div class="mean_yoreiyaku" id="id_00004049_Y018"><span class="yorei_box"><span class="scope_yorei">Ich hörte <span class="mj_em_gothicbold">nichts</span> <span class="kg_midasisoto">～</span> dem Ticken des Weckers.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了闹钟指针走动发出的滴答声，什么也听不见。</span></span></span></div><a name="00004049_Y019"></a><div class="mean_yoreiyaku" id="id_00004049_Y019"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">Niemand</span> <span class="kg_midasisoto">～</span> ihr war zu Hause.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了她，家里没有别人（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>1</sup></span></span>）。</span></span></span></div></div><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">1</span>Niemand <span class="mj_em_ita">außer</span>也可以表述为“她当时在家”，但在那种情况下，außer 是连词。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>2</sup></span></span>.</span></div><div class="mean_gogi"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>表示追加；与第三格<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…之外<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…之外，还有<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y020"></a><div class="mean_yoreiyaku" id="id_00004049_Y020"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>常常也，还，还也<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Außer</span> den beiden Jungen hat er <span class="mj_em_gothicbold">noch</span> ein kleines Mädchen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了这两个男孩之外，他还有一个小女儿。</span></span></span></div><a name="00004049_Y021"></a><div class="mean_yoreiyaku" id="id_00004049_Y021"><span class="yorei_box"><span class="scope_yorei">Ich werde auf meiner Reise <span class="kg_midasisoto">～</span> Bonn <span class="mj_em_gothicbold">auch</span> <span class="mj_em_gothicbold">noch</span> München besuchen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这次旅行中，除了波恩之外，我还打算去慕尼黑看看。</span></span></span></div></div><div class="group_seiku"><a name="00004049_S001"></a><div class="item_sub_seiku" id="id_00004049_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">außer sich<sup>3</sup> sein</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo">（因喜悦、愤怒等过于强烈而）忘我（失态）<span class="kg_yakugo_period">.</span></span></span></span></span></div><a name="00004049_S002"></a><div class="item_sub_seiku" id="id_00004049_S002"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">außer sich<sup>4</sup> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">sich<sup>3</sup></span><span class="kg_iikae_box_par">）</span></span> geraten</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo">（因喜悦、愤怒等过于强烈而）忘我<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">失态<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_2"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">außer</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">连</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>并列<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…除外</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…除外<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…以外是<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y022"></a><div class="mean_yoreiyaku" id="id_00004049_Y022"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>把句子连起来<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Du wirst wohl keine Lösung finden, <span class="kg_midasisoto">～</span> du hilfst dir selbst.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了你自己动手做之外，可找不到别的解决线索哦。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00004049_Y023"></a><div class="mean_yoreiyaku" id="id_00004049_Y023"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>连接副词［句子］<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Ich bin immer zu Hause, <span class="kg_midasisoto">～</span> samstags.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了星期六，我总是在家。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00004049_Y024"></a><div class="mean_yoreiyaku" id="id_00004049_Y024"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>außer＋um … zu 不定式［句］<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">…除了用于该目的之外。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y025"></a><div class="mean_yoreiyaku" id="id_00004049_Y025"><span class="yorei_box"><span class="scope_yorei">Er hat, <span class="kg_midasisoto">～</span> um sonntags spazieren zu fahren, nie den Wagen benutzt.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他除了星期天开车兜风之外，从来没用过车。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00004049_Y026"></a><div class="mean_yoreiyaku" id="id_00004049_Y026"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与名词、代词结合；该名词、代词的格与对应的名词、代词同格 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>2</sup></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Das tut keiner <span class="kg_midasisoto">～</span> ich selbst.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">做那件事的除了我自己，没有别人。</span></span></span></div><a name="00004049_Y027"></a><div class="mean_yoreiyaku" id="id_00004049_Y027"><span class="yorei_box"><span class="scope_yorei">Jedem würde ich behilflich sein, <span class="kg_midasisoto">～</span> ihm.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我打算对谁都友善相待，可就那家伙例外。</span></span></span></div><a name="00004049_Y028"></a><div class="mean_yoreiyaku" id="id_00004049_Y028"><span class="yorei_box"><span class="scope_yorei">Hier kenne ich niemanden <span class="kg_midasisoto">～</span> ihn.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在这里，除了他，我谁也不认识。</span></span></span></div></div><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">2</span>不必使格保持一致，也可以只使用第三格，但在这种情况下，可将其视为前置词。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>1</sup></span></span>）。 例：没人这么做<span class="mj_em_ita">außer</span> mir.</span></div><div class="mean_gogi"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以“außer dass”“außer wenn”的形式用作从属连词；主要动词后置<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="mj_em_gothicbold">außer dass …</span>以…的形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…除外<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…以外的话<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y029"></a><div class="mean_yoreiyaku" id="id_00004049_Y029"><span class="yorei_box"><span class="scope_yorei">Meine Deutschlandreise war sehr schön, <span class="kg_midasisoto">～</span> dass ich mich erkältet habe.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">除了感冒这件事之外，我的德国之行非常棒。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="mj_em_gothicbold">außer wenn …</span>以…的形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">…否则<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004049_Y030"></a><div class="mean_yoreiyaku" id="id_00004049_Y030"><span class="yorei_box"><span class="scope_yorei">Er geht jeden Tag spazieren, <span class="kg_midasisoto">～</span> wenn es regnet.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">只要不下雨，他就每天出去散步。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>aus<span class="kg_gogen_par">〛</span></span></div></div></div></div></div></div>
+</div>
 </>
 außer-
 <div class="body_info">
@@ -550,7 +552,7 @@ a．
 @@@LINK=a.
 </>
 a．
-@@@LINK=a.1
+@@@LINK=a.
 </>
 a．a．o．
 @@@LINK=a.a.O.
@@ -565,7 +567,7 @@ a．d．
 @@@LINK=A.D.
 </>
 a．d．
-@@@LINK=a.D.
+@@@LINK=A.D.
 </>
 a．o．prof．
 @@@LINK=ao. Prof.
@@ -577,13 +579,13 @@ B
 @@@LINK=B1
 </>
 b
-@@@LINK=B1
+@@@LINK=b, B
 </>
 B
-@@@LINK=B2
+@@@LINK=B1
 </>
 b
-@@@LINK=B2
+@@@LINK=b, B
 </>
 B.
 <div class="body_info">
@@ -723,10 +725,10 @@ bach
 @@@LINK=Bach1
 </>
 Bach
-@@@LINK=Bach2
+@@@LINK=Bach1
 </>
 bach
-@@@LINK=Bach2
+@@@LINK=Bach1
 </>
 Bach1
 <div class="body_info">
@@ -796,7 +798,7 @@ backen
 @@@LINK=backen()1
 </>
 backen
-@@@LINK=backen2
+@@@LINK=backen()1
 </>
 backen()
 @@@LINK=backen()1
@@ -1046,7 +1048,7 @@ Bademütze
 </>
 Baden
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004418"></a><div class="item_normal" id="id_00004418"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ba<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">báːd(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">巴登（<span class="kg_bunchu_gogi">①</span>德国西南部，巴登-符腾堡州的一部分。<span class="kg_bunchu_gogi">②</span>奥地利维也纳近郊的疗养地<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004418"></a><div class="item_normal" id="id_00004418"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ba<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">báːd(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">巴登（<span class="kg_bunchu_gogi">①</span>德国西南部，巴登-符腾堡州的一部分。<span class="kg_bunchu_gogi">②</span>奥地利维也纳近郊的疗养地<span class="kg_yakugo_period">）。</span></span></span></div></div></div></div>
 </div>
 </>
 baden
@@ -1677,10 +1679,10 @@ ball
 @@@LINK=Ball1
 </>
 Ball
-@@@LINK=Ball2
+@@@LINK=Ball1
 </>
 ball
-@@@LINK=Ball2
+@@@LINK=Ball1
 </>
 Ball1
 <div class="body_info">
@@ -1989,13 +1991,13 @@ Band
 @@@LINK=Band1
 </>
 Band
-@@@LINK=Band2
+@@@LINK=Band1
 </>
 Band
-@@@LINK=Band3
+@@@LINK=Band1
 </>
 Band
-@@@LINK=Band4
+@@@LINK=Band1
 </>
 Band1
 <div class="body_info">
@@ -2045,11 +2047,13 @@ Bande
 </>
 Bande
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004550"></a><div class="item_normal" id="id_00004550"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ban<span class="kg_wake">･</span>de<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bándə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（台球桌、保龄球道等的）边缘<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（表演场、马场等的）围栏<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004549"></a><div class="item_normal" id="id_00004549"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ban<span class="kg_wake">･</span>de<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200560.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bándə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Horde</span></span>）（游手好闲者、小偷等的）群体<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">一味<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（不良的）同伙<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">群体<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（昔的流动戏班演员的）戏班<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 Bande
-@@@LINK=Bände
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004549"></a><div class="item_normal" id="id_00004549"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ban<span class="kg_wake">･</span>de<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200560.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bándə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Horde</span></span>）（游手好闲者、小偷等的）群体<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">一味<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（不良的）同伙<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">群体<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（昔的流动戏班演员的）戏班<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 bande
 @@@LINK=bände
@@ -2187,7 +2191,7 @@ bange
 @@@LINK=bang(), bange()
 </>
 bange
-@@@LINK=Bange
+@@@LINK=bang(), bange()
 </>
 Bange
 <div class="body_info">
@@ -2255,10 +2259,10 @@ bank
 @@@LINK=Bank1
 </>
 Bank
-@@@LINK=Bank2
+@@@LINK=Bank1
 </>
 bank
-@@@LINK=Bank2
+@@@LINK=Bank1
 </>
 Bank1
 <div class="body_info">
@@ -2329,10 +2333,12 @@ Bankett
 </div>
 </>
 Bankett
-@@@LINK=Bankett1
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004587"></a><div class="item_normal" id="id_00004587"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ban<span class="kg_wake">･</span>kett<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">baŋkɛ́t</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ban<span class="kg_wake">･</span>ket<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">baŋkɛ́tə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（比车道高一级的）人行道<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">建</span><span class="kg_senmon_box_par">〗</span></span>根石<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 bankett
-@@@LINK=Bankett1
+@@@LINK=Bankett
 </>
 Bankett1
 <div class="body_info">
@@ -2612,13 +2618,13 @@ Bar
 @@@LINK=Bar1
 </>
 Bar
-@@@LINK=Bar2
+@@@LINK=Bar1
 </>
 Bar
-@@@LINK=Bär
+@@@LINK=Bar1
 </>
 Bar
-@@@LINK=Bär
+@@@LINK=Bar1
 </>
 Bar1
 <div class="body_info">
@@ -2631,10 +2637,14 @@ Bar2
 </div>
 </>
 Bar2
-@@@LINK=Bär
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004623"></a><div class="item_normal" id="id_00004623"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bar<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">baːr</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">单位：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">巴（压强单位） （<span class="kg_logo_kigo">符号</span>bar, b）<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>希腊语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">重量<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 Bar2
-@@@LINK=Bär
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004623"></a><div class="item_normal" id="id_00004623"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bar<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">baːr</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">单位：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">巴（压强单位） （<span class="kg_logo_kigo">符号</span>bar, b）<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>希腊语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">重量<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 baracke
 @@@LINK=Baracke
@@ -3103,10 +3113,10 @@ base
 @@@LINK=Base1
 </>
 Base
-@@@LINK=Base2
+@@@LINK=Base1
 </>
 base
-@@@LINK=Base2
+@@@LINK=Base1
 </>
 Base1
 <div class="body_info">
@@ -3443,10 +3453,10 @@ bau
 @@@LINK=Bau1
 </>
 Bau
-@@@LINK=Bau2
+@@@LINK=Bau1
 </>
 bau
-@@@LINK=Bau2
+@@@LINK=Bau1
 </>
 Bau1
 <div class="body_info">
@@ -3642,16 +3652,16 @@ bauer
 @@@LINK=Bauer1
 </>
 Bauer
-@@@LINK=Bauer2
+@@@LINK=Bauer1
 </>
 bauer
-@@@LINK=Bauer2
+@@@LINK=Bauer1
 </>
 Bauer
-@@@LINK=Bauer3
+@@@LINK=Bauer1
 </>
 bauer
-@@@LINK=Bauer3
+@@@LINK=Bauer1
 </>
 Bauer1
 <div class="body_info">

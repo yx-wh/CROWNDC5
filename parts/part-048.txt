@@ -522,10 +522,10 @@ kaschmir
 @@@LINK=Kaschmir1
 </>
 Kaschmir
-@@@LINK=Kaschmir2
+@@@LINK=Kaschmir1
 </>
 kaschmir
-@@@LINK=Kaschmir2
+@@@LINK=Kaschmir1
 </>
 Kaschmir1
 <div class="body_info">
@@ -979,10 +979,12 @@ Kasten
 </div>
 </>
 Kasten
-@@@LINK=Kästen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025765"></a><div class="item_normal" id="id_00025765"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Kas<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00040380.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kást(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Kästen</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kɛ́st(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">罕见：<span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">box</span><span class="kg_eigo_sep">,</span><span class="mj_eigo">case</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Kästchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Kästlein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（方形的）<span class="mj_em_gothicbold">箱子</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">案例<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y001"></a><div class="mean_yoreiyaku" id="id_00025765_Y001"><span class="yorei_box"><span class="scope_yorei">zwei <span class="mj_em_ita">Kästen</span> Bier</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">啤酒2箱。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Briefkasten</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>帖子<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y002"></a><div class="mean_yoreiyaku" id="id_00025765_Y002"><span class="yorei_box"><span class="scope_yorei">einen Brief in den <span class="kg_midasisoto">～</span> stecken <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">werfen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把信投进邮筒<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（带玻璃柜的）公告板<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">陈列箱<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="yakugo_box"><span class="mean_yakugo">（汽车·马车的）车身<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❺</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（体操的）跳箱<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❻</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">脏兮兮的大建筑（住宅、学校、剧场、兵营等）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">又大又旧的交通工具（汽车、船等）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">箱形的大型器具（收音机、电视机、照相机、钢琴等）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y003"></a><div class="mean_yoreiyaku" id="id_00025765_Y003"><span class="yorei_box"><span class="scope_yorei">Mach den <span class="kg_midasisoto">～</span> aus!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请把收音机（电视）关掉。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>d<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">颅骨<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y004"></a><div class="mean_yoreiyaku" id="id_00025765_Y004"><span class="yorei_box"><span class="scope_yorei">etwas <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">nichts</span><span class="kg_iikae_box_par">）</span></span> auf dem <span class="kg_midasisoto">～</span> haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">有能力（没能力），脑子好（不好）。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❼</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Schrank</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>南部・奥地利・瑞士<span class="kg_hosokusetumei_par">｠</span></span>橱柜<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">衣柜<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❽</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军队</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">拘留所<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y005"></a><div class="mean_yoreiyaku" id="id_00025765_Y005"><span class="yorei_box"><span class="scope_yorei">Er kriegt drei Tage <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他要被关三天禁闭。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❾</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（足球、曲棍球等的）球门<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00025765_Y006"></a><div class="mean_yoreiyaku" id="id_00025765_Y006"><span class="yorei_box"><span class="scope_yorei">im <span class="kg_midasisoto">～</span> stehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">当守门员。</span></span></span></div></div><span class="hukugo_box"><span class="kg_hukugo_box">复合</span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Aushänge<span class="kg_wake">･</span>kasten</span></span><span class="yakugo_box"><span class="mean_yakugo">（带有玻璃门的政府机关公告栏）<span class="kg_yakugo_period">.</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Bett<span class="kg_wake">･</span>kasten</span></span><span class="yakugo_box"><span class="mean_yakugo">床架 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Schlafzimmer" class="link">Schlafzimmer<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Kummer<span class="kg_wake">･</span>kasten</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（学校等的）投信箱<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Sicherungs<span class="kg_wake">･</span>kasten</span></span><span class="yakugo_box"><span class="mean_yakugo">安全装置（保险丝）盒<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div>
+</div>
 </>
 kasten
-@@@LINK=Kästen
+@@@LINK=Kasten
 </>
 kastenformig
 @@@LINK=kastenförmig
@@ -1060,7 +1062,7 @@ Kasus
 </div>
 </>
 kasus
-@@@LINK=语法格
+@@@LINK=Kasus
 </>
 kasusendung
 @@@LINK=Kasusendung
@@ -1071,7 +1073,7 @@ Kasusendung
 </div>
 </>
 kasusendung
-@@@LINK=语法格词尾
+@@@LINK=Kasusendung
 </>
 kasusrektion
 @@@LINK=Kasusrektion
@@ -1082,7 +1084,7 @@ Kasusrektion
 </div>
 </>
 kasusrektion
-@@@LINK=语法格支配
+@@@LINK=Kasusrektion
 </>
 kat
 @@@LINK=Kat
@@ -1236,10 +1238,12 @@ Kate
 </div>
 </>
 Kate
-@@@LINK=Käte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025799"></a><div class="item_normal" id="id_00025799"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ka<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">káːtə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">寒酸的房子<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">木小屋<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 kate
-@@@LINK=Käte
+@@@LINK=Kate
 </>
 katechese
 @@@LINK=Katechese
@@ -1805,7 +1809,7 @@ Kausalsatz
 </div>
 </>
 kausalsatz
-@@@LINK=语法原因句
+@@@LINK=Kausalsatz
 </>
 kausalzusammenhang
 @@@LINK=Kausalzusammenhang
@@ -2203,7 +2207,7 @@ kehren
 @@@LINK=kehren1
 </>
 kehren
-@@@LINK=kehren2
+@@@LINK=kehren1
 </>
 kehren1
 <div class="body_info">
@@ -2507,10 +2511,10 @@ keller
 @@@LINK=Keller1
 </>
 Keller
-@@@LINK=Keller2
+@@@LINK=Keller1
 </>
 keller
-@@@LINK=Keller2
+@@@LINK=Keller1
 </>
 Keller1
 <div class="body_info">
@@ -2547,7 +2551,7 @@ Kellergeschoss
 </div>
 </>
 kellergeschoss
-@@@LINK=Kellergeschoß
+@@@LINK=Kellergeschoss
 </>
 kellergeschoß
 @@@LINK=Kellergeschoß
@@ -3440,7 +3444,7 @@ Kettenschluss
 </div>
 </>
 kettenschluss
-@@@LINK=Kettenschluß
+@@@LINK=Kettenschluss
 </>
 kettenschluß
 @@@LINK=Kettenschluß
@@ -3775,10 +3779,10 @@ kiefer
 @@@LINK=Kiefer1
 </>
 Kiefer
-@@@LINK=Kiefer2
+@@@LINK=Kiefer1
 </>
 kiefer
-@@@LINK=Kiefer2
+@@@LINK=Kiefer1
 </>
 Kiefer1
 <div class="body_info">
@@ -3813,16 +3817,16 @@ kiel
 @@@LINK=Kiel1
 </>
 Kiel
-@@@LINK=Kiel2
+@@@LINK=Kiel1
 </>
 kiel
-@@@LINK=Kiel2
+@@@LINK=Kiel1
 </>
 Kiel
-@@@LINK=Kiel3
+@@@LINK=Kiel1
 </>
 kiel
-@@@LINK=Kiel3
+@@@LINK=Kiel1
 </>
 Kiel1
 <div class="body_info">

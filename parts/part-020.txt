@@ -4,7 +4,7 @@ Durchlass
 </div>
 </>
 durchlass
-@@@LINK=Durchlaß
+@@@LINK=Durchlass
 </>
 durchlassen
 <div class="body_info">
@@ -26,10 +26,10 @@ durchlaufen
 @@@LINK=durchlaufen1
 </>
 durchlaufen
-@@@LINK=durchlaufen2
+@@@LINK=durchlaufen1
 </>
 durchlaufen
-@@@LINK=durchlaufen3
+@@@LINK=durchlaufen1
 </>
 durchlaufen1
 <div class="body_info">
@@ -87,7 +87,7 @@ durchleuchten
 @@@LINK=durchleuchten1
 </>
 durchleuchten
-@@@LINK=durchleuchten2
+@@@LINK=durchleuchten1
 </>
 durchleuchten1
 <div class="body_info">
@@ -151,7 +151,7 @@ durchlüften
 </>
 durchlüften
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010942"></a><div class="item_normal" id="id_00010942"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>lüf<span class="kg_wake">･</span>ten<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçlʏ́ft(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）更换空气<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">暴露于空气中<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010941"></a><div class="item_normal" id="id_00010941"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">lüf<span class="kg_wake">･</span>ten<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçlʏft(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）更换空气<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 durchmachen
@@ -190,10 +190,10 @@ durchmessen
 @@@LINK=durchmessen1
 </>
 durchmessen
-@@@LINK=durchmessen2
+@@@LINK=durchmessen1
 </>
 durchmessen
-@@@LINK=durchmessen3
+@@@LINK=durchmessen1
 </>
 durchmessen1
 <div class="body_info">
@@ -327,7 +327,7 @@ durchreisen
 @@@LINK=durchreisen1
 </>
 durchreisen
-@@@LINK=durchreisen2
+@@@LINK=durchreisen1
 </>
 durchreisen1
 <div class="body_info">
@@ -372,7 +372,7 @@ durchrieseln
 @@@LINK=durchrieseln1
 </>
 durchrieseln
-@@@LINK=durchrieseln2
+@@@LINK=durchrieseln1
 </>
 durchrieseln1
 <div class="body_info">
@@ -416,7 +416,9 @@ durchsagen
 </div>
 </>
 durchsagen
-@@@LINK=durchsägen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010982"></a><div class="item_normal" id="id_00010982"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">sa<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçzaː<span class="mj_em_ita">ɡ</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（通过广播、电话等）通知<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（口头）传达<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 durchsausen
 <div class="body_info">
@@ -457,13 +459,13 @@ durchschiessen
 @@@LINK=durchschießen1
 </>
 durchschiessen
-@@@LINK=durchschießen2
+@@@LINK=durchschießen1
 </>
 durchschießen
 @@@LINK=durchschießen1
 </>
 durchschießen
-@@@LINK=durchschießen2
+@@@LINK=durchschießen1
 </>
 durchschießen1
 <div class="body_info">
@@ -484,10 +486,10 @@ durchschlafen
 @@@LINK=durchschlafen1
 </>
 durchschlafen
-@@@LINK=durchschlafen2
+@@@LINK=durchschlafen1
 </>
 durchschlafen
-@@@LINK=durchschlafen3
+@@@LINK=durchschlafen1
 </>
 durchschlafen1
 <div class="body_info">
@@ -516,10 +518,10 @@ durchschlagen
 @@@LINK=durchschlagen1
 </>
 durchschlagen
-@@@LINK=durchschlagen2
+@@@LINK=durchschlagen1
 </>
 durchschlagen
-@@@LINK=durchschlagen3
+@@@LINK=durchschlagen1
 </>
 durchschlagen1
 <div class="body_info">
@@ -570,7 +572,7 @@ durchschleichen
 @@@LINK=durchschleichen1
 </>
 durchschleichen
-@@@LINK=durchschleichen2
+@@@LINK=durchschleichen1
 </>
 durchschleichen1
 <div class="body_info">
@@ -642,7 +644,7 @@ durchschneiden
 @@@LINK=durchschneiden1
 </>
 durchschneiden
-@@@LINK=durchschneiden2
+@@@LINK=durchschneiden1
 </>
 durchschneiden1
 <div class="body_info">
@@ -753,7 +755,7 @@ Durchschuss
 </div>
 </>
 durchschuss
-@@@LINK=Durchschuß
+@@@LINK=Durchschuss
 </>
 durchschuß
 @@@LINK=Durchschuß
@@ -782,7 +784,7 @@ durchsetzen
 @@@LINK=durchsetzen1
 </>
 durchsetzen
-@@@LINK=durchsetzen2
+@@@LINK=durchsetzen1
 </>
 durchsetzen1
 <div class="body_info">
@@ -835,7 +837,7 @@ durchsieben
 @@@LINK=durchsieben1
 </>
 durchsieben
-@@@LINK=durchsieben2
+@@@LINK=durchsieben1
 </>
 durchsieben1
 <div class="body_info">
@@ -869,7 +871,7 @@ durchstechen
 @@@LINK=durchstechen1
 </>
 durchstechen
-@@@LINK=durchstechen2
+@@@LINK=durchstechen1
 </>
 durchstechen1
 <div class="body_info">
@@ -940,10 +942,10 @@ durchstossen
 @@@LINK=durchstoßen1
 </>
 durchstossen
-@@@LINK=durchstoßen2
+@@@LINK=durchstoßen1
 </>
 durchstossen
-@@@LINK=durchstoßen3
+@@@LINK=durchstoßen1
 </>
 durchstosst
 @@@LINK=du,erdurchstößt
@@ -952,10 +954,10 @@ durchstoßen
 @@@LINK=durchstoßen1
 </>
 durchstoßen
-@@@LINK=durchstoßen2
+@@@LINK=durchstoßen1
 </>
 durchstoßen
-@@@LINK=durchstoßen3
+@@@LINK=durchstoßen1
 </>
 durchstoßen1
 <div class="body_info">
@@ -979,7 +981,7 @@ durchstreichen
 @@@LINK=durchstreichen1
 </>
 durchstreichen
-@@@LINK=durchstreichen2
+@@@LINK=durchstreichen1
 </>
 durchstreichen1
 <div class="body_info">
@@ -1030,7 +1032,7 @@ durchströmen
 </>
 durchströmen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011077"></a><div class="item_normal" id="id_00011077"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>strö<span class="kg_wake">･</span>men<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçʃtrǿːmən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（在场所中）贯穿流动<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（情感等）（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>的）内心得到满足<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011076"></a><div class="item_normal" id="id_00011076"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">strö<span class="kg_wake">･</span>men<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçʃtrøːmən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">流得过快<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">贯流的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>
 durchstäche
@@ -1047,7 +1049,7 @@ durchsuchen
 @@@LINK=durchsuchen1
 </>
 durchsuchen
-@@@LINK=durchsuchen2
+@@@LINK=durchsuchen1
 </>
 durchsuchen1
 <div class="body_info">
@@ -1084,7 +1086,7 @@ durchtanzen
 @@@LINK=durchtanzen1
 </>
 durchtanzen
-@@@LINK=durchtanzen2
+@@@LINK=durchtanzen1
 </>
 durchtanzen1
 <div class="body_info">
@@ -1134,7 +1136,7 @@ durchwachen
 @@@LINK=durchwachen1
 </>
 durchwachen
-@@@LINK=durchwachen2
+@@@LINK=durchwachen1
 </>
 durchwachen1
 <div class="body_info">
@@ -1150,7 +1152,7 @@ durchwachsen
 @@@LINK=durchwachsen1
 </>
 durchwachsen
-@@@LINK=durchwachsen2
+@@@LINK=durchwachsen1
 </>
 durchwachsen1
 <div class="body_info">
@@ -1177,7 +1179,7 @@ durchwandern
 @@@LINK=durchwandern1
 </>
 durchwandern
-@@@LINK=durchwandern2
+@@@LINK=durchwandern1
 </>
 durchwandern1
 <div class="body_info">
@@ -1202,7 +1204,7 @@ durchwaten
 @@@LINK=durchwaten1
 </>
 durchwaten
-@@@LINK=durchwaten2
+@@@LINK=durchwaten1
 </>
 durchwaten1
 <div class="body_info">
@@ -1218,7 +1220,7 @@ durchweben
 @@@LINK=durchweben()2
 </>
 durchweben
-@@@LINK=durchweben1
+@@@LINK=durchweben()2
 </>
 durchweben()
 @@@LINK=durchweben()2
@@ -1248,7 +1250,7 @@ durchweichen
 @@@LINK=durchweichen1
 </>
 durchweichen
-@@@LINK=durchweichen2
+@@@LINK=durchweichen1
 </>
 durchweichen1
 <div class="body_info">
@@ -1274,7 +1276,7 @@ durchwintern
 @@@LINK=durchwintern1
 </>
 durchwintern
-@@@LINK=durchwintern2
+@@@LINK=durchwintern1
 </>
 durchwintern1
 <div class="body_info">
@@ -1338,7 +1340,7 @@ durchwühlen
 </>
 durchwühlen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011114"></a><div class="item_normal" id="id_00011114"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>wüh<span class="kg_wake">･</span>len<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçvýːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> nach <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（搜寻<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>，把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）里面翻来翻去<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（把地面之类的地方）翻挖一遍<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011113"></a><div class="item_normal" id="id_00011113"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">wüh<span class="kg_wake">･</span>len<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçvyːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> nach <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（搜寻<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>，把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）里面翻来翻去<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">durchwühlen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（鼹鼠等）挖土前进<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">费尽辛苦才闯过去<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
 </div>
 </>
 durchzahlen
@@ -1353,7 +1355,7 @@ durchziehen
 @@@LINK=durchziehen1
 </>
 durchziehen
-@@@LINK=durchziehen2
+@@@LINK=durchziehen1
 </>
 durchziehen1
 <div class="body_info">
@@ -1433,7 +1435,9 @@ durfte
 </div>
 </>
 durfte
-@@@LINK=dürfte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011128"></a><div class="item_normal" id="id_00011128"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durf<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0626.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rftə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://dürfen" class="link">dürfen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 durftig
 @@@LINK=dürftig
@@ -1465,7 +1469,7 @@ dursten
 @@@LINK=dursten1
 </>
 dursten
-@@@LINK=dursten2, dursten
+@@@LINK=dursten1
 </>
 dursten1
 <div class="body_info">
@@ -1741,7 +1745,7 @@ dusslig
 @@@LINK=dusselig, dusslig
 </>
 dusslig
-@@@LINK=dußlig
+@@@LINK=dusselig, dusslig
 </>
 duster
 @@@LINK=düster
@@ -3251,7 +3255,7 @@ dürfen
 </>
 dürfen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011127"></a><div class="item_normal" id="id_00011127"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">dür<span class="kg_wake">･</span>fen<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0625.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rf(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://dürfen" class="link">dürfen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011126"></a><div class="item_normal" id="id_00011126"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_3"><span class="kg_hw_pri_3">***</span>dür<span class="kg_wake">･</span>fen<span class="kg_hw_hukisoku">*</span><span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020521.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rf(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><div class="logo_group_yoten"><span class="kg_logo_group_yoten">要点</span></div><div class="group_yoten"><div class="item_sub_yoten"><div class="title_sub_yoten"><span class="hinsi_box_block"><span class="hinsi_sub_box"><span class="kg_hinsi">助动</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>话语方式<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>1</sup></span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div><div class="contents_sub_yoten"><div class="mean_yoten_daigogi"><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><span class="mean_yoten_yakugo">（许可）…可以做，…无妨。</span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y001"></a><div class="mean_yoreiyaku" id="id_00011126_Y001"><a href="sound://S_0147.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_boldita">Darf</span> ich Sie kurz stören?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我稍微打扰一下可以吗？</span></span></span></div></div></div><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><span class="mean_yoten_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>在否定句中<span class="kg_hosokusetumei_par">｠</span></span>（禁止）…不可以。</span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y002"></a><div class="mean_yoreiyaku" id="id_00011126_Y002"><a href="sound://S_0148.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei">Hier <span class="mj_em_boldita">darf</span> man nicht parken.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">此处禁止停车。</span></span></span></div></div></div><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><span class="mean_yoten_yakugo">（当然）…这样做是理所当然的，…理应如此。</span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y003"></a><div class="mean_yoreiyaku" id="id_00011126_Y003"><a href="sound://S_0149.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei">Du <span class="mj_em_boldita">darfst</span> stolz auf deinen Sohn sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你可以为你的儿子感到骄傲。</span></span></span></div></div></div><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><span class="mean_yoten_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以 dürfte 的形式<span class="kg_hosokusetumei_par">｠</span></span>（推测）…吧。</span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y004"></a><div class="mean_yoreiyaku" id="id_00011126_Y004"><a href="sound://S_0150.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei">Das <span class="mj_em_boldita">dürfte</span> möglich sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那也许可行吧（有可能呢）。</span></span></span></div></div></div><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><span class="mean_yoten_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>省略本动词<span class="kg_hosokusetumei_par">｠</span></span>…可以做。</span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y005"></a><div class="mean_yoreiyaku" id="id_00011126_Y005"><a href="sound://S_0151.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_boldita">Darf</span> ich schon gehen?―Ja, du <span class="mj_em_boldita">darfst</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">“我可以回去了吗？”“可以。”</span></span></span></div><a name="00011126_Y006"></a><div class="mean_yoreiyaku" id="id_00011126_Y006"><a href="sound://S_0152.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_boldita">Darf</span> ich mit?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我可以跟您一起吗？</span></span></span></div></div></div><div class="mean_yoten_gogi"><span class="kg_yoten_gogi">●</span><div class="yoreiyaku_box"><a name="00011126_Y007"></a><div class="mean_yoreiyaku" id="id_00011126_Y007"><a href="sound://S_0153.mp3" class="sound_yorei"><img src="sound.png" class="ico_sound"></a><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">Was</span> <span class="mj_em_boldita">darf</span> <span class="mj_em_gothicbold">es sein?</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（面向客人）您要来点什么呢？</span></span></span></div></div></div></div></div></div></div><div class="group_henka"><div class="mean_henka_table"><div class="mean_henka_tr_block"><span class="mean_henka_td">直陈式现在时</span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">ich</span><span class="mean_henka_td">darf</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">darf</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">du</span><span class="mean_henka_td">darfst</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">darfst</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">er</span><span class="mean_henka_td">darf</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">darf</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">wir</span><span class="mean_henka_td">dürfen</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rf(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">ihr</span><span class="mean_henka_td">dürft</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dʏrft</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">sie</span><span class="mean_henka_td">dürfen</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rf(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_border_bold"></div><div class="mean_henka_tr_block"><span class="mean_henka_td">直陈式过去时</span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">ich</span><span class="mean_henka_td">durfte</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rftə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">du</span><span class="mean_henka_td">durftest</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rftəst</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">er</span><span class="mean_henka_td">durfte</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rftə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">wir</span><span class="mean_henka_td">durften</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rft(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">ihr</span><span class="mean_henka_td">durftet</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rftət</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">sie</span><span class="mean_henka_td">durften</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rft(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_border_bold"></div><div class="mean_henka_tr_block"><span class="mean_henka_td">过去分词</span><span class="mean_henka_td">gedurft</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡədᴜ́rft</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td"></span><span class="mean_henka_td">（dürfen <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rf(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span>）<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>2</sup></span></span></span></div><div class="mean_henka_tr_block"><span class="mean_henka_td">虚拟式 II</span><span class="mean_henka_td">dürfte</span><span class="mean_henka_td"><span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dʏ́rftə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></div></div></div><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka43" class="link">変化 43</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">助动</span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>话语方式<span class="kg_hosokusetumei_par">｠</span></span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span> <span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">may</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">1</span>带有不定式，语序如下：（主句）Man<span class="mj_em_ita">darf</span>此处禁止钓鱼。（在这里不可以钓鱼）。（从句）我不知道是否可以在这里钓鱼<span class="mj_em_ita">darf</span>.（我不知道这里是否允许钓鱼）。</span><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">2</span>完成时被动分词在伴随其他动词的不定式时，不是 gedurft，而是与不定式同形的 dürfen，语序如下。此时需特别注意从句中定式动词的位置：（主句）Man hat hier fischen<span class="mj_em_ita">dürfen</span>.（在这里，钓鱼是被允许的）。（从句）我不知道这里是否可以钓鱼<span class="mj_em_ita">dürfen</span>（我不知道在这里是否获准钓鱼。）</span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>许可<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>3</sup></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>用肯定句<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…可以做</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…被允许做<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…可以做 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Können" class="link">können<span class="hnum_box"><span class="mj_hnum">1</span></span> <span class="kg_sansho_gogi">❻</span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y008"></a><div class="mean_yoreiyaku" id="id_00011126_Y008"><span class="yorei_box"><span class="scope_yorei">Du <span class="mj_em_ita">darfst</span> heute Abend kommen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你今晚可以来哦。</span></span></span></div><a name="00011126_Y009"></a><div class="mean_yoreiyaku" id="id_00011126_Y009"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> <span class="mj_em_ita"><span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Dürfte</span><span class="kg_iikae_box_par">）</span></span></span> ich mich hier hinsetzen?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我可以坐在这里吗？（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>4</sup></span></span>）</span></span></span></div><a name="00011126_Y010"></a><div class="mean_yoreiyaku" id="id_00011126_Y010"><span class="yorei_box"><span class="scope_yorei">Der Kranke <span class="mj_em_ita">durfte</span> schon aufstehen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">病人已经获准下床了。</span></span></span></div><a name="00011126_Y011"></a><div class="mean_yoreiyaku" id="id_00011126_Y011"><span class="yorei_box"><span class="scope_yorei">Er hat eintreten <span class="mj_em_ita">dürfen</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他获准进入。</span></span></span></div><a name="00011126_Y012"></a><div class="mean_yoreiyaku" id="id_00011126_Y012"><span class="yorei_box"><span class="scope_yorei">Man wird doch <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">wohl</span><span class="kg_shoryaku_box_par">］</span></span> mal fragen <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>至少让我问个问题吧，总行吧。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00011126_Y013"></a><div class="mean_yoreiyaku" id="id_00011126_Y013"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">nur …</span> <span class="mj_em_gothicbold">dürfen</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">仅在…的情况下才允许，若不是…则（只）允许，希望只做…（<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_sansho_gogi">❻</span><span class="kg_sansho_hukugi"><span class="kg_sansho_hukugi_par">(</span>a<span class="kg_sansho_hukugi_par">)</span></span></span></span>）。</span></span></span></div><a name="00011126_Y014"></a><div class="mean_yoreiyaku" id="id_00011126_Y014"><span class="yorei_box"><span class="scope_yorei">Tiere <span class="mj_em_ita">dürfen</span> nur mit <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">der</span><span class="kg_shoryaku_box_par">］</span></span> Genehmigung des Vermieters gehalten werden.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">只有在得到房主同意的情况下，才能饲养动物。</span></span></span></div><a name="00011126_Y015"></a><div class="mean_yoreiyaku" id="id_00011126_Y015"><span class="yorei_box"><span class="scope_yorei">Die Suppe <span class="mj_em_ita">darf</span> nur 7 Minuten kochen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这汤请只煮7分钟。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00011126_Y016"></a><div class="mean_yoreiyaku" id="id_00011126_Y016"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以疑问句或条件句的形式请求对方许可的固定用语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> ich bitten?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">麻烦您了；请往这边来。</span></span></span></div><a name="00011126_Y017"></a><div class="mean_yoreiyaku" id="id_00011126_Y017"><span class="yorei_box"><span class="scope_yorei">Was hat das gekostet, wenn ich fragen <span class="mj_em_ita">darf</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不好意思，不过<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>如果不妨问一下的话<span class="kg_ryakugozenkei_par">）</span></span>那个多少钱？</span></span></span></div><a name="00011126_Y018"></a><div class="mean_yoreiyaku" id="id_00011126_Y018"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> man mal fragen, wie lange das noch dauert?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>讽刺用法<span class="kg_hosokusetumei_par">｠</span></span>我想请教一下，还要花多长时间呢？</span></span></span></div><a name="00011126_Y019"></a><div class="mean_yoreiyaku" id="id_00011126_Y019"><span class="yorei_box"><span class="scope_yorei">Was <span class="mj_em_ita">darf</span> es sein?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">（店员对顾客说）您要来点什么呢？</span></span></span></div></div><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">3</span>今日的 dürfen 的基本含义是“许可”，但此时的许可主体是<span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span>说话者，<span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span>交谈对象，<span class="kg_sansho_saigi">ⅲ<span class="kg_sansho_saigi_par">)</span></span>第三方或超个人性的事物（机构、规则、法律、戒律<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>・习俗、伦理观念等）可能是存在的。</span><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">4</span>使用虚拟式 II 的 dürfte，就会构成礼貌的表达。</span></div><div class="mean_gogi"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>禁止・不允许<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://müssen" class="link">müssen<span class="hnum_box"><span class="mj_hnum">1</span></span> <span class="kg_sansho_gogi">❼</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>用否定句<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_sansho_gogi">❻</span><span class="kg_sansho_hukugi"><span class="kg_sansho_hukugi_par">(</span>b<span class="kg_sansho_hukugi_par">)</span></span></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…不可以</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…做是不允许的（被禁止）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y020"></a><div class="mean_yoreiyaku" id="id_00011126_Y020"><span class="yorei_box"><span class="scope_yorei">Ich <span class="mj_em_ita">darf</span> nicht trinken. Der Arzt hat es mir verboten.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我不能喝酒。医生不让我喝。</span></span></span></div><a name="00011126_Y021"></a><div class="mean_yoreiyaku" id="id_00011126_Y021"><span class="yorei_box"><span class="scope_yorei">Er <span class="mj_em_ita">darf</span> nichts davon erfahren.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">要是被他知道那件事，就麻烦了。</span></span></span></div><a name="00011126_Y022"></a><div class="mean_yoreiyaku" id="id_00011126_Y022"><span class="yorei_box"><span class="scope_yorei">Früher <span class="mj_em_ita">durfte</span> man so was nicht tun.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">以前是不允许做那种事的。</span></span></span></div><a name="00011126_Y023"></a><div class="mean_yoreiyaku" id="id_00011126_Y023"><span class="yorei_box"><span class="scope_yorei">Das hättest du nicht tun <span class="mj_em_ita">dürfen</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你本来不该做那种事的。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00011126_Y024"></a><div class="mean_yoreiyaku" id="id_00011126_Y024"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>加入了期望的心情<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Ihm <span class="mj_em_ita">darf</span> nichts geschehen!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">但愿他什么事都不会发生。</span></span></span></div></div></div><div class="mean_gogi"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>当然<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…应当这么做</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…这样做也不奇怪<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>在否定句中<span class="kg_hosokusetumei_par">｠</span></span><span class="mj_em_gothicbold">…这么做没道理</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…这么做是不可能的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y025"></a><div class="mean_yoreiyaku" id="id_00011126_Y025"><span class="yorei_box"><span class="scope_yorei">Du <span class="mj_em_ita">darfst</span> stolz auf deinen Sohn sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你可以为你的儿子感到骄傲。</span></span></span></div><a name="00011126_Y026"></a><div class="mean_yoreiyaku" id="id_00011126_Y026"><span class="yorei_box"><span class="scope_yorei">man <span class="mj_em_ita">darf</span> wohl erwarten, dass …</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">…可以期待，没问题。</span></span></span></div><a name="00011126_Y027"></a><div class="mean_yoreiyaku" id="id_00011126_Y027"><span class="yorei_box"><span class="scope_yorei">Das Buch <span class="mj_em_ita">darf</span> beachtet werden.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这本书理应受到关注。</span></span></span></div><a name="00011126_Y028"></a><div class="mean_yoreiyaku" id="id_00011126_Y028"><span class="yorei_box"><span class="scope_yorei">Das <span class="mj_em_ita">darf</span> nicht wahr sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">会有这种事吗？（完全理<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>解不了）</span></span></span></div></div></div><div class="mean_gogi"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>推测；以虚拟式 II dürfte 的形式<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>5</sup></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…好像是</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…吧<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…好像<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>完成体不定式与；对过去事项的推测<span class="kg_hosokusetumei_par">｠</span></span>…好像做了<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…大概曾是<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y029"></a><div class="mean_yoreiyaku" id="id_00011126_Y029"><span class="yorei_box"><span class="scope_yorei">Das <span class="mj_em_ita">dürfte</span> möglich sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">那也许可行吧。</span></span></span></div><a name="00011126_Y030"></a><div class="mean_yoreiyaku" id="id_00011126_Y030"><span class="yorei_box"><span class="scope_yorei">Sie <span class="mj_em_ita">dürften</span> sich wohl irren.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">您好像搞错了。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00011126_Y031"></a><div class="mean_yoreiyaku" id="id_00011126_Y031"><span class="yorei_box"><span class="scope_yorei">Er <span class="mj_em_ita">dürfte</span> es schon gemerkt haben.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他说不定早就注意到那件事了。</span></span></span></div></div><span class="mean_shosaikaisetu_block"><span class="kg_shosaikaisetu">◆</span><span class="kg_shosaikaisetu_num">5</span>使用 dürfte 时，说话者的确信程度被认为弱于 müsste，但强于 könnte。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://müssen" class="link">müssen<span class="hnum_box"><span class="mj_hnum">1</span></span> <span class="kg_sansho_gogi">❺</span><span class="kg_sansho_comma">,</span></a></span><span class="scope_sansho"><a href="bword://Können" class="link">können<span class="hnum_box"><span class="mj_hnum">1</span></span><span class="kg_logo_shosai">◆</span><sup>5,6</sup></a></span></span>.</span></div><div class="mean_gogi"><span class="kg_gogi">❺</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>第一人称主语的请求；用于形式化的场合<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…我想做</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…请允许我做<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y032"></a><div class="mean_yoreiyaku" id="id_00011126_Y032"><span class="yorei_box"><span class="scope_yorei">Ich <span class="mj_em_ita">darf</span> Ihnen unseren neuen Kollegen vorstellen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">请允许我介绍一下我们的新同事。</span></span></span></div><a name="00011126_Y033"></a><div class="mean_yoreiyaku" id="id_00011126_Y033"><span class="yorei_box"><span class="scope_yorei">Jetzt <span class="mj_em_ita">dürfen</span> wir ans Thema gehen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">接下来，我想转入正题。</span></span></span></div></div></div><div class="mean_gogi"><span class="kg_gogi">❻</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>必要<span class="kg_hosokusetumei_par">｠</span></span>（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">brauchen</span></span>）</span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与nur 或 bloß <span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…只要做就行</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…只需要做这件事就行 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://müssen" class="link">müssen <span class="kg_sansho_gogi">❼</span><span class="kg_sansho_hukugi"><span class="kg_sansho_hukugi_par">(</span>b<span class="kg_sansho_hukugi_par">)</span></span></a></span></span>）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y034"></a><div class="mean_yoreiyaku" id="id_00011126_Y034"><span class="yorei_box"><span class="scope_yorei">Sie <span class="mj_em_ita">dürfen</span> nur an die Tür klopfen, so komme ich sofort.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">您稍微敲一下门就行，我马上就过去。</span></span></span></div><a name="00011126_Y035"></a><div class="mean_yoreiyaku" id="id_00011126_Y035"><span class="yorei_box"><span class="scope_yorei">Du <span class="mj_em_ita">darfst</span> bloß ein Schimpfwort benutzen, so gerät er schon außer sich.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你哪怕说一句坏话试试，那家伙立马就会暴怒的。</span></span></span></div><a name="00011126_Y036"></a><div class="mean_yoreiyaku" id="id_00011126_Y036"><span class="yorei_box"><span class="scope_yorei">Du hättest nur telefonieren <span class="mj_em_ita">dürfen</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你要是稍微打个电话就好了。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>用否定句<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://müssen" class="link">müssen<span class="hnum_box"><span class="mj_hnum">1</span></span> <span class="kg_sansho_gogi">❼</span><span class="kg_sansho_hukugi"><span class="kg_sansho_hukugi_par">(</span>a<span class="kg_sansho_hukugi_par">)</span></span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">…没必要做</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…无需做<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">…用不着做<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y037"></a><div class="mean_yoreiyaku" id="id_00011126_Y037"><span class="yorei_box"><span class="scope_yorei">Sie <span class="mj_em_ita">dürfen</span> es ihm nicht sagen, er weiß es schon.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用不着说了，那件事他已经知道了。</span></span></span></div></div></div></div><div class="mean_gogi"><span class="kg_gogi">❼</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>敢行<span class="kg_hosokusetumei_par">｠</span></span><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">dare</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">竟厚颜无耻地（竟大胆地）…做<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">搞定<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y038"></a><div class="mean_yoreiyaku" id="id_00011126_Y038"><span class="yorei_box"><span class="scope_yorei">Wer bist du, dass du mir solche Dinge sagen <span class="mj_em_ita">darfst</span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">竟敢冲着我说这种话，你算什么东西？</span></span></span></div></div></div><div class="mean_gogi"><span class="kg_gogi">❽</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>作为主动词；不带不定式［短语］；过去分词为 gedurft <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_shosai">◆</span><sup>2</sup></span></span><span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>避免不定式［句］的重复；有时也用 es、das 来承接它<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y039"></a><div class="mean_yoreiyaku" id="id_00011126_Y039"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> ich heute schwimmen gehen?―Ja, du <span class="mj_em_ita">darfst</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">“今天可以去游泳吗？”“可以。”</span></span></span></div><a name="00011126_Y040"></a><div class="mean_yoreiyaku" id="id_00011126_Y040"><span class="yorei_box"><span class="scope_yorei">Ich rauche nicht. Ich <span class="mj_em_ita">darf</span> es nicht.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我不抽烟。我被禁止吸烟。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>表示运动或动作、带有表示出发/到达等的副词[短语]的动词，尤其是 gehen、kommen 等的省略形式<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y041"></a><div class="mean_yoreiyaku" id="id_00011126_Y041"><span class="yorei_box"><span class="scope_yorei">Er <span class="mj_em_ita">durfte</span> nach Hause.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他获准回家了。</span></span></span></div><a name="00011126_Y042"></a><div class="mean_yoreiyaku" id="id_00011126_Y042"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> ich durch <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">weg</span><span class="kg_iikae_box_par">）</span></span>?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">能通融一下吗（可以走了吗）？</span></span></span></div><a name="00011126_Y043"></a><div class="mean_yoreiyaku" id="id_00011126_Y043"><span class="yorei_box"><span class="scope_yorei">Wenn ich doch an die frische Luft <span class="mj_em_ita">dürfte</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">要是能接触到外面的空气就好了啊。</span></span></span></div><a name="00011126_Y044"></a><div class="mean_yoreiyaku" id="id_00011126_Y044"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Darf</span> ich mit?</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我可以一起去吗？</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>从上下文等可以推断出的不定式［短语］，尤其是 machen、tun 等的省略<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y045"></a><div class="mean_yoreiyaku" id="id_00011126_Y045"><span class="yorei_box"><span class="scope_yorei">Das hast du nicht <span class="mj_em_ita">gedurft</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">你不被允许做那件事。</span></span></span></div><a name="00011126_Y046"></a><div class="mean_yoreiyaku" id="id_00011126_Y046"><span class="yorei_box"><span class="scope_yorei">Was <span class="mj_em_ita">darf</span> ich und was nicht?―Hier <span class="mj_em_ita">darf</span> man alles.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">“我做什么都可以吗？又有什么是不能做的呢？” “在这里，做什么都行。”</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_3"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">dürfen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>作为主动动词时，多用于否定句中；过去分词为 gedurft。<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">bedürfen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">2</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">j<span class="kg_pattern_num">2</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">2</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">2</span></span>（を）<span class="mj_em_gothicbold">需要</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00011126_Y047"></a><div class="mean_yoreiyaku" id="id_00011126_Y047"><span class="yorei_box"><span class="scope_yorei">Die Gesunden <span class="mj_em_ita">dürfen</span> des Arztes nicht.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">健康的人不需要医生（新圣：路加福音5:31）。</span></span></span></div><a name="00011126_Y048"></a><div class="mean_yoreiyaku" id="id_00011126_Y048"><span class="yorei_box"><span class="scope_yorei">Ich bin reich und habe gar satt und <span class="mj_em_ita">darf</span> nichts.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我富有，非常富足，什么都不需要（新圣：默 3, 17）。</span></span></span></div></div></div></div></div></div></div>
 </div>
 </>
 dürfte
@@ -3357,7 +3361,7 @@ E
 </div>
 </>
 e
-@@@LINK=e, E
+@@@LINK=E
 </>
 eagle
 @@@LINK=Eagle

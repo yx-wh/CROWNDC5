@@ -413,7 +413,7 @@ Aufguss
 </div>
 </>
 aufguss
-@@@LINK=Aufguß
+@@@LINK=Aufguss
 </>
 aufguß
 @@@LINK=Aufguß
@@ -1241,7 +1241,7 @@ Aufriss
 </div>
 </>
 aufriss
-@@@LINK=Aufriß
+@@@LINK=Aufriss
 </>
 aufritzen
 <div class="body_info">
@@ -1469,7 +1469,7 @@ Aufschluss
 </div>
 </>
 aufschluss
-@@@LINK=Aufschluß
+@@@LINK=Aufschluss
 </>
 aufschlusseln
 @@@LINK=aufschlüsseln
@@ -1548,7 +1548,7 @@ aufschrecken
 @@@LINK=aufschrecken()1
 </>
 aufschrecken
-@@@LINK=aufschrecken2
+@@@LINK=aufschrecken()1
 </>
 aufschrecken()
 @@@LINK=aufschrecken()1
@@ -1612,7 +1612,7 @@ aufschwellen
 @@@LINK=aufschwellen1
 </>
 aufschwellen
-@@@LINK=aufschwellen2
+@@@LINK=aufschwellen1
 </>
 aufschwellen1
 <div class="body_info">
@@ -2701,10 +2701,10 @@ august
 @@@LINK=August1
 </>
 August
-@@@LINK=August2
+@@@LINK=August1
 </>
 august
-@@@LINK=August2
+@@@LINK=August1
 </>
 August1
 <div class="body_info">
@@ -3030,7 +3030,7 @@ ausbleichen
 @@@LINK=ausbleichen()1
 </>
 ausbleichen
-@@@LINK=ausbleichen2
+@@@LINK=ausbleichen()1
 </>
 ausbleichen()
 @@@LINK=ausbleichen()1
@@ -3274,7 +3274,9 @@ ausdorren
 </div>
 </>
 ausdorren
-@@@LINK=ausdörren
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00003511"></a><div class="item_normal" id="id_00003511"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">aus<img src="bunri.png" alt="|" class="ico_bunri">dor<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sdɔrən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（地面等）干透<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">干得彻底<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 ausdrehen
 <div class="body_info">
@@ -3288,10 +3290,10 @@ ausdruck
 @@@LINK=Ausdruck1
 </>
 Ausdruck
-@@@LINK=Ausdruck2
+@@@LINK=Ausdruck1
 </>
 ausdruck
-@@@LINK=Ausdruck2
+@@@LINK=Ausdruck1
 </>
 Ausdruck1
 <div class="body_info">
@@ -3309,7 +3311,9 @@ ausdrucken
 </div>
 </>
 ausdrucken
-@@@LINK=ausdrücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00003516"></a><div class="item_normal" id="id_00003516"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">aus<img src="bunri.png" alt="|" class="ico_bunri">dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">áu</span>sdrᴜk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">印</span><span class="kg_senmon_box_par">〗</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（把书之类的）印刷完成<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">印刷<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">（姓名、标题、正文等）不省略，以完整形式打印<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（计算机、电传打字机等）输出<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">打印出来<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（在目录等中）刊登<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">ausdrucken</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与形容词<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（文字等）被印刷到…上<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00003516_Y001"></a><div class="mean_yoreiyaku" id="id_00003516_Y001"><span class="yorei_box"><span class="scope_yorei">schön <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">schlecht</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">印刷很精美（很差）。</span></span></span></div></div></div></div></div></div></div>
+</div>
 </>
 ausdrucklich
 @@@LINK=ausdrücklich
@@ -3501,7 +3505,7 @@ auserlesen
 @@@LINK=auserlesen1
 </>
 auserlesen
-@@@LINK=auserlesen2
+@@@LINK=auserlesen1
 </>
 auserlesen1
 <div class="body_info">
@@ -3676,7 +3680,7 @@ Ausfluss
 </div>
 </>
 ausfluss
-@@@LINK=Ausfluß
+@@@LINK=Ausfluss
 </>
 ausfluß
 @@@LINK=Ausfluß

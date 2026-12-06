@@ -798,7 +798,7 @@ Ordinalzahl
 @@@LINK=语法序数词
 </>
 ordinalzahl
-@@@LINK=语法序数词
+@@@LINK=Ordinale
 </>
 ordinar
 @@@LINK=ordinär
@@ -955,7 +955,7 @@ Ordnungszahl
 </div>
 </>
 ordnungszahl
-@@@LINK=语法序数词
+@@@LINK=Ordnungszahl
 </>
 ordovizium
 @@@LINK=Ordovizium
@@ -1381,10 +1381,12 @@ Orleans
 </div>
 </>
 Orleans
-@@@LINK=Orléans
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035172"></a><div class="item_normal" id="id_00035172"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Or<span class="kg_wake">･</span>le<span class="kg_wake">･</span>ans</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1819.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɔ́rleã</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…leã(ːs)</span></span><span class="kg_hatuon_par">］</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">编织</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">奥尔良织（混毛服装面料）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 orleans
-@@@LINK=Orléans
+@@@LINK=Orleans
 </>
 Orléans
 <div class="body_info">
@@ -1451,10 +1453,10 @@ ort
 @@@LINK=Ort1
 </>
 Ort
-@@@LINK=Ort2
+@@@LINK=Ort1
 </>
 ort
-@@@LINK=Ort2
+@@@LINK=Ort1
 </>
 Ort1
 <div class="body_info">
@@ -2083,10 +2085,10 @@ ostmark
 @@@LINK=Ostmark1
 </>
 Ostmark
-@@@LINK=Ostmark2
+@@@LINK=Ostmark1
 </>
 ostmark
-@@@LINK=Ostmark2
+@@@LINK=Ostmark1
 </>
 Ostmark1
 <div class="body_info">
@@ -2254,10 +2256,10 @@ otter
 @@@LINK=Otter1
 </>
 Otter
-@@@LINK=Otter2
+@@@LINK=Otter1
 </>
 otter
-@@@LINK=Otter2
+@@@LINK=Otter1
 </>
 Otter1
 <div class="body_info">
@@ -2292,10 +2294,10 @@ ottomane
 @@@LINK=Ottomane1
 </>
 Ottomane
-@@@LINK=Ottomane2
+@@@LINK=Ottomane1
 </>
 ottomane
-@@@LINK=Ottomane2
+@@@LINK=Ottomane1
 </>
 Ottomane1
 <div class="body_info">
@@ -2625,7 +2627,7 @@ o．a．
 @@@LINK=o.Ä.
 </>
 o．a．
-@@@LINK=o.ä.
+@@@LINK=o.Ä.
 </>
 o．b．
 @@@LINK=o.B.
@@ -2663,7 +2665,7 @@ p
 </>
 p
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035331"></a><div class="item_normal" id="id_00035331"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">p</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">P</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1832.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">peː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">P<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00035331_Y001"></a><div class="mean_yoreiyaku" id="id_00035331_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">P</span> wie Paula</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保拉的佩（国内用）。</span></span></span></div><a name="00035331_Y002"></a><div class="mean_yoreiyaku" id="id_00035331_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">P</span> wie Paris</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">巴黎的佩（国际用）。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035332"></a><div class="item_normal" id="id_00035332"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">p</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">piáːno</span></span><span class="kg_hatuon_par">］</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">钢琴<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">虚弱地<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">p</span>iano<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pɔnt</span></span><span class="kg_hatuon_par">］</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">理</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">英镑<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">P</span>ond<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">próːtɔn</span></span><span class="kg_hatuon_par">］</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">理</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">质子<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">P</span>roton<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pᴜŋkt</span></span><span class="kg_hatuon_par">］</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">印</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（活字的）点数<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">P</span>unkt<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 P.
@@ -2793,10 +2795,10 @@ pack
 @@@LINK=Pack1
 </>
 Pack
-@@@LINK=Pack2
+@@@LINK=Pack1
 </>
 pack
-@@@LINK=Pack2
+@@@LINK=Pack1
 </>
 Pack1
 <div class="body_info">
@@ -3711,10 +3713,10 @@ papa
 @@@LINK=Papa1
 </>
 Papa
-@@@LINK=Papa2
+@@@LINK=Papa1
 </>
 papa
-@@@LINK=Papa2
+@@@LINK=Papa1
 </>
 Papa1
 <div class="body_info">

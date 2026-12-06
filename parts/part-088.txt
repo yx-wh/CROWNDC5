@@ -176,10 +176,10 @@ steuer
 @@@LINK=Steuer1
 </>
 Steuer
-@@@LINK=Steuer2
+@@@LINK=Steuer1
 </>
 steuer
-@@@LINK=Steuer2
+@@@LINK=Steuer1
 </>
 Steuer1
 <div class="body_info">
@@ -219,7 +219,7 @@ steuerbar
 @@@LINK=steuerbar1
 </>
 steuerbar
-@@@LINK=steuerbar2
+@@@LINK=steuerbar1
 </>
 steuerbar1
 <div class="body_info">
@@ -597,7 +597,7 @@ Stewardess
 </div>
 </>
 stewardess
-@@@LINK=Stewardeß
+@@@LINK=Stewardess
 </>
 stewardeß
 @@@LINK=Stewardeß
@@ -781,10 +781,10 @@ sticker
 @@@LINK=Sticker1
 </>
 Sticker
-@@@LINK=Sticker2
+@@@LINK=Sticker1
 </>
 sticker
-@@@LINK=Sticker2
+@@@LINK=Sticker1
 </>
 Sticker1
 <div class="body_info">
@@ -1086,7 +1086,7 @@ stieren
 @@@LINK=stieren1
 </>
 stieren
-@@@LINK=stieren2
+@@@LINK=stieren1
 </>
 stieren1
 <div class="body_info">
@@ -1167,10 +1167,10 @@ stift
 @@@LINK=Stift1
 </>
 Stift
-@@@LINK=Stift2
+@@@LINK=Stift1
 </>
 stift
-@@@LINK=Stift2
+@@@LINK=Stift1
 </>
 Stift1
 <div class="body_info">
@@ -1199,10 +1199,10 @@ stifter
 @@@LINK=Stifter1
 </>
 Stifter
-@@@LINK=Stifter2
+@@@LINK=Stifter1
 </>
 stifter
-@@@LINK=Stifter2
+@@@LINK=Stifter1
 </>
 Stifter1
 <div class="body_info">
@@ -2074,16 +2074,16 @@ stock
 @@@LINK=Stock1
 </>
 Stock
-@@@LINK=Stock2
+@@@LINK=Stock1
 </>
 stock
-@@@LINK=Stock2
+@@@LINK=Stock1
 </>
 Stock
-@@@LINK=Stock3
+@@@LINK=Stock1
 </>
 stock
-@@@LINK=Stock3
+@@@LINK=Stock1
 </>
 Stock1
 <div class="body_info">
@@ -2293,7 +2293,7 @@ Stoffname
 </div>
 </>
 stoffname
-@@@LINK=语法物质名词
+@@@LINK=Stoffname
 </>
 stoffsammlung
 @@@LINK=Stoffsammlung
@@ -2366,10 +2366,10 @@ stollen
 @@@LINK=Stollen1
 </>
 Stollen
-@@@LINK=Stollen2
+@@@LINK=Stollen1
 </>
 stollen
-@@@LINK=Stollen2
+@@@LINK=Stollen1
 </>
 Stollen1
 <div class="body_info">
@@ -2597,10 +2597,10 @@ store
 @@@LINK=Store1
 </>
 Store
-@@@LINK=Store2
+@@@LINK=Store1
 </>
 store
-@@@LINK=Store2
+@@@LINK=Store1
 </>
 Store1
 <div class="body_info">
@@ -3055,7 +3055,7 @@ Straferlass
 </div>
 </>
 straferlass
-@@@LINK=Straferlaß
+@@@LINK=Straferlass
 </>
 straferlaß
 @@@LINK=Straferlaß
@@ -3234,7 +3234,7 @@ Strafprozess
 </div>
 </>
 strafprozess
-@@@LINK=Strafprozeß
+@@@LINK=Strafprozess
 </>
 strafprozessordnung
 @@@LINK=Strafprozessordnung
@@ -3768,7 +3768,7 @@ Strass
 </div>
 </>
 strass
-@@@LINK=Straß
+@@@LINK=Strass
 </>
 strassab
 @@@LINK=straßab

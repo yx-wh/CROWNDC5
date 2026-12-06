@@ -36,7 +36,7 @@ vorn
 @@@LINK=vorn1
 </>
 vorn
-@@@LINK=vorn2
+@@@LINK=vorn1
 </>
 vorn1
 <div class="body_info">
@@ -426,7 +426,7 @@ Vorschlussrunde
 </div>
 </>
 vorschlussrunde
-@@@LINK=Vorschlußrunde
+@@@LINK=Vorschlussrunde
 </>
 vorschlußrunde
 @@@LINK=Vorschlußrunde
@@ -500,7 +500,7 @@ Vorschuss
 </div>
 </>
 vorschuss
-@@@LINK=Vorschuß
+@@@LINK=Vorschuss
 </>
 vorschusslorbeeren
 @@@LINK=Vorschusslorbeeren
@@ -601,7 +601,7 @@ Vorsilbe
 </div>
 </>
 vorsilbe
-@@@LINK=语法前缀
+@@@LINK=Vorsilbe
 </>
 Vorsilbe des Verbs
 @@@LINK=语法带前缀动词
@@ -1865,7 +1865,7 @@ v．
 @@@LINK=V.
 </>
 v．
-@@@LINK=v.
+@@@LINK=V.
 </>
 v．a．
 @@@LINK=v.a.
@@ -1909,7 +1909,7 @@ W
 </div>
 </>
 w
-@@@LINK=w, W
+@@@LINK=W
 </>
 waadt
 @@@LINK=dieWaadt
@@ -2148,7 +2148,7 @@ wachsen
 @@@LINK=wachsen1
 </>
 wachsen
-@@@LINK=wachsen2
+@@@LINK=wachsen1
 </>
 wachsen1
 <div class="body_info">
@@ -2242,10 +2242,12 @@ Wachtel
 </div>
 </>
 Wachtel
-@@@LINK=Wachtel1
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055678"></a><div class="item_normal" id="id_00055678"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wach<span class="kg_wake">･</span>tel<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">váxt(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wach<span class="kg_wake">･</span>tel<span class="kg_midasigo_gokosei">=</span>hund</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">váxt(ə)lhᴜn<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">史宾格犬［犬］<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 wachtel
-@@@LINK=Wachtel1
+@@@LINK=Wachtel
 </>
 Wachtel1
 <div class="body_info">
@@ -3063,7 +3065,9 @@ wahren
 </div>
 </>
 wahren
-@@@LINK=währen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055787"></a><div class="item_normal" id="id_00055787"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">wah<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00080162.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">váːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">保持<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">维持（保持）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">遵守<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055787_Y001"></a><div class="mean_yoreiyaku" id="id_00055787_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">sein</span> Gesicht <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保持<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>面目。</span></span></span></div><a name="00055787_Y002"></a><div class="mean_yoreiyaku" id="id_00055787_Y002"><span class="yorei_box"><span class="scope_yorei">ein Geheimnis <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">保守秘密。</span></span></span></div><a name="00055787_Y003"></a><div class="mean_yoreiyaku" id="id_00055787_Y003"><span class="yorei_box"><span class="scope_yorei">den Schein <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">修饰体裁。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">守护<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">支持<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055787_Y004"></a><div class="mean_yoreiyaku" id="id_00055787_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">seine</span> Rechte <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">维护自己的权利。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 wahrend
 @@@LINK=während
@@ -3241,10 +3245,12 @@ Wahrung
 </div>
 </>
 Wahrung
-@@@LINK=Währung
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055813"></a><div class="item_normal" id="id_00055813"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Wah<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">váːrᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">保持<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">确保<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 wahrung
-@@@LINK=Währung
+@@@LINK=Wahrung
 </>
 Wahrungsanleihe
 @@@LINK=Währungsanleihe
@@ -3674,10 +3680,10 @@ wall
 @@@LINK=Wall1
 </>
 Wall
-@@@LINK=Wall2
+@@@LINK=Wall1
 </>
 wall
-@@@LINK=Wall2
+@@@LINK=Wall1
 </>
 Wall1
 <div class="body_info">
@@ -3701,7 +3707,7 @@ wallen
 @@@LINK=wallen1
 </>
 wallen
-@@@LINK=wallen2
+@@@LINK=wallen1
 </>
 wallen1
 <div class="body_info">
@@ -3812,7 +3818,7 @@ Walnuss
 </div>
 </>
 walnuss
-@@@LINK=Walnuß
+@@@LINK=Walnuss
 </>
 walnussbaum
 @@@LINK=Walnussbaum
@@ -3863,7 +3869,7 @@ Walross
 </div>
 </>
 walross
-@@@LINK=Walroß
+@@@LINK=Walross
 </>
 walroß
 @@@LINK=Walroß
@@ -3930,7 +3936,9 @@ walzen
 </div>
 </>
 walzen
-@@@LINK=wälzen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055901"></a><div class="item_normal" id="id_00055901"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">wal<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">vál<span class="mj_tie">ts</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（用轧辊）轧制<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">弄平<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">碾碎<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">挤压<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">walzen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s<span class="kg_sihai_comma">,</span></span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">进行遍历之旅<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">流浪<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（跳华尔兹）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div></div>
+</div>
 </>
 walzenformig
 @@@LINK=walzenförmig
@@ -3949,10 +3957,12 @@ Walzer
 </div>
 </>
 Walzer
-@@@LINK=Wälzer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00055904"></a><div class="item_normal" id="id_00055904"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Wal<span class="kg_wake">･</span>zer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2670.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">vál<span class="mj_tie">ts</span>ɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">waltz</span></span></span><span class="kg_betukei_box_par">）</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">舞蹈</span><span class="kg_senmon_sep">・</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">华尔兹</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">圆舞曲<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00055904_Y001"></a><div class="mean_yoreiyaku" id="id_00055904_Y001"><span class="yorei_box"><span class="scope_yorei">Wiener <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">维也纳华尔兹。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 walzer
-@@@LINK=Wälzer
+@@@LINK=Walzer
 </>
 walzerschritt
 @@@LINK=Walzerschritt

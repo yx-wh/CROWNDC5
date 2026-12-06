@@ -276,10 +276,10 @@ zelt
 @@@LINK=Zelt1
 </>
 Zelt
-@@@LINK=Zelt2
+@@@LINK=Zelt1
 </>
 zelt
-@@@LINK=Zelt2
+@@@LINK=Zelt1
 </>
 Zelt1
 <div class="body_info">
@@ -904,7 +904,7 @@ zerbirst
 @@@LINK=du,erzerbirst
 </>
 zerbirst
-@@@LINK=zerbirst2
+@@@LINK=du,erzerbirst
 </>
 zerbirst2
 <div class="body_info">
@@ -1065,7 +1065,7 @@ zerfahren
 @@@LINK=zerfahren1
 </>
 zerfahren
-@@@LINK=zerfahren2
+@@@LINK=zerfahren1
 </>
 zerfahren1
 <div class="body_info">
@@ -1103,7 +1103,7 @@ zerfallen
 @@@LINK=zerfallen1
 </>
 zerfallen
-@@@LINK=zerfallen2
+@@@LINK=zerfallen1
 </>
 zerfallen1
 <div class="body_info">
@@ -1214,7 +1214,7 @@ zerfressen
 @@@LINK=zerfressen1
 </>
 zerfressen
-@@@LINK=zerfressen2
+@@@LINK=zerfressen1
 </>
 zerfressen1
 <div class="body_info">
@@ -1307,7 +1307,7 @@ zerhauen
 @@@LINK=zerhauen()1
 </>
 zerhauen
-@@@LINK=zerhauen2
+@@@LINK=zerhauen()1
 </>
 zerhauen()
 @@@LINK=zerhauen()1
@@ -1447,7 +1447,7 @@ zerlassen
 @@@LINK=zerlassen1
 </>
 zerlassen
-@@@LINK=zerlassen2
+@@@LINK=zerlassen1
 </>
 zerlassen1
 <div class="body_info">
@@ -1466,7 +1466,7 @@ zerlaufen
 @@@LINK=zerlaufen1
 </>
 zerlaufen
-@@@LINK=zerlaufen2
+@@@LINK=zerlaufen1
 </>
 zerlaufen1
 <div class="body_info">
@@ -1506,7 +1506,7 @@ zerlesen
 @@@LINK=zerlesen1
 </>
 zerlesen
-@@@LINK=zerlesen2
+@@@LINK=zerlesen1
 </>
 zerlesen1
 <div class="body_info">
@@ -1574,7 +1574,7 @@ zermahlen
 @@@LINK=zermahlen1
 </>
 zermahlen
-@@@LINK=zermahlen2
+@@@LINK=zermahlen1
 </>
 zermahlen1
 <div class="body_info">
@@ -1835,7 +1835,7 @@ zerschlagen
 @@@LINK=zerschlagen1
 </>
 zerschlagen
-@@@LINK=zerschlagen2
+@@@LINK=zerschlagen1
 </>
 zerschlagen1
 <div class="body_info">
@@ -2006,7 +2006,7 @@ zerspalten
 @@@LINK=zerspalten()1
 </>
 zerspalten
-@@@LINK=zerspalten2
+@@@LINK=zerspalten()1
 </>
 zerspalten()
 @@@LINK=zerspalten()1
@@ -2173,7 +2173,7 @@ zerstossen
 @@@LINK=zerstoßen1
 </>
 zerstossen
-@@@LINK=zerstoßen2
+@@@LINK=zerstoßen1
 </>
 zerstosst
 @@@LINK=du,erzerstößt
@@ -2182,7 +2182,7 @@ zerstoßen
 @@@LINK=zerstoßen1
 </>
 zerstoßen
-@@@LINK=zerstoßen2
+@@@LINK=zerstoßen1
 </>
 zerstoßen1
 <div class="body_info">
@@ -2394,7 +2394,7 @@ zertreten
 @@@LINK=zertreten1
 </>
 zertreten
-@@@LINK=zertreten2
+@@@LINK=zertreten1
 </>
 zertreten1
 <div class="body_info">
@@ -2410,7 +2410,7 @@ zertritt
 @@@LINK=er zertritt1
 </>
 zertritt
-@@@LINK=zertritt2
+@@@LINK=er zertritt1
 </>
 zertritt2
 <div class="body_info">
@@ -2620,7 +2620,7 @@ zeugen
 @@@LINK=zeugen1
 </>
 zeugen
-@@@LINK=zeugen2
+@@@LINK=zeugen1
 </>
 zeugen1
 <div class="body_info">
@@ -3704,7 +3704,7 @@ zinken
 @@@LINK=zinken1
 </>
 zinken
-@@@LINK=zinken2
+@@@LINK=zinken1
 </>
 zinken1
 <div class="body_info">
@@ -3958,7 +3958,7 @@ Zirkelschluss
 </div>
 </>
 zirkelschluss
-@@@LINK=Zirkelschluß
+@@@LINK=Zirkelschluss
 </>
 zirkelschluß
 @@@LINK=Zirkelschluß

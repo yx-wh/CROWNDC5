@@ -87,11 +87,13 @@ a
 </>
 a
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000001"></a><div class="item_normal" id="id_00000001"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">a</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">A</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0001.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">aː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">A<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">开始<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">最初<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000001_Y001"></a><div class="mean_yoreiyaku" id="id_00000001_Y001"><span class="yorei_box"><span class="scope_yorei">ein kurzes <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">langes</span><span class="kg_iikae_box_par">）</span></span> <span class="mj_em_ita">a</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">短（长）音的啊。</span></span></span></div><a name="00000001_Y002"></a><div class="mean_yoreiyaku" id="id_00000001_Y002"><span class="yorei_box"><span class="scope_yorei">ein großes <span class="mj_em_ita">A</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">kleines <span class="mj_em_ita">a</span></span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">大写（小写）的A。</span></span></span></div><a name="00000001_Y003"></a><div class="mean_yoreiyaku" id="id_00000001_Y003"><span class="yorei_box"><span class="scope_yorei">von <span class="mj_em_ita">A</span> bis Z</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="yoyaku_kubun_box"><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅰ<span class="kg_yoyaku_kubun_par">)</span></span>从A到Z</span><span class="kg_yoyaku_kubun_sep">;</span><span class="mean_yoyaku_kubun"><span class="kg_yoyaku_kubun">ⅱ<span class="kg_yoyaku_kubun_par">)</span></span>从最初到最后，全部，完全。</span></span></span></span></div><a name="00000001_Y004"></a><div class="mean_yoreiyaku" id="id_00000001_Y004"><span class="yorei_box"><span class="scope_yorei">das <span class="mj_em_ita">A</span> und <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">das</span><span class="kg_shoryaku_box_par">］</span></span> O</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">开始与结束（指希腊字母表中的第一个字母 Α（Alpha）和最后一个字母 Ω（Omega））；<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>最重要的部分，核心，精髓。</span></span></span></div><a name="00000001_Y005"></a><div class="mean_yoreiyaku" id="id_00000001_Y005"><span class="yorei_box"><span class="scope_yorei">Wer <span class="mj_em_ita">A</span> sagt, muss auch B sagen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚语</span><span class="kg_senmon_box_par">〗</span></span>既已上船，就继续走下去吧<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>说了A的人，也必须说B。<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00000001_Y006"></a><div class="mean_yoreiyaku" id="id_00000001_Y006"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">A</span> wie Anton</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">安东的阿（国内用）。</span></span></span></div><a name="00000001_Y007"></a><div class="mean_yoreiyaku" id="id_00000001_Y007"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">A</span> wie Amsterdam</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">阿姆斯特丹的阿（国际用）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">イ音<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000001_Y008"></a><div class="mean_yoreiyaku" id="id_00000001_Y008"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">a</span>-Moll</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">I短调。</span></span></span></div><a name="00000001_Y009"></a><div class="mean_yoreiyaku" id="id_00000001_Y009"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">A</span>-Dur</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">E大调。</span></span></span></div></div><span class="mean_tuduri"><span class="kg_tuduri">拼写</span>小调用小写字母表示，大调用大写字母表示。</span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000003"></a><div class="item_normal" id="id_00000003"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">a</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">aːr</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">弧度<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">A</span>r<sup>1</sup><span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 a
-@@@LINK=à
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000003"></a><div class="item_normal" id="id_00000003"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">a</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">aːr</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">弧度<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">A</span>r<sup>1</sup><span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 a-
 <div class="body_info">
@@ -104,7 +106,9 @@ a.
 </div>
 </>
 a.
-@@@LINK=a.1
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000008"></a><div class="item_normal" id="id_00000008"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">a.<span class="kg_hw_hnum">2</span></span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">A.</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">áno</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（用于年份之前）…年<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>拉丁语<span class="mj_em_gothicbold">A</span>nno<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000008_Y001"></a><div class="mean_yoreiyaku" id="id_00000008_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">a</span>. <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="mj_em_ita">A</span>.</span><span class="kg_iikae_box_par">）</span></span> 2000</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在2000年。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://A.D." class="link">A.D.</a></span></span></span></span></span></div></div></div></div></div></div>
+</div>
 </>
 a.1
 <div class="body_info">
@@ -277,7 +281,7 @@ abbekommen
 @@@LINK=abbekommen1
 </>
 abbekommen
-@@@LINK=abbekommen2
+@@@LINK=abbekommen1
 </>
 abbekommen1
 <div class="body_info">
@@ -293,7 +297,7 @@ abberufen
 @@@LINK=abberufen1
 </>
 abberufen
-@@@LINK=abberufen2
+@@@LINK=abberufen1
 </>
 abberufen1
 <div class="body_info">
@@ -568,7 +572,9 @@ abdampfen
 </div>
 </>
 abdampfen
-@@@LINK=abdämpfen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000079"></a><div class="item_normal" id="id_00000079"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ab<img src="bunri.png" alt="|" class="ico_bunri">damp<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ápdam<span class="mj_tie">pf</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">散发蒸汽<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（因发热而）失去水分<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000079_Y001"></a><div class="mean_yoreiyaku" id="id_00000079_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> lassen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［煮过或焯过的东西］晾凉。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">化</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">蒸发<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">abfahren</span></span>）（汽车・轮船）出发<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（乘汽车/轮船）出发<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">abdampfen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">化</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">使其蒸发<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
+</div>
 </>
 abdanken
 <div class="body_info">
@@ -646,7 +652,9 @@ abdrucken
 </div>
 </>
 abdrucken
-@@@LINK=abdrücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000093"></a><div class="item_normal" id="id_00000093"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ab<img src="bunri.png" alt="|" class="ico_bunri">dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ápdrᴜk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（在新闻、杂志等上）刊登<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 abdrängen
 <div class="body_info">
@@ -1223,7 +1231,7 @@ Abfluss
 </div>
 </>
 abfluss
-@@@LINK=Abfluß
+@@@LINK=Abfluss
 </>
 abflussgraben
 @@@LINK=Abflussgraben
@@ -2190,7 +2198,7 @@ Abguss
 </div>
 </>
 abguss
-@@@LINK=Abguß
+@@@LINK=Abguss
 </>
 abguß
 @@@LINK=Abguß
@@ -2506,7 +2514,7 @@ abkehren
 @@@LINK=abkehren1
 </>
 abkehren
-@@@LINK=abkehren2
+@@@LINK=abkehren1
 </>
 abkehren1
 <div class="body_info">
@@ -2659,7 +2667,7 @@ abkurzung
 @@@LINK=Abkürzung
 </>
 abkurzung
-@@@LINK=语法缩写
+@@@LINK=Abkürzung
 </>
 Abkurzungszeichen
 @@@LINK=Abkürzungszeichen
@@ -2701,7 +2709,9 @@ Abkürzung
 </div>
 </>
 Abkürzung
-@@@LINK=语法缩写
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000410"></a><div class="item_normal" id="id_00000410"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Ab<span class="kg_wake">･</span>kür<span class="kg_wake">･</span>zung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0012.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ápkʏr<span class="mj_tie">ts</span>ᴜŋ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">缩写</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">省略</span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">缩写 （<span class="kg_logo_ryaku">略</span>Abk.）. <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">略记法<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">近道<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000410_Y001"></a><div class="mean_yoreiyaku" id="id_00000410_Y001"><span class="yorei_box"><span class="scope_yorei">eine <span class="kg_midasisoto">～</span> nehmen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">抄近路。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 Abkürzungszeichen
 <div class="body_info">
@@ -2764,7 +2774,7 @@ Ablass
 </div>
 </>
 ablass
-@@@LINK=Ablaß
+@@@LINK=Ablass
 </>
 ablassbrief
 @@@LINK=Ablassbrief
@@ -2814,7 +2824,7 @@ Ablaut
 </div>
 </>
 ablaut
-@@@LINK=语法元音交替（Ablaut）
+@@@LINK=Ablaut
 </>
 ablauten
 <div class="body_info">
@@ -2884,7 +2894,7 @@ Ableitung
 </div>
 </>
 ableitung
-@@@LINK=语法派生词
+@@@LINK=Ableitung
 </>
 ablenken
 <div class="body_info">
@@ -3221,7 +3231,9 @@ abnutzen
 </div>
 </>
 abnutzen
-@@@LINK=abnützen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000485"></a><div class="item_normal" id="id_00000485"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ab<img src="bunri.png" alt="|" class="ico_bunri">nut<span class="kg_wake">･</span>zen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ápnᴜ<span class="mj_tie">ts</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka9" class="link">変化 9</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">用旧<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（使用）磨损<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000485_Y001"></a><div class="mean_yoreiyaku" id="id_00000485_Y001"><span class="yorei_box"><span class="scope_yorei">ein <span class="mj_em_ita">abgenutzter</span> Teppich</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">磨得破旧的地毯。</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">abnutzen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">磨穿<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">磨灭<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
+</div>
 </>
 abnutzung
 @@@LINK=Abnutzung
@@ -3232,10 +3244,12 @@ Abnutzung
 </div>
 </>
 Abnutzung
-@@@LINK=Abnützung
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000487"></a><div class="item_normal" id="id_00000487"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ab<span class="kg_wake">･</span>nut<span class="kg_wake">･</span>zung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ápnᴜ<span class="mj_tie">ts</span>ᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>多个罕见<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">反复使用（被用旧）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">磨损<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">损耗<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 abnutzung
-@@@LINK=Abnützung
+@@@LINK=Abnutzung
 </>
 abnötigen
 <div class="body_info">
@@ -3301,10 +3315,10 @@ abort
 @@@LINK=Abort1
 </>
 Abort
-@@@LINK=Abort2
+@@@LINK=Abort1
 </>
 abort
-@@@LINK=Abort2
+@@@LINK=Abort1
 </>
 Abort1
 <div class="body_info">
@@ -3559,7 +3573,7 @@ Abriss
 </div>
 </>
 abriss
-@@@LINK=Abriß
+@@@LINK=Abriss
 </>
 abriß
 @@@LINK=Abriß
@@ -3656,7 +3670,7 @@ absacken
 @@@LINK=absacken1
 </>
 absacken
-@@@LINK=absacken2
+@@@LINK=absacken1
 </>
 absacken1
 <div class="body_info">
@@ -3682,7 +3696,9 @@ absagen
 </div>
 </>
 absagen
-@@@LINK=absägen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00000551"></a><div class="item_normal" id="id_00000551"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>ab<img src="bunri.png" alt="|" class="ico_bunri">sa<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00010048.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ápzaː<span class="mj_em_ita">ɡ</span>(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（访问・参加等）<span class="mj_em_gothicbold">取消</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（集会、远足等）取消<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">宣布广播结束<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">absagen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zusagen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span>（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>告知取消（拒绝）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00000551_Y001"></a><div class="mean_yoreiyaku" id="id_00000551_Y001"><span class="yorei_box"><span class="scope_yorei">Ich muss dir leider <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">很遗憾，去不了。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（与<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>）断交<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>）抛弃<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span>放弃（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）<span class="kg_yakugo_period">.</span></span></span><span class="sansho_kakobunsi_box"><span class="kg_sansho_kakobunsi_box">⇨</span><span class="scope_sansho"><a href="bword://abgesagt" class="link">abgesagt<span class="kg_sansho_period">.</span></a></span></span></div></div></div></div></div>
+</div>
 </>
 absahnen
 <div class="body_info">
@@ -3945,7 +3961,7 @@ Abschluss
 </div>
 </>
 abschluss
-@@@LINK=Abschluß
+@@@LINK=Abschluss
 </>
 Abschlussprufung
 @@@LINK=Abschlussprüfung
@@ -4142,7 +4158,7 @@ Abschuss
 </div>
 </>
 abschuss
-@@@LINK=Abschuß
+@@@LINK=Abschuss
 </>
 abschussig
 @@@LINK=abschüssig

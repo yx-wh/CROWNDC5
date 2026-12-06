@@ -732,7 +732,9 @@ kranken
 </div>
 </>
 kranken
-@@@LINK=kränken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027846"></a><div class="item_normal" id="id_00027846"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">kran<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00202357.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kráŋk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）正受着困扰<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00027846_Y001"></a><div class="mean_yoreiyaku" id="id_00027846_Y001"><span class="yorei_box"><span class="scope_yorei">am Magen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">胃不舒服。</span></span></span></div><a name="00027846_Y002"></a><div class="mean_yoreiyaku" id="id_00027846_Y002"><span class="yorei_box"><span class="scope_yorei">Ich <span class="mj_em_ita">kranke</span> an chronischem Geldmangel.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>我长期缺钱。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 krankenbesuch
 @@@LINK=Krankenbesuch
@@ -1082,10 +1084,12 @@ Kratze
 </div>
 </>
 Kratze
-@@@LINK=Krätze
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027897"></a><div class="item_normal" id="id_00027897"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Krat<span class="kg_wake">･</span>ze</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">krá<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">用于刮除的工具<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">工</span><span class="kg_senmon_box_par">〗</span></span>刮刀<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">梳毛<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>机<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 kratze
-@@@LINK=Krätze
+@@@LINK=Kratze
 </>
 kratzeisen
 @@@LINK=Kratzeisen
@@ -1109,10 +1113,12 @@ Kratzer
 </div>
 </>
 Kratzer
-@@@LINK=Krätzer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027901"></a><div class="item_normal" id="id_00027901"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Krat<span class="kg_wake">･</span>zer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">krá<span class="mj_tie">ts</span>ɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">抓痕<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">摩擦痕迹<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（用来）擦掉污渍等的工具<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 kratzer
-@@@LINK=Krätzer
+@@@LINK=Kratzer
 </>
 kratzfest
 <div class="body_info">
@@ -1145,7 +1151,7 @@ kraulen
 @@@LINK=kraulen1
 </>
 kraulen
-@@@LINK=kraulen2
+@@@LINK=kraulen1
 </>
 kraulen1
 <div class="body_info">
@@ -1380,10 +1386,10 @@ kredit
 @@@LINK=Kredit1
 </>
 Kredit
-@@@LINK=Kredit2
+@@@LINK=Kredit1
 </>
 kredit
-@@@LINK=Kredit2
+@@@LINK=Kredit1
 </>
 Kredit1
 <div class="body_info">
@@ -1550,7 +1556,7 @@ Kreiselkompass
 </div>
 </>
 kreiselkompass
-@@@LINK=Kreiselkompaß
+@@@LINK=Kreiselkompass
 </>
 kreiselkompaß
 @@@LINK=Kreiselkompaß
@@ -1754,7 +1760,7 @@ kreole
 </>
 Kreole
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027986"></a><div class="item_normal" id="id_00027986"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Kre<span class="kg_wake">･</span>o<span class="kg_wake">･</span>le</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kreóːlə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Kreolin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">克里奥尔语 （<span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span>拉丁美洲的移民白人后裔；<span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span>（巴西的）昔日黑奴的后裔；<span class="kg_sansho_saigi">ⅲ<span class="kg_sansho_saigi_par">)</span></span>（苏里南及其他地区的）黑人与白人的混血儿<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00027986_Y001"></a><div class="mean_yoreiyaku" id="id_00027986_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Kreolen</span>sprache</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">混合语，克里奥尔语。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00027986"></a><div class="item_normal" id="id_00027986"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Kre<span class="kg_wake">･</span>o<span class="kg_wake">･</span>le</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kreóːlə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Kreolin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">克里奥尔语 （<span class="kg_sansho_saigi">ⅰ<span class="kg_sansho_saigi_par">)</span></span>拉丁美洲的移民白人后裔；<span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span>（巴西的）昔日黑奴的后裔；<span class="kg_sansho_saigi">ⅲ<span class="kg_sansho_saigi_par">)</span></span>（苏里南及其他地区的）黑人与白人的混血儿<span class="kg_yakugo_period">）。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00027986_Y001"></a><div class="mean_yoreiyaku" id="id_00027986_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Kreolen</span>sprache</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">混合语，克里奥尔语。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 krepieren
@@ -1769,10 +1775,10 @@ krepp
 @@@LINK=Krepp1
 </>
 Krepp
-@@@LINK=Krepp2
+@@@LINK=Krepp1
 </>
 krepp
-@@@LINK=Krepp2
+@@@LINK=Krepp1
 </>
 Krepp1
 <div class="body_info">
@@ -1902,10 +1908,10 @@ kreuzer
 @@@LINK=Kreuzer1
 </>
 Kreuzer
-@@@LINK=Kreuzer2
+@@@LINK=Kreuzer1
 </>
 kreuzer
-@@@LINK=Kreuzer2
+@@@LINK=Kreuzer1
 </>
 Kreuzer1
 <div class="body_info">
@@ -2706,10 +2712,10 @@ kristall
 @@@LINK=Kristall1
 </>
 Kristall
-@@@LINK=Kristall2
+@@@LINK=Kristall1
 </>
 kristall
-@@@LINK=Kristall2
+@@@LINK=Kristall1
 </>
 Kristall1
 <div class="body_info">

@@ -1,8 +1,8 @@
 umfahren
-@@@LINK=umfahren2
+@@@LINK=umfahren1
 </>
 umfahren
-@@@LINK=umfahren3
+@@@LINK=umfahren1
 </>
 umfahren1
 <div class="body_info">
@@ -26,7 +26,7 @@ umfahrt
 @@@LINK=erumfährt
 </>
 umfahrt
-@@@LINK=Umfahrt
+@@@LINK=erumfährt
 </>
 Umfahrt
 <div class="body_info">
@@ -58,7 +58,7 @@ umfangen
 @@@LINK=umfangen1
 </>
 umfangen
-@@@LINK=umfangen2
+@@@LINK=umfangen1
 </>
 umfangen1
 <div class="body_info">
@@ -88,7 +88,7 @@ umfassen
 @@@LINK=umfassen1
 </>
 umfassen
-@@@LINK=umfassen2
+@@@LINK=umfassen1
 </>
 umfassen1
 <div class="body_info">
@@ -143,7 +143,7 @@ umfliegen
 @@@LINK=umfliegen1
 </>
 umfliegen
-@@@LINK=umfliegen2
+@@@LINK=umfliegen1
 </>
 umfliegen1
 <div class="body_info">
@@ -330,7 +330,7 @@ umgeben
 @@@LINK=umgeben1
 </>
 umgeben
-@@@LINK=umgeben2
+@@@LINK=umgeben1
 </>
 umgeben1
 <div class="body_info">
@@ -424,7 +424,7 @@ umgehen
 @@@LINK=umgehen1
 </>
 umgehen
-@@@LINK=umgehen2
+@@@LINK=umgehen1
 </>
 umgehen1
 <div class="body_info">
@@ -619,7 +619,7 @@ umgreifen
 @@@LINK=umgreifen1
 </>
 umgreifen
-@@@LINK=umgreifen2
+@@@LINK=umgreifen1
 </>
 umgreifen1
 <div class="body_info">
@@ -841,7 +841,7 @@ umhängen
 </>
 umhängen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00050662"></a><div class="item_normal" id="id_00050662"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">um<span class="kg_wake">･</span>hän<span class="kg_wake">･</span>gen<span class="kg_hw_kisoku">(*)</span><span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜmhɛ́ŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><span class="kg_daigogi">Ⅰ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka79" class="link">変化 79</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span><span class="kg_slash_sep">/</span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）周围挂着<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">在周围往下垂着的<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00050662_Y001"></a><div class="mean_yoreiyaku" id="id_00050662_Y001"><span class="yorei_box"><span class="scope_yorei">Fahnen <span class="mj_em_ita">umhingen</span> den Balkon.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">阳台周围挂着旗帜。</span></span></span></div></div></div></div><div class="mean_daigogi"><span class="kg_daigogi">Ⅱ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>规则变化<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">把（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）挂在（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>的）周围<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>用<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）覆盖四周<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00050662_Y002"></a><div class="mean_yoreiyaku" id="id_00050662_Y002"><span class="yorei_box"><span class="scope_yorei">die Möbel mit weißen Laken <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">用白色床单罩住家具。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00050662_Y003"></a><div class="mean_yoreiyaku" id="id_00050662_Y003"><span class="yorei_box"><span class="scope_yorei">Das Bild war mit Trauerflor <span class="mj_em_ita">umhängt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">遗像上挂着丧章。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00050661"></a><div class="item_normal" id="id_00050661"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">um<img src="bunri.png" alt="|" class="ico_bunri">hän<span class="kg_wake">･</span>gen<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́mhɛŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">挂到别的地方（用别的方法）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">更换<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">让（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）搭在<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的肩上<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">挂<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（把奖牌等）（挂在<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的）脖子上<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（让其背着背囊<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>等）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00050661_Y001"></a><div class="mean_yoreiyaku" id="id_00050661_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>递归地<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> einen Mantel <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">穿外套。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 Umhängetasche
@@ -944,7 +944,7 @@ umkleiden
 @@@LINK=umkleiden1
 </>
 umkleiden
-@@@LINK=umkleiden2
+@@@LINK=umkleiden1
 </>
 umkleiden1
 <div class="body_info">
@@ -1038,7 +1038,7 @@ umlagern
 @@@LINK=umlagern1
 </>
 umlagern
-@@@LINK=umlagern2
+@@@LINK=umlagern1
 </>
 umlagern1
 <div class="body_info">
@@ -1078,10 +1078,10 @@ umlaufen
 @@@LINK=umlaufen1
 </>
 umlaufen
-@@@LINK=umlaufen2
+@@@LINK=umlaufen1
 </>
 umlaufen
-@@@LINK=umlaufen3
+@@@LINK=umlaufen1
 </>
 umlaufen1
 <div class="body_info">
@@ -1113,7 +1113,7 @@ Umlaut
 </div>
 </>
 umlaut
-@@@LINK=语法变音符号
+@@@LINK=Umlaut
 </>
 umlauten
 <div class="body_info">
@@ -1132,7 +1132,7 @@ umlegen
 @@@LINK=umlegen1
 </>
 umlegen
-@@@LINK=umlegen2
+@@@LINK=umlegen1
 </>
 umlegen1
 <div class="body_info">
@@ -1242,7 +1242,7 @@ umpflanzen
 @@@LINK=umpflanzen1
 </>
 umpflanzen
-@@@LINK=umpflanzen2
+@@@LINK=umpflanzen1
 </>
 umpflanzen1
 <div class="body_info">
@@ -1344,13 +1344,13 @@ umreissen
 @@@LINK=umreißen1
 </>
 umreissen
-@@@LINK=umreißen2
+@@@LINK=umreißen1
 </>
 umreißen
 @@@LINK=umreißen1
 </>
 umreißen
-@@@LINK=umreißen2
+@@@LINK=umreißen1
 </>
 umreißen1
 <div class="body_info">
@@ -1511,7 +1511,7 @@ umschiffen
 @@@LINK=umschiffen1
 </>
 umschiffen
-@@@LINK=umschiffen2
+@@@LINK=umschiffen1
 </>
 umschiffen1
 <div class="body_info">
@@ -1580,7 +1580,7 @@ umschlingen
 @@@LINK=umschlingen1
 </>
 umschlingen
-@@@LINK=umschlingen2
+@@@LINK=umschlingen1
 </>
 umschlingen1
 <div class="body_info">
@@ -1650,7 +1650,7 @@ umschreiben
 @@@LINK=umschreiben1
 </>
 umschreiben
-@@@LINK=umschreiben2
+@@@LINK=umschreiben1
 </>
 umschreiben1
 <div class="body_info">
@@ -1669,10 +1669,10 @@ umschreibung
 @@@LINK=Umschreibung1
 </>
 Umschreibung
-@@@LINK=Umschreibung2
+@@@LINK=Umschreibung1
 </>
 umschreibung
-@@@LINK=Umschreibung2
+@@@LINK=Umschreibung1
 </>
 Umschreibung1
 <div class="body_info">
@@ -1871,7 +1871,7 @@ umspannen
 @@@LINK=umspannen1
 </>
 umspannen
-@@@LINK=umspannen2
+@@@LINK=umspannen1
 </>
 umspannen1
 <div class="body_info">
@@ -1924,7 +1924,7 @@ umspringen
 @@@LINK=umspringen1
 </>
 umspringen
-@@@LINK=umspringen2
+@@@LINK=umspringen1
 </>
 umspringen1
 <div class="body_info">
@@ -1952,7 +1952,9 @@ umspulen
 </div>
 </>
 umspulen
-@@@LINK=umspülen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00050849"></a><div class="item_normal" id="id_00050849"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">um<img src="bunri.png" alt="|" class="ico_bunri">spu<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́mʃpuːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（将胶片、磁带等）倒回<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 umspülen
 <div class="body_info">
@@ -1998,7 +2000,7 @@ Umstandsbestimmung
 </div>
 </>
 umstandsbestimmung
-@@@LINK=语法状语
+@@@LINK=Umstandsbestimmung
 </>
 umstandskleid
 @@@LINK=Umstandskleid
@@ -2036,7 +2038,7 @@ Umstandssatz
 </div>
 </>
 umstandssatz
-@@@LINK=语法情境句
+@@@LINK=Umstandssatz
 </>
 umstandswort
 @@@LINK=Umstandswort
@@ -2050,7 +2052,7 @@ umstecken
 @@@LINK=umstecken1
 </>
 umstecken
-@@@LINK=umstecken2
+@@@LINK=umstecken1
 </>
 umstecken1
 <div class="body_info">
@@ -2113,7 +2115,7 @@ umstellen
 @@@LINK=umstellen1
 </>
 umstellen
-@@@LINK=umstellen2
+@@@LINK=umstellen1
 </>
 umstellen1
 <div class="body_info">
@@ -2665,7 +2667,7 @@ umziehen
 @@@LINK=umziehen1
 </>
 umziehen
-@@@LINK=umziehen2
+@@@LINK=umziehen1
 </>
 umziehen1
 <div class="body_info">
@@ -3533,7 +3535,9 @@ unbeschrankt
 </div>
 </>
 unbeschrankt
-@@@LINK=unbeschränkt
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051087"></a><div class="item_normal" id="id_00051087"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>schrankt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211647.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́nbəʃraŋkt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（铁路道口）没有栏木的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 unbeschreiblich
 <div class="body_info">

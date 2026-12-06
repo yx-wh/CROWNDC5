@@ -141,13 +141,13 @@ Puff
 @@@LINK=Puff1
 </>
 Puff
-@@@LINK=Puff2
+@@@LINK=Puff1
 </>
 Puff
-@@@LINK=Puff3
+@@@LINK=Puff1
 </>
 Puff
-@@@LINK=Puff4
+@@@LINK=Puff1
 </>
 Puff1
 <div class="body_info">
@@ -385,7 +385,7 @@ Pulverfass
 </div>
 </>
 pulverfass
-@@@LINK=Pulverfaß
+@@@LINK=Pulverfass
 </>
 pulverfaß
 @@@LINK=Pulverfaß
@@ -540,7 +540,7 @@ Punkt
 </div>
 </>
 punkt
-@@@LINK=语法句点
+@@@LINK=Punkt
 </>
 punkten
 <div class="body_info">
@@ -1291,7 +1291,7 @@ p．a．
 @@@LINK=p. A.
 </>
 p．a．
-@@@LINK=p. a.
+@@@LINK=p. A.
 </>
 p．chr．
 @@@LINK=p.Chr.
@@ -1534,7 +1534,9 @@ quaken
 </div>
 </>
 quaken
-@@@LINK=quäken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037727"></a><div class="item_normal" id="id_00037727"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">qua<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210671.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">kváːk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（青蛙）呱呱地叫<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（鸭子）嘎嘎叫<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（人3/人4）哇哇乱叫<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Quaker
 @@@LINK=Quäker
@@ -1761,10 +1763,10 @@ quark
 @@@LINK=Quark1
 </>
 Quark
-@@@LINK=Quark2
+@@@LINK=Quark1
 </>
 quark
-@@@LINK=Quark2
+@@@LINK=Quark1
 </>
 Quark1
 <div class="body_info">
@@ -1799,10 +1801,10 @@ quart
 @@@LINK=Quart1
 </>
 Quart
-@@@LINK=Quart2
+@@@LINK=Quart1
 </>
 quart
-@@@LINK=Quart2
+@@@LINK=Quart1
 </>
 Quart1
 <div class="body_info">
@@ -1839,7 +1841,7 @@ Quartalabschluss
 </div>
 </>
 quartalabschluss
-@@@LINK=Quartalabschluß
+@@@LINK=Quartalabschluss
 </>
 quartalabschluß
 @@@LINK=Quartalabschluß
@@ -2368,7 +2370,7 @@ Querpass
 </div>
 </>
 querpass
-@@@LINK=Querpaß
+@@@LINK=Querpass
 </>
 querpaß
 @@@LINK=Querpaß
@@ -2540,10 +2542,10 @@ quetsche
 @@@LINK=Quetsche1
 </>
 Quetsche
-@@@LINK=Quetsche2
+@@@LINK=Quetsche1
 </>
 quetsche
-@@@LINK=Quetsche2
+@@@LINK=Quetsche1
 </>
 Quetsche1
 <div class="body_info">
@@ -2613,10 +2615,10 @@ queue
 @@@LINK=Queue1
 </>
 Queue
-@@@LINK=Queue2
+@@@LINK=Queue1
 </>
 queue
-@@@LINK=Queue2
+@@@LINK=Queue1
 </>
 Queue1
 <div class="body_info">
@@ -2930,10 +2932,10 @@ R
 </div>
 </>
 r
-@@@LINK=r, R
+@@@LINK=R
 </>
 r
-@@@LINK=r, R
+@@@LINK=R
 </>
 R.
 <div class="body_info">
@@ -3321,7 +3323,9 @@ radeln
 </div>
 </>
 radeln
-@@@LINK=rädeln
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00037960"></a><div class="item_normal" id="id_00037960"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ra<span class="kg_wake">･</span>deln</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210693.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ráːd(ə)ln</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka11" class="link">変化 11</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">骑自行车去<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">骑自行车<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>Rad<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 Radelsfuhrer
 @@@LINK=Rädelsführer

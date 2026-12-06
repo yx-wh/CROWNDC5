@@ -854,7 +854,7 @@ Bierfass
 </div>
 </>
 bierfass
-@@@LINK=Bierfaß
+@@@LINK=Bierfass
 </>
 bierfaß
 @@@LINK=Bierfaß
@@ -2254,7 +2254,7 @@ birst
 @@@LINK=birst2
 </>
 birst
-@@@LINK=du,erbirst
+@@@LINK=birst2
 </>
 birst2
 <div class="body_info">
@@ -2827,7 +2827,7 @@ blass
 @@@LINK=blass()
 </>
 blass
-@@@LINK=blaß
+@@@LINK=blass()
 </>
 blass()
 <div class="body_info">
@@ -2877,10 +2877,12 @@ Blatter
 </div>
 </>
 Blatter
-@@@LINK=Blätter
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00007004"></a><div class="item_normal" id="id_00007004"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Blat<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">blátɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以复数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">天花<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">天花<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>瑞士<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">水疱<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 blatter
-@@@LINK=Blätter
+@@@LINK=Blatter
 </>
 blatterig
 @@@LINK=blätterig
@@ -3035,10 +3037,12 @@ Blaue
 </div>
 </>
 Blaue
-@@@LINK=Bläue
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00007028"></a><div class="item_normal" id="id_00007028"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Blau<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bl<span class="mj_tie">áu</span>ə</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><span class="kg_daigogi">Ⅰ</span><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅱ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">蓝色<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">蓝色的东西<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00007028_Y001"></a><div class="mean_yoreiyaku" id="id_00007028_Y001"><span class="yorei_box"><span class="scope_yorei">das <span class="mj_em_ita">Blaue</span> vom Himmel herunterlügen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>信口开河，胡吹一通。</span></span></span></div><a name="00007028_Y002"></a><div class="mean_yoreiyaku" id="id_00007028_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> das <span class="mj_em_ita">Blaue</span> vom Himmel <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">herunter</span><span class="kg_shoryaku_box_par">］</span></span> versprechen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>向<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>许下自己根本做不到的承诺。</span></span></span></div><a name="00007028_Y003"></a><div class="mean_yoreiyaku" id="id_00007028_Y003"><span class="yorei_box"><span class="scope_yorei">ins <span class="mj_em_ita">Blaue</span> <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">hinein</span><span class="kg_shoryaku_box_par">］</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">没有目的，只是漫无目的地。</span></span></span></div><a name="00007028_Y004"></a><div class="mean_yoreiyaku" id="id_00007028_Y004"><span class="yorei_box"><span class="scope_yorei">Fahrt ins <span class="mj_em_ita">Blaue</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">漫无目的的旅行。</span></span></span></div></div></div></div><div class="mean_daigogi"><span class="kg_daigogi">Ⅱ</span><span class="mean_midasi_yoso"><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">警官<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">旧100马克纸币<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 blaue
-@@@LINK=Bläue
+@@@LINK=Blaue
 </>
 blauen
 <div class="body_info">
@@ -3046,7 +3050,9 @@ blauen
 </div>
 </>
 blauen
-@@@LINK=bläuen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00007030"></a><div class="item_normal" id="id_00007030"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">blau<span class="kg_wake">･</span>en</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bl<span class="mj_tie">áu</span>ən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（天空渐渐）变蓝<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">带青色<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 blauhelm
 @@@LINK=Blauhelm
@@ -3219,16 +3225,16 @@ blei
 @@@LINK=Blei1
 </>
 Blei
-@@@LINK=Blei2
+@@@LINK=Blei1
 </>
 blei
-@@@LINK=Blei2
+@@@LINK=Blei1
 </>
 Blei
-@@@LINK=Blei3
+@@@LINK=Blei1
 </>
 blei
-@@@LINK=Blei3
+@@@LINK=Blei1
 </>
 Blei1
 <div class="body_info">
@@ -3272,7 +3278,7 @@ bleibenlassen
 @@@LINK=bleibenlassen1
 </>
 bleibenlassen
-@@@LINK=bleibenlassen2
+@@@LINK=bleibenlassen1
 </>
 bleibenlassen1
 <div class="body_info">

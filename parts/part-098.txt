@@ -125,7 +125,7 @@ Untergeschoss
 </div>
 </>
 untergeschoss
-@@@LINK=Untergeschoß
+@@@LINK=Untergeschoss
 </>
 untergeschoß
 @@@LINK=Untergeschoß
@@ -175,7 +175,7 @@ untergraben
 @@@LINK=untergraben1
 </>
 untergraben
-@@@LINK=untergraben2
+@@@LINK=untergraben1
 </>
 untergraben1
 <div class="body_info">
@@ -257,7 +257,7 @@ unterhalt
 @@@LINK=erunterhält
 </>
 unterhalt
-@@@LINK=Unterhalt
+@@@LINK=erunterhält
 </>
 Unterhalt
 <div class="body_info">
@@ -268,10 +268,10 @@ unterhalten
 @@@LINK=unterhalten1
 </>
 unterhalten
-@@@LINK=unterhalten2
+@@@LINK=unterhalten1
 </>
 unterhalten
-@@@LINK=unterhalten3
+@@@LINK=unterhalten1
 </>
 unterhalten1
 <div class="body_info">
@@ -590,13 +590,13 @@ Unterlass
 </div>
 </>
 unterlass
-@@@LINK=Unterlaß
+@@@LINK=Unterlass
 </>
 unterlassen
 @@@LINK=unterlassen1
 </>
 unterlassen
-@@@LINK=unterlassen2
+@@@LINK=unterlassen1
 </>
 unterlassen1
 <div class="body_info">
@@ -650,7 +650,7 @@ unterlaufen
 @@@LINK=unterlaufen1
 </>
 unterlaufen
-@@@LINK=unterlaufen2
+@@@LINK=unterlaufen1
 </>
 unterlaufen1
 <div class="body_info">
@@ -680,10 +680,10 @@ unterlegen
 @@@LINK=unterlegen1
 </>
 unterlegen
-@@@LINK=unterlegen2
+@@@LINK=unterlegen1
 </>
 unterlegen
-@@@LINK=unterlegen3
+@@@LINK=unterlegen1
 </>
 unterlegen1
 <div class="body_info">
@@ -1134,7 +1134,7 @@ unterschieben
 @@@LINK=unterschieben1
 </>
 unterschieben
-@@@LINK=unterschieben2
+@@@LINK=unterschieben1
 </>
 unterschieben1
 <div class="body_info">
@@ -1180,10 +1180,10 @@ unterschlagen
 @@@LINK=unterschlagen1
 </>
 unterschlagen
-@@@LINK=unterschlagen2
+@@@LINK=unterschlagen1
 </>
 unterschlagen
-@@@LINK=unterschlagen3
+@@@LINK=unterschlagen1
 </>
 unterschlagen1
 <div class="body_info">
@@ -1360,7 +1360,7 @@ untersetzen
 @@@LINK=untersetzen1
 </>
 untersetzen
-@@@LINK=untersetzen2
+@@@LINK=untersetzen1
 </>
 untersetzen1
 <div class="body_info">
@@ -1425,7 +1425,7 @@ unterstehen
 @@@LINK=unterstehen1
 </>
 unterstehen
-@@@LINK=unterstehen2
+@@@LINK=unterstehen1
 </>
 unterstehen1
 <div class="body_info">
@@ -1441,7 +1441,7 @@ unterstellen
 @@@LINK=unterstellen1
 </>
 unterstellen
-@@@LINK=unterstellen2
+@@@LINK=unterstellen1
 </>
 unterstellen1
 <div class="body_info">
@@ -1589,7 +1589,7 @@ Untersuchungsausschuss
 </div>
 </>
 untersuchungsausschuss
-@@@LINK=Untersuchungsausschuß
+@@@LINK=Untersuchungsausschuss
 </>
 untersuchungsausschuß
 @@@LINK=Untersuchungsausschuß
@@ -1986,7 +1986,7 @@ unterziehen
 @@@LINK=unterziehen1
 </>
 unterziehen
-@@@LINK=unterziehen2
+@@@LINK=unterziehen1
 </>
 unterziehen1
 <div class="body_info">
@@ -3549,7 +3549,7 @@ Urahne
 @@@LINK=Urahne2
 </>
 urahne
-@@@LINK=Urahne2
+@@@LINK=Urahn
 </>
 Urahne2
 <div class="body_info">

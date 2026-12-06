@@ -59,7 +59,7 @@ Satzart
 </div>
 </>
 satzart
-@@@LINK=语法句子种类
+@@@LINK=Satzart
 </>
 satzaussage
 @@@LINK=Satzaussage
@@ -94,7 +94,7 @@ Satzbauplan
 </div>
 </>
 satzbauplan
-@@@LINK=语法句型
+@@@LINK=Satzbauplan
 </>
 Satzbruch
 @@@LINK=语法破格句
@@ -117,7 +117,7 @@ Satzellipse
 </div>
 </>
 satzellipse
-@@@LINK=语法省略句
+@@@LINK=Satzellipse
 </>
 Satzerganzung
 @@@LINK=Satzergänzung
@@ -149,7 +149,7 @@ satzgefuge
 @@@LINK=Satzgefüge
 </>
 satzgefuge
-@@@LINK=语法复合句
+@@@LINK=Satzgefüge
 </>
 Satzgefüge
 <div class="body_info">
@@ -157,7 +157,9 @@ Satzgefüge
 </div>
 </>
 Satzgefüge
-@@@LINK=语法复合句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040617"></a><div class="item_normal" id="id_00040617"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Satz<span class="kg_midasigo_gokosei">=</span>ge<span class="kg_wake">･</span>fü<span class="kg_wake">･</span>ge</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ɡəfyːɡə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">言</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（主文と副文とから成る）付结文<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">复文<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">复合文。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 satzgegenstand
 @@@LINK=Satzgegenstand
@@ -176,7 +178,7 @@ Satzglied
 </div>
 </>
 satzglied
-@@@LINK=语法句子成分
+@@@LINK=Satzglied
 </>
 satzklammer
 @@@LINK=Satzklammer
@@ -187,7 +189,7 @@ Satzklammer
 </div>
 </>
 satzklammer
-@@@LINK=语法框形结构
+@@@LINK=Satzklammer
 </>
 satzlehre
 @@@LINK=Satzlehre
@@ -206,7 +208,7 @@ Satzmodell
 </div>
 </>
 satzmodell
-@@@LINK=语法句型
+@@@LINK=Satzmodell
 </>
 satzreihe
 @@@LINK=Satzreihe
@@ -217,7 +219,7 @@ Satzreihe
 </div>
 </>
 satzreihe
-@@@LINK=语法并列句
+@@@LINK=Satzreihe
 </>
 satzspiegel
 @@@LINK=Satzspiegel
@@ -236,7 +238,7 @@ Satztyp
 </div>
 </>
 satztyp
-@@@LINK=语法句型
+@@@LINK=Satztyp
 </>
 satzung
 @@@LINK=Satzung
@@ -544,7 +546,9 @@ saugen
 </div>
 </>
 saugen
-@@@LINK=säugen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040669"></a><div class="item_normal" id="id_00040669"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>sau<span class="kg_wake">･</span>gen<span class="kg_hw_kisoku">(*)</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060128.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">z<span class="mj_tie">áu</span><span class="mj_em_ita">ɡ</span>(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_hanboin"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="kg_dosihenka_num">ⅰ<span class="kg_dosihenka_num_par">)</span></span><span class="mj_dosihenka">sog</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">zoː<span class="mj_em_ita">k</span></span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="mj_dosihenka">gesogen</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəzóːɡ(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="kg_dosihenka_num">ⅱ<span class="kg_dosihenka_num_par">)</span></span><span class="mj_dosihenka">saugte</span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="mj_dosihenka">gesaugt</span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="kg_dosihenka">二虚</span>söge <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">zǿːɡə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="kg_dosihenka_sub_box_semicolon">;</span></span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka124" class="link">変化 124</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">吸う</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">すする<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（动物の子・乳児が乳を）饮む<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（ハチが蜜を）吸う<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（虫が血を）吸う<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（植物が水分を）吸収する<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y001"></a><div class="mean_yoreiyaku" id="id_00040669_Y001"><span class="yorei_box"><span class="scope_yorei">Saft aus der Apfelsine <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">オレンジに口をつけてその汁をすする.</span></span></span></div><a name="00040669_Y002"></a><div class="mean_yoreiyaku" id="id_00040669_Y002"><span class="yorei_box"><span class="scope_yorei">die Limonade mit einem Strohhalm aus der Flasche <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">レモネードを瓶からストローで饮む.</span></span></span></div><a name="00040669_Y003"></a><div class="mean_yoreiyaku" id="id_00040669_Y003"><span class="yorei_box"><span class="scope_yorei">Milch aus der Brust <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">乳房から母乳を饮む.</span></span></span></div><a name="00040669_Y004"></a><div class="mean_yoreiyaku" id="id_00040669_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> aus den Fingern <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>をでっちあげる（指から知识・知恵をしゃぶり取れるという俗信から）.</span></span></span></div><a name="00040669_Y005"></a><div class="mean_yoreiyaku" id="id_00040669_Y005"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> das Mark aus dem Knochen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>の骨の髄までしゃぶる.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（空気・烟などを）吸い込む<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y006"></a><div class="mean_yoreiyaku" id="id_00040669_Y006"><span class="yorei_box"><span class="scope_yorei">die frische Luft tief in die Lungen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">新鲜な空気を胸いっぱいに吸い込む.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">吸収する<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">取り込む<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">くみ取る<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y007"></a><div class="mean_yoreiyaku" id="id_00040669_Y007"><span class="yorei_box"><span class="scope_yorei">aus <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span> neue Kraft <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>から新たな力を得る.</span></span></span></div><a name="00040669_Y008"></a><div class="mean_yoreiyaku" id="id_00040669_Y008"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> in <span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>を吸収する, 取り込む.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_sansho_saigi">ⅱ<span class="kg_sansho_saigi_par">)</span></span> の変化<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">staubsaugen</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>の）ほこりを扫除机で吸い取る<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y009"></a><div class="mean_yoreiyaku" id="id_00040669_Y009"><span class="yorei_box"><span class="scope_yorei">den Teppich <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">das Wohnzimmer</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">じゅうたん（居间）に扫除机をかける.</span></span></span></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">saugen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>voll を伴う名词と<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">吸えるだけ吸い込む<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y010"></a><div class="mean_yoreiyaku" id="id_00040669_Y010"><span class="yorei_box"><span class="scope_yorei">Das Löschblatt <span class="mj_em_ita">sog</span> <span class="mj_em_ita">sich</span> voll Tinte.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">吸い取り纸はインクをたっぷり吸い取った.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>in <span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>に）しみ込む<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y011"></a><div class="mean_yoreiyaku" id="id_00040669_Y011"><span class="yorei_box"><span class="scope_yorei">Das Wasser hat <span class="mj_em_ita">sich</span> in das Leder <span class="mj_em_ita">gesaugt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">水が革にしみ込んだ.</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi item_sub_pri_1"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">saugen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>を）吸う<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040669_Y012"></a><div class="mean_yoreiyaku" id="id_00040669_Y012"><span class="yorei_box"><span class="scope_yorei">an der Brust <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">乳首を吸う.</span></span></span></div><a name="00040669_Y013"></a><div class="mean_yoreiyaku" id="id_00040669_Y013"><span class="yorei_box"><span class="scope_yorei">am Daumen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">亲指をしゃぶる.</span></span></span></div><a name="00040669_Y014"></a><div class="mean_yoreiyaku" id="id_00040669_Y014"><span class="yorei_box"><span class="scope_yorei">an der Pfeife <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">パイプを吸う.</span></span></span></div></div></div></div></div></div></div>
+</div>
 </>
 saugen()
 @@@LINK=saugen
@@ -558,7 +562,7 @@ Sauger
 </div>
 </>
 sauger
-@@@LINK=Säuger
+@@@LINK=Sauger
 </>
 Sauger, Saugetier
 @@@LINK=Säuger
@@ -857,7 +861,7 @@ sausenlassen
 @@@LINK=sausenlassen1
 </>
 sausenlassen
-@@@LINK=sausenlassen2
+@@@LINK=sausenlassen1
 </>
 sausenlassen1
 <div class="body_info">
@@ -956,7 +960,7 @@ SB
 </div>
 </>
 sb
-@@@LINK=Sb
+@@@LINK=SB
 </>
 Sb
 <div class="body_info">
@@ -1156,10 +1160,12 @@ Schacher
 </div>
 </>
 Schacher
-@@@LINK=Schächer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040753"></a><div class="item_normal" id="id_00040753"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Scha<span class="kg_wake">･</span>cher</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃáxɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">あざとい商売（取引）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">ぼろ储<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>け<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>イディッシュ语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 schacher
-@@@LINK=Schächer
+@@@LINK=Schacher
 </>
 schachern
 <div class="body_info">
@@ -1312,7 +1318,9 @@ schaden
 </div>
 </>
 Schaden
-@@@LINK=Schäden
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040776"></a><div class="item_normal" id="id_00040776"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Scha<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00060139.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃáːd(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Schäden</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃɛ́ːd(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">被害</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">损害</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ダメージ<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">损失<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040776_Y001"></a><div class="mean_yoreiyaku" id="id_00040776_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> anrichten <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">stiften</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">被害をもたらす.</span></span></span></div><a name="00040776_Y002"></a><div class="mean_yoreiyaku" id="id_00040776_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span> zufügen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）に损害を与える.</span></span></span></div><a name="00040776_Y003"></a><div class="mean_yoreiyaku" id="id_00040776_Y003"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> ersetzen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">损害を赔偿する.</span></span></span></div><a name="00040776_Y004"></a><div class="mean_yoreiyaku" id="id_00040776_Y004"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> decken</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">损害をカバーする.</span></span></span></div><a name="00040776_Y005"></a><div class="mean_yoreiyaku" id="id_00040776_Y005"><span class="yorei_box"><span class="scope_yorei">an <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span> <span class="kg_midasisoto">～</span> nehmen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span><span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>の点で损害を被る.</span></span></span></div><a name="00040776_Y006"></a><div class="mean_yoreiyaku" id="id_00040776_Y006"><span class="yorei_box"><span class="scope_yorei">es ist gar kein <span class="kg_midasisoto">～</span>, dass …</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">…は决して悪いことではない（むしろいいことだ）.</span></span></span></div><a name="00040776_Y007"></a><div class="mean_yoreiyaku" id="id_00040776_Y007"><span class="yorei_box"><span class="scope_yorei">Durch <span class="kg_midasisoto">～</span> wird man klug.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">谚</span><span class="kg_senmon_box_par">〗</span></span>艰难<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>汝<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>を玉にす<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>我々は损をすることによって贤くなる<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00040776_Y008"></a><div class="mean_yoreiyaku" id="id_00040776_Y008"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>与介词<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_gothicbold">für</span> den <span class="kg_midasisoto">～</span> haften <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">aufkommen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">损害を赔偿する.</span></span></span></div><a name="00040776_Y009"></a><div class="mean_yoreiyaku" id="id_00040776_Y009"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="mj_em_gothicbold">mit</span> <span class="kg_midasisoto">～</span> verkaufen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">损を覚悟で（元値以下で）<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>を売る.</span></span></span></div><a name="00040776_Y010"></a><div class="mean_yoreiyaku" id="id_00040776_Y010"><span class="yorei_box"><span class="scope_yorei">Ab <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Fort</span><span class="kg_iikae_sep">/</span><span class="mj_iikae">Weg</span><span class="kg_iikae_box_par">）</span></span> mit <span class="kg_midasisoto">～</span>!</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>（损になってもいいから）そんなものは舍てて（やめて）しまえ.</span></span></span></div><a name="00040776_Y011"></a><div class="mean_yoreiyaku" id="id_00040776_Y011"><span class="yorei_box"><span class="scope_yorei">zum <span class="kg_midasisoto">～</span> auch noch den Spott haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">泣きっ面<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>に蜂<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>である.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（物体の）破损<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">损伤<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">故障个所<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040776_Y012"></a><div class="mean_yoreiyaku" id="id_00040776_Y012"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> am Auto haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">车が损伤を受けている.</span></span></span></div><a name="00040776_Y013"></a><div class="mean_yoreiyaku" id="id_00040776_Y013"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> reparieren</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">故障个所を修理する.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">（身体・精神の）障害<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">伤<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">ダメージ<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040776_Y014"></a><div class="mean_yoreiyaku" id="id_00040776_Y014"><span class="yorei_box"><span class="scope_yorei">ein geistiger <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">精神障害。</span></span></span></div><a name="00040776_Y015"></a><div class="mean_yoreiyaku" id="id_00040776_Y015"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> nehmen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">负伤する.</span></span></span></div><a name="00040776_Y016"></a><div class="mean_yoreiyaku" id="id_00040776_Y016"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">sich<span class="kg_pattern_num">3</span></span> einen <span class="kg_midasisoto">～</span> zuziehen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">けがをする.</span></span></span></div><a name="00040776_Y017"></a><div class="mean_yoreiyaku" id="id_00040776_Y017"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> am Bein erleiden <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">davontragen</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">足にけがをする.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Nachteil</span></span>）不利<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">损<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">迷惑<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00040776_Y018"></a><div class="mean_yoreiyaku" id="id_00040776_Y018"><span class="yorei_box"><span class="scope_yorei">weder <span class="kg_midasisoto">～</span> noch Nutzen haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">损にも得にもならない.</span></span></span></div><a name="00040776_Y019"></a><div class="mean_yoreiyaku" id="id_00040776_Y019"><span class="yorei_box"><span class="scope_yorei">Es soll dein <span class="kg_midasisoto">～</span> nicht sein.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">君には迷惑をかけない（损をさせない）.</span></span></span></div></div><div class="group_seiku"><a name="00040776_S001"></a><div class="item_sub_seiku" id="id_00040776_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">zu Schaden kommen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="yakugo_box"><span class="mean_yakugo">けがをする<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（事故などで）死伤する<span class="kg_yakugo_period">.</span></span></span></span></span></div></div><span class="hukugo_box"><span class="kg_hukugo_box">复合</span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Auto<span class="kg_wake">･</span>schaden</span></span><span class="yakugo_box"><span class="mean_yakugo">车の损伤<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Gehör<span class="kg_wake">･</span>schaden</span></span><span class="yakugo_box"><span class="mean_yakugo">聴力障害<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Wald<span class="kg_wake">･</span>schaden</span></span><span class="yakugo_box"><span class="mean_yakugo">森林被害<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div>
+</div>
 </>
 schadenersatz
 @@@LINK=Schadenersatz
@@ -1501,10 +1509,10 @@ Schaffen
 </div>
 </>
 schaffen
-@@@LINK=schaffen()2
+@@@LINK=Schaffen
 </>
 schaffen
-@@@LINK=schaffen1
+@@@LINK=Schaffen
 </>
 schaffen()
 @@@LINK=schaffen()2
@@ -1775,10 +1783,10 @@ schale
 @@@LINK=Schale1
 </>
 Schale
-@@@LINK=Schale2
+@@@LINK=Schale1
 </>
 schale
-@@@LINK=Schale2
+@@@LINK=Schale1
 </>
 Schale1
 <div class="body_info">
@@ -2104,7 +2112,7 @@ Schaltsatz
 </div>
 </>
 schaltsatz
-@@@LINK=语法插入句
+@@@LINK=Schaltsatz
 </>
 schalttafel
 @@@LINK=Schalttafel
@@ -2430,10 +2438,10 @@ schanze
 @@@LINK=Schanze1
 </>
 Schanze
-@@@LINK=Schanze2
+@@@LINK=Schanze1
 </>
 schanze
-@@@LINK=Schanze2
+@@@LINK=Schanze1
 </>
 Schanze1
 <div class="body_info">
@@ -2457,10 +2465,10 @@ schar
 @@@LINK=Schar1
 </>
 Schar
-@@@LINK=Schar2
+@@@LINK=Schar1
 </>
 schar
-@@@LINK=Schar2
+@@@LINK=Schar1
 </>
 Schar1
 <div class="body_info">
@@ -2762,7 +2770,7 @@ Schattenriss
 </div>
 </>
 schattenriss
-@@@LINK=Schattenriß
+@@@LINK=Schattenriss
 </>
 schattenriß
 @@@LINK=Schattenriß
@@ -2996,10 +3004,10 @@ schauer
 @@@LINK=Schauer1
 </>
 Schauer
-@@@LINK=Schauer2
+@@@LINK=Schauer1
 </>
 schauer
-@@@LINK=Schauer2
+@@@LINK=Schauer1
 </>
 Schauer1
 <div class="body_info">
@@ -3321,7 +3329,7 @@ Schauprozess
 </div>
 </>
 schauprozess
-@@@LINK=Schauprozeß
+@@@LINK=Schauprozess
 </>
 schauprozeß
 @@@LINK=Schauprozeß
@@ -3446,10 +3454,12 @@ Scheck
 </div>
 </>
 Scheck
-@@@LINK=Scheck1
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041066"></a><div class="item_normal" id="id_00041066"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Scheck<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃɛk</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div><span class="kg_title_sep">,</span><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Sche<span class="kg_wake">･</span>cke<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃɛ́kə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">まだらの雄马（牛）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 scheck
-@@@LINK=Scheck1
+@@@LINK=Scheck
 </>
 Scheck1
 <div class="body_info">
@@ -3469,7 +3479,7 @@ Schecke
 @@@LINK=Schecke2
 </>
 schecke
-@@@LINK=Schecke2
+@@@LINK=Scheck
 </>
 Schecke2
 <div class="body_info">
@@ -3665,7 +3675,7 @@ Scheidungsprozess
 </div>
 </>
 scheidungsprozess
-@@@LINK=Scheidungsprozeß
+@@@LINK=Scheidungsprozess
 </>
 scheidungsprozeß
 @@@LINK=Scheidungsprozeß

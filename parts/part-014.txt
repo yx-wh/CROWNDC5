@@ -706,10 +706,10 @@ busch
 @@@LINK=Busch1
 </>
 Busch
-@@@LINK=Busch2
+@@@LINK=Busch1
 </>
 busch
-@@@LINK=Busch2
+@@@LINK=Busch1
 </>
 Busch1
 <div class="body_info">
@@ -803,7 +803,7 @@ Busse
 </div>
 </>
 busse
-@@@LINK=Buße
+@@@LINK=Busse
 </>
 bussen
 @@@LINK=büßen
@@ -955,7 +955,7 @@ Butterfass
 </div>
 </>
 butterfass
-@@@LINK=Butterfaß
+@@@LINK=Butterfass
 </>
 butterfaß
 @@@LINK=Butterfaß
@@ -1264,7 +1264,7 @@ Bär
 </>
 Bär
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004625"></a><div class="item_normal" id="id_00004625"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bär<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bɛːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">专业术语：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（用于打桩等的）落锤<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">拉姆<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004624"></a><div class="item_normal" id="id_00004624"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Bär<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00010553.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">bɛːɐ̆</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_hanboin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">bear</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Bärchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Bärlein</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Bärin</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">动</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">熊</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>个头大又粗野的家伙<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00004624_Y001"></a><div class="mean_yoreiyaku" id="id_00004624_Y001"><span class="yorei_box"><span class="scope_yorei">wie ein <span class="kg_midasisoto">～</span> schlafen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>睡得香。</span></span></span></div><a name="00004624_Y002"></a><div class="mean_yoreiyaku" id="id_00004624_Y002"><span class="yorei_box"><span class="scope_yorei">hungrig wie ein <span class="kg_midasisoto">～</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>肚子饿着呢。</span></span></span></div><a name="00004624_Y003"></a><div class="mean_yoreiyaku" id="id_00004624_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> einen <span class="mj_em_ita">Bären</span> aufbinden</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>对<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>说（煞有介事的）谎话，哄骗<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>。</span></span></span></div><a name="00004624_Y004"></a><div class="mean_yoreiyaku" id="id_00004624_Y004"><span class="yorei_box"><span class="scope_yorei">das Fell des <span class="mj_em_ita">Bären</span> verkaufen, ehe man ihn hat</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>打如意算盘<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>还没到手就把熊皮卖了<span class="kg_ryakugozenkei_par">）</span></span>.</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天</span><span class="kg_senmon_box_par">〗</span></span></span></span><div class="yoreiyaku_box"><a name="00004624_Y005"></a><div class="mean_yoreiyaku" id="id_00004624_Y005"><span class="yorei_box"><span class="scope_yorei">der Große <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Kleine</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">大熊（小熊）座。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span><span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">茶褐色的东西<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span><span class="hukugo_box"><span class="kg_hukugo_box">复合</span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Braun<span class="kg_wake">･</span>bär</span></span><span class="yakugo_box"><span class="mean_yakugo">棕熊<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Brillen<span class="kg_wake">･</span>bär</span></span><span class="yakugo_box"><span class="mean_yakugo">眼镜熊<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Grizzly<span class="kg_wake">･</span>bär</span></span><span class="yakugo_box"><span class="mean_yakugo">灰熊<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Kragen<span class="kg_wake">･</span>bär</span></span><span class="yakugo_box"><span class="mean_yakugo">棕熊<span class="kg_yakugo_period">。</span></span></span></span><span class="mean_hukugo"><span class="hukugo_midasi_box"><span class="shw_hukugo_midasi">Panda<span class="kg_wake">･</span>bär</span></span><span class="yakugo_box"><span class="mean_yakugo">熊猫<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div>
 </div>
 </>
 bärbeißig
@@ -1654,7 +1654,7 @@ Bückling
 </>
 Bückling
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008079"></a><div class="item_normal" id="id_00008079"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bück<span class="kg_midasigo_gokosei">=</span>ling<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bʏ́klɪŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">烟熏鲱鱼<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008078"></a><div class="item_normal" id="id_00008078"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Bück<span class="kg_midasigo_gokosei">=</span>ling<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bʏ́klɪŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Verbeugung</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>鞠躬<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>bücken<span class="kg_gogen_par">〛</span></span></div></div></div></div>
 </div>
 </>
 Büfett
@@ -2006,7 +2006,7 @@ b．
 @@@LINK=B.
 </>
 b．
-@@@LINK=b.
+@@@LINK=B.
 </>
 b．a．w．
 @@@LINK=b.a.w.
@@ -2026,7 +2026,7 @@ c
 </>
 c
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008333"></a><div class="item_normal" id="id_00008333"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">c</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">C</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0340.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>eː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">茨<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00008333_Y001"></a><div class="mean_yoreiyaku" id="id_00008333_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">C</span> wie Cäsar</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">泽萨尔的泽（国内用）。</span></span></span></div><a name="00008333_Y002"></a><div class="mean_yoreiyaku" id="id_00008333_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">C</span> wie Casablanca</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">卡萨布兰卡的策（国际用）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">ハ音<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00008333_Y003"></a><div class="mean_yoreiyaku" id="id_00008333_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">c</span>-Moll</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">H小调。</span></span></span></div><a name="00008333_Y004"></a><div class="mean_yoreiyaku" id="id_00008333_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">C</span>-Dur</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">A大调。</span></span></span></div></div><span class="mean_tuduri"><span class="kg_tuduri">拼写</span>小调用小写字母表示，大调用大写字母表示。</span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008334"></a><div class="item_normal" id="id_00008334"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">c</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ɛnt</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">sɛnt</span></span><span class="kg_hatuon_par">］</span></span></span><span class="yakugo_box"><span class="mean_yakugo">分（货币单位）<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">C</span>ent<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">sãtí(ː)m</span></span><span class="kg_hatuon_par">］</span></span></span><span class="yakugo_box"><span class="mean_yakugo">桑蒂姆（货币单位）<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>法语<span class="mj_em_gothicbold">c</span>entime<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 ca
@@ -2472,7 +2472,7 @@ ca．
 @@@LINK=Ca.
 </>
 ca．
-@@@LINK=ca.
+@@@LINK=Ca.
 </>
 cbm
 <div class="body_info">
@@ -2744,7 +2744,7 @@ Cf
 </div>
 </>
 cf
-@@@LINK=cf, c.f., c.&f.
+@@@LINK=Cf
 </>
 cf.
 <div class="body_info">
@@ -2901,10 +2901,10 @@ chanson
 @@@LINK=Chanson1
 </>
 Chanson
-@@@LINK=Chanson2
+@@@LINK=Chanson1
 </>
 chanson
-@@@LINK=Chanson2
+@@@LINK=Chanson1
 </>
 Chanson1
 <div class="body_info">
@@ -3287,10 +3287,10 @@ check
 @@@LINK=Check1
 </>
 Check
-@@@LINK=Check2
+@@@LINK=Check1
 </>
 check
-@@@LINK=Check2
+@@@LINK=Check1
 </>
 Check1
 <div class="body_info">
@@ -3661,10 +3661,10 @@ chinchilla
 @@@LINK=Chinchilla1
 </>
 Chinchilla
-@@@LINK=Chinchilla2
+@@@LINK=Chinchilla1
 </>
 chinchilla
-@@@LINK=Chinchilla2
+@@@LINK=Chinchilla1
 </>
 Chinchilla1
 <div class="body_info">
@@ -3945,10 +3945,10 @@ chor
 @@@LINK=Chor1
 </>
 Chor
-@@@LINK=Chor2
+@@@LINK=Chor1
 </>
 chor
-@@@LINK=Chor2
+@@@LINK=Chor1
 </>
 Chor1
 <div class="body_info">

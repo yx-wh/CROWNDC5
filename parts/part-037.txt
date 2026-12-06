@@ -429,7 +429,9 @@ graben
 </div>
 </>
 Graben
-@@@LINK=Gräben
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019777"></a><div class="item_normal" id="id_00019777"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Gra<span class="kg_wake">･</span>ben</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030696.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡráːb(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Gräben</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡrɛ́ːb(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">ditch</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="shukushokei_box"><span class="kg_shukushokei_box">小</span><span class="mj_shukushokei">Gräbchen</span><span class="kg_shukushokei_sep">,</span><span class="mj_shukushokei">Gräblein</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">沟</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">排水沟<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">堀割 （<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Burg" class="link">Burg<span class="kg_logo_zu">图</span></a></span></span>）<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">濠<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">水路<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军</span><span class="kg_senmon_box_par">〗</span></span>战壕<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00019777_Y001"></a><div class="mean_yoreiyaku" id="id_00019777_Y001"><span class="yorei_box"><span class="scope_yorei">einen <span class="kg_midasisoto">～</span> ausheben <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">zuschütten</span><span class="kg_iikae_box_par">）</span></span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">挖沟（填沟）。</span></span></span></div><a name="00019777_Y002"></a><div class="mean_yoreiyaku" id="id_00019777_Y002"><span class="yorei_box"><span class="scope_yorei">über einen <span class="kg_midasisoto">～</span> springen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">跳过沟。</span></span></span></div><a name="00019777_Y003"></a><div class="mean_yoreiyaku" id="id_00019777_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Gräben</span> aufreißen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>比<span class="kg_hosokusetumei_par">｠</span></span>诱发敌意（挑衅）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">地</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">地沟<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">海沟<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Graber
 @@@LINK=Gräber
@@ -803,10 +805,12 @@ Gran
 </div>
 </>
 Gran
-@@@LINK=Grän
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019829"></a><div class="item_normal" id="id_00019829"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Gran</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡraːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">｟</span><span class="hukusu_hosoku_sub_box">单位：<span class="kg_hinsi">复</span><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_hosoku_par">｠</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">格令（旧时的药物剂量单位。1格令≈64.8毫克。）<span class="kg_logo_kigo">符号</span>G. <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Gran" class="link">Grän</a></span></span>）<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">极少量的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">仅仅<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00019829_Y001"></a><div class="mean_yoreiyaku" id="id_00019829_Y001"><span class="yorei_box"><span class="scope_yorei">Darin liegt ein <span class="kg_midasisoto">～</span> Wahrheit.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">其中含着一点点真相。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">谷粒<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 gran
-@@@LINK=Grän
+@@@LINK=Gran
 </>
 granat
 @@@LINK=Granat
@@ -1247,10 +1251,10 @@ Grauen
 </div>
 </>
 grauen
-@@@LINK=grauen1
+@@@LINK=Grauen
 </>
 grauen
-@@@LINK=grauen2
+@@@LINK=Grauen
 </>
 grauen1
 <div class="body_info">
@@ -1287,13 +1291,13 @@ graulich
 @@@LINK=graulich1
 </>
 graulich
-@@@LINK=graulich2
+@@@LINK=graulich1
 </>
 graulich
-@@@LINK=gräulich
+@@@LINK=graulich1
 </>
 graulich
-@@@LINK=gräulich
+@@@LINK=graulich1
 </>
 graulich1
 <div class="body_info">
@@ -1306,10 +1310,14 @@ graulich2
 </div>
 </>
 graulich2
-@@@LINK=gräulich
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019900"></a><div class="item_normal" id="id_00019900"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">grau<span class="kg_midasigo_gokosei">=</span>lich<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>lɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">带灰色的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 graulich2
-@@@LINK=gräulich
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019900"></a><div class="item_normal" id="id_00019900"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">grau<span class="kg_midasigo_gokosei">=</span>lich<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>lɪç</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">带灰色的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 graupe
 @@@LINK=Graupe
@@ -2167,10 +2175,10 @@ grimm
 @@@LINK=Grimm1
 </>
 Grimm
-@@@LINK=Grimm2
+@@@LINK=Grimm1
 </>
 grimm
-@@@LINK=Grimm2
+@@@LINK=Grimm1
 </>
 Grimm1
 <div class="body_info">
@@ -2179,7 +2187,7 @@ Grimm1
 </>
 Grimm2
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020020"></a><div class="item_normal" id="id_00020020"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Grimm<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡrɪm</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>人名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">格林姆 （<span class="kg_bunchu_gogi">①</span>Jacob ～ 1785－1863. <span class="kg_bunchu_gogi">②</span>威廉——1786—1859。兄弟二人均为德国语言学家与文献学家。<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020020_Y001"></a><div class="mean_yoreiyaku" id="id_00020020_Y001"><span class="yorei_box"><span class="scope_yorei">die Brüder <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Gebrüder</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">格林兄弟。</span></span></span></div><a name="00020020_Y002"></a><div class="mean_yoreiyaku" id="id_00020020_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">s</span> “Kinder- und Hausmärchen”</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">格林的《儿童与家庭童话集》。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020020"></a><div class="item_normal" id="id_00020020"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Grimm<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡrɪm</span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>人名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">格林姆 （<span class="kg_bunchu_gogi">①</span>Jacob ～ 1785－1863. <span class="kg_bunchu_gogi">②</span>威廉——1786—1859。兄弟二人均为德国语言学家与文献学家）。<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00020020_Y001"></a><div class="mean_yoreiyaku" id="id_00020020_Y001"><span class="yorei_box"><span class="scope_yorei">die Brüder <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Gebrüder</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">格林兄弟。</span></span></span></div><a name="00020020_Y002"></a><div class="mean_yoreiyaku" id="id_00020020_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span><span class="mj_em_ita">s</span> “Kinder- und Hausmärchen”</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">格林的《儿童与家庭童话集》。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 grimmdarm
@@ -2349,10 +2357,10 @@ gros
 @@@LINK=Gros1
 </>
 Gros
-@@@LINK=Gros2
+@@@LINK=Gros1
 </>
 gros
-@@@LINK=Gros2
+@@@LINK=Gros1
 </>
 Gros1
 <div class="body_info">
@@ -2543,7 +2551,7 @@ grossschreibung
 @@@LINK=Großschreibung
 </>
 grossschreibung
-@@@LINK=语法大写书写
+@@@LINK=Großschreibung
 </>
 grosssprecher
 @@@LINK=Großsprecher
@@ -3020,7 +3028,7 @@ Großschreibung
 </div>
 </>
 großschreibung
-@@@LINK=语法大写书写
+@@@LINK=Großschreibung
 </>
 großsprecher
 @@@LINK=Großsprecher
@@ -3456,7 +3464,7 @@ Grundform
 </div>
 </>
 grundform
-@@@LINK=语法原形
+@@@LINK=Grundform
 </>
 grundfreibetrag
 @@@LINK=Grundfreibetrag
@@ -3492,10 +3500,10 @@ grundgehalt
 @@@LINK=Grundgehalt1
 </>
 Grundgehalt
-@@@LINK=Grundgehalt2
+@@@LINK=Grundgehalt1
 </>
 grundgehalt
-@@@LINK=Grundgehalt2
+@@@LINK=Grundgehalt1
 </>
 Grundgehalt1
 <div class="body_info">
@@ -3664,7 +3672,7 @@ Grundriss
 </div>
 </>
 grundriss
-@@@LINK=Grundriß
+@@@LINK=Grundriss
 </>
 grundriß
 @@@LINK=Grundriß
@@ -3771,7 +3779,7 @@ Grundstufe
 </div>
 </>
 grundstufe
-@@@LINK=语法原级
+@@@LINK=Grundstufe
 </>
 Grundstück
 <div class="body_info">
@@ -3869,7 +3877,7 @@ Grundwort
 </div>
 </>
 grundwort
-@@@LINK=语法词基
+@@@LINK=Grundwort
 </>
 grundwortschatz
 @@@LINK=Grundwortschatz

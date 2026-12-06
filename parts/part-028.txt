@@ -747,7 +747,7 @@ fertigbekommen
 @@@LINK=fertigbekommen1
 </>
 fertigbekommen
-@@@LINK=fertigbekommen2
+@@@LINK=fertigbekommen1
 </>
 fertigbekommen1
 <div class="body_info">
@@ -868,7 +868,7 @@ Fes
 @@@LINK=Fes2
 </>
 fes
-@@@LINK=Fes2
+@@@LINK=fes, Fes1
 </>
 Fes2
 <div class="body_info">
@@ -895,10 +895,10 @@ fessel
 @@@LINK=Fessel1
 </>
 Fessel
-@@@LINK=Fessel2
+@@@LINK=Fessel1
 </>
 fessel
-@@@LINK=Fessel2
+@@@LINK=Fessel1
 </>
 Fessel1
 <div class="body_info">
@@ -1909,10 +1909,10 @@ fibel
 @@@LINK=Fibel1
 </>
 Fibel
-@@@LINK=Fibel2
+@@@LINK=Fibel1
 </>
 fibel
-@@@LINK=Fibel2
+@@@LINK=Fibel1
 </>
 Fibel1
 <div class="body_info">
@@ -1939,16 +1939,16 @@ fiche
 @@@LINK=Fiche1
 </>
 Fiche
-@@@LINK=Fiche2
+@@@LINK=Fiche1
 </>
 fiche
-@@@LINK=Fiche2
+@@@LINK=Fiche1
 </>
 Fiche
-@@@LINK=Fiche3
+@@@LINK=Fiche1
 </>
 fiche
-@@@LINK=Fiche3
+@@@LINK=Fiche1
 </>
 Fiche1
 <div class="body_info">
@@ -1969,7 +1969,7 @@ ficht
 @@@LINK=er ficht1
 </>
 ficht
-@@@LINK=ficht2
+@@@LINK=er ficht1
 </>
 ficht2
 <div class="body_info">
@@ -1983,10 +1983,10 @@ fichte
 @@@LINK=Fichte1
 </>
 Fichte
-@@@LINK=Fichte2
+@@@LINK=Fichte1
 </>
 fichte
-@@@LINK=Fichte2
+@@@LINK=Fichte1
 </>
 Fichte1
 <div class="body_info">
@@ -2031,7 +2031,7 @@ Fideikommiss
 </div>
 </>
 fideikommiss
-@@@LINK=Fideikommiß
+@@@LINK=Fideikommiss
 </>
 fideikommiß
 @@@LINK=Fideikommiß
@@ -2429,7 +2429,7 @@ filzen
 @@@LINK=filzen1
 </>
 filzen
-@@@LINK=filzen2
+@@@LINK=filzen1
 </>
 filzen1
 <div class="body_info">
@@ -2522,7 +2522,7 @@ Finalsatz
 </div>
 </>
 finalsatz
-@@@LINK=语法目的句
+@@@LINK=Finalsatz
 </>
 financier
 @@@LINK=Financier
@@ -2931,10 +2931,10 @@ finne
 @@@LINK=Finne1
 </>
 Finne
-@@@LINK=Finne2
+@@@LINK=Finne1
 </>
 finne
-@@@LINK=Finne2
+@@@LINK=Finne1
 </>
 Finne1
 <div class="body_info">
@@ -3397,7 +3397,7 @@ Fitness
 </div>
 </>
 fitness
-@@@LINK=Fitneß
+@@@LINK=Fitness
 </>
 fitneß
 @@@LINK=Fitneß

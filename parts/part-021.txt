@@ -5,10 +5,10 @@ editor
 @@@LINK=Editor1
 </>
 Editor
-@@@LINK=Editor2
+@@@LINK=Editor1
 </>
 editor
-@@@LINK=Editor2
+@@@LINK=Editor1
 </>
 Editor1
 <div class="body_info">
@@ -72,7 +72,7 @@ ed．
 @@@LINK=Ed.
 </>
 ed．
-@@@LINK=ed.
+@@@LINK=Ed.
 </>
 e, E
 <div class="body_info">
@@ -218,7 +218,7 @@ Eger
 @@@LINK=Eger1
 </>
 eger
-@@@LINK=Eger1
+@@@LINK=dieEger
 </>
 Eger1
 <div class="body_info">
@@ -326,7 +326,7 @@ eh
 @@@LINK=eh1
 </>
 eh
-@@@LINK=eh2
+@@@LINK=eh1
 </>
 eh1
 <div class="body_info">
@@ -804,10 +804,10 @@ ehrenpreis
 @@@LINK=Ehrenpreis1
 </>
 Ehrenpreis
-@@@LINK=Ehrenpreis2
+@@@LINK=Ehrenpreis1
 </>
 ehrenpreis
-@@@LINK=Ehrenpreis2
+@@@LINK=Ehrenpreis1
 </>
 Ehrenpreis1
 <div class="body_info">
@@ -1140,10 +1140,10 @@ Eichen
 </div>
 </>
 eichen
-@@@LINK=eichen1
+@@@LINK=Eichen
 </>
 eichen
-@@@LINK=eichen2
+@@@LINK=Eichen
 </>
 eichen1
 <div class="body_info">
@@ -1564,7 +1564,7 @@ Eigenname
 </div>
 </>
 eigenname
-@@@LINK=语法专有名词
+@@@LINK=Eigenname
 </>
 eigennutz
 @@@LINK=Eigennutz
@@ -1604,7 +1604,7 @@ Eigenschaftswort
 </div>
 </>
 eigenschaftswort
-@@@LINK=语法形容词
+@@@LINK=Eigenschaftswort
 </>
 eigensinn
 @@@LINK=Eigensinn
@@ -1926,7 +1926,7 @@ ein
 @@@LINK=ein1
 </>
 ein
-@@@LINK=ein2
+@@@LINK=ein1
 </>
 ein-
 <div class="body_info">
@@ -2120,7 +2120,7 @@ einbehalten
 @@@LINK=einbehalten1
 </>
 einbehalten
-@@@LINK=einbehalten2
+@@@LINK=einbehalten1
 </>
 einbehalten1
 <div class="body_info">
@@ -2151,7 +2151,7 @@ einberufen
 @@@LINK=einberufen1
 </>
 einberufen
-@@@LINK=einberufen2
+@@@LINK=einberufen1
 </>
 einberufen1
 <div class="body_info">
@@ -2536,7 +2536,9 @@ eindrucken
 </div>
 </>
 eindrucken
-@@@LINK=eindrücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011627"></a><div class="item_normal" id="id_00011627"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>ndrᴜk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（在布料等上）印花<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 eindrucksvoll
 <div class="body_info">
@@ -2595,7 +2597,7 @@ einen
 @@@LINK=einen1
 </>
 einen
-@@@LINK=einen2
+@@@LINK=einen1
 </>
 einen1
 <div class="body_info">
@@ -2814,7 +2816,7 @@ Einfluss
 </div>
 </>
 einfluss
-@@@LINK=Einfluß
+@@@LINK=Einfluss
 </>
 einflussnahme
 @@@LINK=Einflussnahme
@@ -3103,7 +3105,7 @@ eingeboren
 @@@LINK=eingeboren1
 </>
 eingeboren
-@@@LINK=eingeboren2
+@@@LINK=eingeboren1
 </>
 eingeboren1
 <div class="body_info">
@@ -3451,7 +3453,7 @@ eingestanden
 @@@LINK=eingestanden1
 </>
 eingestanden
-@@@LINK=eingestanden2
+@@@LINK=eingestanden1
 </>
 eingestanden1
 <div class="body_info">
@@ -3509,7 +3511,7 @@ eingestrichen
 @@@LINK=eingestrichen1
 </>
 eingestrichen
-@@@LINK=eingestrichen2
+@@@LINK=eingestrichen1
 </>
 eingestrichen1
 <div class="body_info">

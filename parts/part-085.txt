@@ -216,7 +216,7 @@ Sowjetrussland
 </div>
 </>
 sowjetrussland
-@@@LINK=Sowjetrußland
+@@@LINK=Sowjetrussland
 </>
 sowjetrußland
 @@@LINK=Sowjetrußland
@@ -648,10 +648,10 @@ spagat
 @@@LINK=Spagat1
 </>
 Spagat
-@@@LINK=Spagat2
+@@@LINK=Spagat1
 </>
 spagat
-@@@LINK=Spagat2
+@@@LINK=Spagat1
 </>
 Spagat1
 <div class="body_info">
@@ -778,7 +778,7 @@ Spaltsatz
 </div>
 </>
 spaltsatz
-@@@LINK=语法强调结构
+@@@LINK=Spaltsatz
 </>
 spaltung
 @@@LINK=Spaltung
@@ -982,7 +982,7 @@ Spannsatz
 </div>
 </>
 spannsatz
-@@@LINK=语法变位动词后置句
+@@@LINK=Spannsatz
 </>
 Spannsäge
 <div class="body_info">
@@ -1286,7 +1286,7 @@ Spass
 </div>
 </>
 spass
-@@@LINK=Spaß
+@@@LINK=Spass
 </>
 spasschen
 @@@LINK=Späßchen
@@ -1758,7 +1758,7 @@ Speichelfluss
 </div>
 </>
 speichelfluss
-@@@LINK=Speichelfluß
+@@@LINK=Speichelfluss
 </>
 speichelfluß
 @@@LINK=Speichelfluß
@@ -2010,10 +2010,10 @@ spektakel
 @@@LINK=Spektakel1
 </>
 Spektakel
-@@@LINK=Spektakel2
+@@@LINK=Spektakel1
 </>
 spektakel
-@@@LINK=Spektakel2
+@@@LINK=Spektakel1
 </>
 Spektakel1
 <div class="body_info">
@@ -2217,10 +2217,10 @@ spengler
 @@@LINK=Spengler1
 </>
 Spengler
-@@@LINK=Spengler2
+@@@LINK=Spengler1
 </>
 spengler
-@@@LINK=Spengler2
+@@@LINK=Spengler1
 </>
 Spengler1
 <div class="body_info">
@@ -2466,10 +2466,10 @@ spezi
 @@@LINK=Spezi1
 </>
 Spezi
-@@@LINK=Spezi2
+@@@LINK=Spezi1
 </>
 spezi
-@@@LINK=Spezi2
+@@@LINK=Spezi1
 </>
 Spezi1
 <div class="body_info">
@@ -2862,7 +2862,7 @@ spielenlassen
 @@@LINK=spielenlassen1
 </>
 spielenlassen
-@@@LINK=spielenlassen2
+@@@LINK=spielenlassen1
 </>
 spielenlassen1
 <div class="body_info">
@@ -3647,10 +3647,10 @@ spiritual
 @@@LINK=Spiritual1
 </>
 Spiritual
-@@@LINK=Spiritual2
+@@@LINK=Spiritual1
 </>
 spiritual
-@@@LINK=Spiritual2
+@@@LINK=Spiritual1
 </>
 Spiritual1
 <div class="body_info">
@@ -3703,10 +3703,10 @@ spiritus
 @@@LINK=Spiritus1
 </>
 Spiritus
-@@@LINK=Spiritus2
+@@@LINK=Spiritus1
 </>
 spiritus
-@@@LINK=Spiritus2
+@@@LINK=Spiritus1
 </>
 Spiritus1
 <div class="body_info">
@@ -3802,7 +3802,7 @@ spitzbekommen
 @@@LINK=spitzbekommen1
 </>
 spitzbekommen
-@@@LINK=spitzbekommen2
+@@@LINK=spitzbekommen1
 </>
 spitzbekommen1
 <div class="body_info">
@@ -3882,7 +3882,7 @@ spitzeln
 @@@LINK=spitzeln1
 </>
 spitzeln
-@@@LINK=spitzeln2
+@@@LINK=spitzeln1
 </>
 spitzeln1
 <div class="body_info">

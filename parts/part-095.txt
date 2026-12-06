@@ -158,7 +158,7 @@ uberbrachte
 @@@LINK=überbrachte
 </>
 uberbrachte
-@@@LINK=überbrächte
+@@@LINK=überbrachte
 </>
 uberbringen
 @@@LINK=überbringen
@@ -188,7 +188,7 @@ uberdachte
 @@@LINK=überdachte
 </>
 uberdachte
-@@@LINK=überdächte
+@@@LINK=überdachte
 </>
 uberdachung
 @@@LINK=Überdachung
@@ -233,7 +233,7 @@ uberdruck
 @@@LINK=Überdruck1
 </>
 uberdruck
-@@@LINK=Überdruck2
+@@@LINK=Überdruck1
 </>
 uberdruckkabine
 @@@LINK=Überdruckkabine
@@ -245,7 +245,7 @@ uberdruss
 @@@LINK=Überdruss
 </>
 uberdruss
-@@@LINK=Überdruß
+@@@LINK=Überdruss
 </>
 uberdrussig
 @@@LINK=überdrüssig
@@ -377,7 +377,7 @@ uberfahrt
 @@@LINK=erüberfährt
 </>
 uberfahrt
-@@@LINK=Überfahrt
+@@@LINK=erüberfährt
 </>
 uberfall
 @@@LINK=Überfall
@@ -479,7 +479,7 @@ uberfluss
 @@@LINK=Überfluss
 </>
 uberfluss
-@@@LINK=Überfluß
+@@@LINK=Überfluss
 </>
 uberflussgesellschaft
 @@@LINK=Überflussgesellschaft
@@ -1652,7 +1652,7 @@ uberschuss
 @@@LINK=Überschuss
 </>
 uberschuss
-@@@LINK=Überschuß
+@@@LINK=Überschuss
 </>
 uberschussig
 @@@LINK=überschüssig
@@ -1835,7 +1835,7 @@ uberspannung
 @@@LINK=Überspannung1
 </>
 uberspannung
-@@@LINK=Überspannung2
+@@@LINK=Überspannung1
 </>
 uberspielen
 @@@LINK=überspielen
@@ -2324,7 +2324,7 @@ uberzahlen
 @@@LINK=überzahlen
 </>
 uberzahlen
-@@@LINK=überzählen
+@@@LINK=überzahlen
 </>
 uberzahlig
 @@@LINK=überzählig
@@ -2485,7 +2485,9 @@ u.d.M.
 </div>
 </>
 u.d.M.
-@@@LINK=ü.d.M.
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00050436"></a><div class="item_normal" id="id_00050436"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">u.d.M.</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐ dem méːrəsʃpiːɡ(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">海面下<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">u</span>nter <span class="mj_em_gothicbold">d</span>em <span class="mj_em_gothicbold">M</span>eeresspiegel<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 udssr
 @@@LINK=dieUdSSR
@@ -2650,7 +2652,7 @@ Uhrzeit
 </div>
 </>
 uhrzeit
-@@@LINK=语法时刻
+@@@LINK=Uhrzeit
 </>
 uhu
 @@@LINK=Uhu
@@ -2940,7 +2942,7 @@ umbauen
 @@@LINK=umbauen1
 </>
 umbauen
-@@@LINK=umbauen2
+@@@LINK=umbauen1
 </>
 umbauen1
 <div class="body_info">
@@ -3018,7 +3020,7 @@ umbinden
 @@@LINK=umbinden1
 </>
 umbinden
-@@@LINK=umbinden2
+@@@LINK=umbinden1
 </>
 umbinden1
 <div class="body_info">
@@ -3068,7 +3070,7 @@ umbrechen
 @@@LINK=umbrechen1
 </>
 umbrechen
-@@@LINK=umbrechen2
+@@@LINK=umbrechen1
 </>
 umbrechen1
 <div class="body_info">
@@ -3162,10 +3164,10 @@ umdrehung
 @@@LINK=Umdrehung1
 </>
 Umdrehung
-@@@LINK=Umdrehung2
+@@@LINK=Umdrehung1
 </>
 umdrehung
-@@@LINK=Umdrehung2
+@@@LINK=Umdrehung1
 </>
 Umdrehung1
 <div class="body_info">

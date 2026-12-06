@@ -656,7 +656,7 @@ sitzenlassen
 @@@LINK=sitzenlassen1
 </>
 sitzenlassen
-@@@LINK=sitzenlassen2
+@@@LINK=sitzenlassen1
 </>
 sitzenlassen1
 <div class="body_info">
@@ -2364,7 +2364,7 @@ soll
 @@@LINK=ich,ersoll
 </>
 soll
-@@@LINK=Soll
+@@@LINK=ich,ersoll
 </>
 Soll
 <div class="body_info">
@@ -2389,7 +2389,7 @@ sollen
 @@@LINK=sollen1
 </>
 sollen
-@@@LINK=sollen2
+@@@LINK=sollen1
 </>
 sollen1
 <div class="body_info">
@@ -2666,7 +2666,7 @@ Sommerschlussverkauf
 </div>
 </>
 sommerschlussverkauf
-@@@LINK=Sommerschlußverkauf
+@@@LINK=Sommerschlussverkauf
 </>
 sommerschlußverkauf
 @@@LINK=Sommerschlußverkauf
@@ -3008,7 +3008,7 @@ sondern
 @@@LINK=sondern1
 </>
 sondern
-@@@LINK=sondern2
+@@@LINK=sondern1
 </>
 sondern1
 <div class="body_info">
@@ -3949,7 +3949,7 @@ Sorten-Plural
 </div>
 </>
 sorten-plural
-@@@LINK=语法种类的复数
+@@@LINK=Sorten-Plural
 </>
 sortieren
 <div class="body_info">

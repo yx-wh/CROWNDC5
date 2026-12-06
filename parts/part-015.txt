@@ -64,10 +64,10 @@ christ
 @@@LINK=Christ1
 </>
 Christ
-@@@LINK=Christ2
+@@@LINK=Christ1
 </>
 christ
-@@@LINK=Christ2
+@@@LINK=Christ1
 </>
 Christ1
 <div class="body_info">
@@ -651,12 +651,12 @@ cm
 </>
 cm
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008676"></a><div class="item_normal" id="id_00008676"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">cm<span class="kg_jokon">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kvadráːt<span class="mj_tie">ts</span>ɛntimeːtɐ</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ɛntiméːtɐ hóːx <span class="mj_tie">ts</span>v<span class="mj_tie">ái</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">平方厘米<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Quadratzentimeter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008675"></a><div class="item_normal" id="id_00008675"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">cm</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ɛntiméːtɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">厘米<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Zentimeter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 cm
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008677"></a><div class="item_normal" id="id_00008677"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">cm<span class="kg_jokon">3</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">kubíːk<span class="mj_tie">ts</span>ɛntimeːtɐ</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ɛntiméːtɐ hóːx dr<span class="mj_tie">ái</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">立方厘米<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Kubikzentimeter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008675"></a><div class="item_normal" id="id_00008675"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">cm</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>ɛntiméːtɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">厘米<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Zentimeter<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 cm3
@@ -699,7 +699,7 @@ co
 </>
 Co
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008682"></a><div class="item_normal" id="id_00008682"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Co</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">Co.</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">koː</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">略</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">公司<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>法语<span class="mj_em_gothicbold">co</span>mpagnie<span class="kg_ryakugozenkei_par">）</span></span>. <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Kompanie" class="link">Kompanie</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008681"></a><div class="item_normal" id="id_00008681"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Co</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ts</span>eː<span class="kg_haretuon">|</span>óː</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">kóːbalt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">化</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">钴<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">Co</span>baltum<span class="kg_ryakugozenkei_par">）</span></span>. <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Kobalt" class="link">Kobalt</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 coach
@@ -1789,19 +1789,19 @@ d
 </>
 d
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008809"></a><div class="item_normal" id="id_00008809"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="mj_kakugobi">d</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçmɛsɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">直径<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">D</span>urchmesser<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008808"></a><div class="item_normal" id="id_00008808"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">d</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">de(ː)<span class="mj_tie">ts</span>i…</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">德西…<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">D</span>ezi-<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 d
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008807"></a><div class="item_normal" id="id_00008807"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">d</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">D</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0497.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">deː</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span><span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">话：<span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">D<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00008807_Y001"></a><div class="mean_yoreiyaku" id="id_00008807_Y001"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通信术语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">D</span> wie Dora</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">多拉日（国内用）。</span></span></span></div><a name="00008807_Y002"></a><div class="mean_yoreiyaku" id="id_00008807_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">D</span> wie Denmark</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">丹麦的“德”（国际用法）。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">声音</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">Ni音<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00008807_Y003"></a><div class="mean_yoreiyaku" id="id_00008807_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">d</span>-Moll</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">尼短调。</span></span></span></div><a name="00008807_Y004"></a><div class="mean_yoreiyaku" id="id_00008807_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">D</span>-Dur</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">尼大调。</span></span></span></div></div><span class="mean_tuduri"><span class="kg_tuduri">拼写</span>小调用小写字母表示，大调用大写字母表示。</span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008808"></a><div class="item_normal" id="id_00008808"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">d</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">de(ː)<span class="mj_tie">ts</span>i…</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">符号</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">德西…<span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span><span class="mj_em_gothicbold">D</span>ezi-<span class="kg_ryakugozenkei_par">）</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 da
 @@@LINK=da1
 </>
 da
-@@@LINK=da2
+@@@LINK=da1
 </>
 da-
 <div class="body_info">
@@ -1903,7 +1903,7 @@ dacapo
 @@@LINK=da capo
 </>
 dacapo
-@@@LINK=Dacapo
+@@@LINK=da capo
 </>
 Dacapo
 <div class="body_info">
@@ -1989,7 +1989,7 @@ Dachgeschoss
 </div>
 </>
 dachgeschoss
-@@@LINK=Dachgeschoß
+@@@LINK=Dachgeschoss
 </>
 dachgeschoß
 @@@LINK=Dachgeschoß
@@ -2077,7 +2077,9 @@ dachte
 </div>
 </>
 dachte
-@@@LINK=dächte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008851"></a><div class="item_normal" id="id_00008851"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">dach<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0499.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dáxtə</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://denken" class="link">denken</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 dachverband
 @@@LINK=Dachverband
@@ -2835,7 +2837,9 @@ dampfen
 </div>
 </>
 dampfen
-@@@LINK=dämpfen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008978"></a><div class="item_normal" id="id_00008978"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">damp<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200907.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dám<span class="mj_tie">pf</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h<span class="kg_sihai_comma">,</span></span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">正冒着热气<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（船等靠蒸汽机）运行<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 dampfer
 @@@LINK=Dampfer
@@ -2846,10 +2850,12 @@ Dampfer
 </div>
 </>
 Dampfer
-@@@LINK=Dämpfer
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00008980"></a><div class="item_normal" id="id_00008980"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Damp<span class="kg_wake">･</span>fer</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200908.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dám<span class="mj_tie">pf</span>ɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">汽船</span><span class="kg_yakugo_period">.</span></span></span><div class="group_seiku"><a name="00008980_S001"></a><div class="item_sub_seiku" id="id_00008980_S001"><span class="title_sub_seiku"><span class="seiku_midasi_box"><span class="shw_seiku_midasi">auf dem falschen Dampfer sitzen</span></span></span><span class="contents_sub_seiku"><span class="mean_seiku_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">判断有误<span class="kg_yakugo_period">。</span></span></span></span></span></div></div></div></div></div></div>
+</div>
 </>
 dampfer
-@@@LINK=Dämpfer
+@@@LINK=Dampfer
 </>
 dampfheizung
 @@@LINK=Dampfheizung
@@ -3494,7 +3500,7 @@ Darmverschluss
 </div>
 </>
 darmverschluss
-@@@LINK=Darmverschluß
+@@@LINK=Darmverschluss
 </>
 darmverschluß
 @@@LINK=Darmverschluß
@@ -3968,10 +3974,12 @@ dass-Satz
 </div>
 </>
 dass-Satz
-@@@LINK=语法dass 从句
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009126"></a><div class="item_normal" id="id_00009126"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">dass-Satz</span><span class="kg_midasigo_sep">,</span><span class="hw_midasigo">Dass<span class="kg_wake">･</span>satz</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dásza<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>sätze</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…zɛ<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">话</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">dass 文。 <span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho_self"><span class="kg_logo_bunpo">语法</span></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 dass-satz
-@@@LINK=语法dass 从句
+@@@LINK=dass-Satz
 </>
 dasssatz
 @@@LINK=dass-Satz

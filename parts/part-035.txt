@@ -206,7 +206,7 @@ Geschoss
 </div>
 </>
 geschoss
-@@@LINK=Geschoß
+@@@LINK=Geschoss
 </>
 geschossbahn
 @@@LINK=Geschossbahn
@@ -1679,7 +1679,7 @@ gestanden
 @@@LINK=gestanden1
 </>
 gestanden
-@@@LINK=gestanden2
+@@@LINK=gestanden1
 </>
 gestanden1
 <div class="body_info">
@@ -2439,7 +2439,7 @@ getroffen
 @@@LINK=getroffen1
 </>
 getroffen
-@@@LINK=getroffen2
+@@@LINK=getroffen1
 </>
 getroffen1
 <div class="body_info">
@@ -2605,7 +2605,9 @@ gewahren
 </div>
 </>
 gewahren
-@@@LINK=gewähren
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019016"></a><div class="item_normal" id="id_00019016"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>wah<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəváːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">察觉<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">承认<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">感知<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">察觉<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 gewahrleisten
 @@@LINK=gewährleisten
@@ -2913,7 +2915,7 @@ Gewehrschuss
 </div>
 </>
 gewehrschuss
-@@@LINK=Gewehrschuß
+@@@LINK=Gewehrschuss
 </>
 gewehrschuß
 @@@LINK=Gewehrschuß
@@ -3492,7 +3494,7 @@ Gewissensbiss
 </div>
 </>
 gewissensbiss
-@@@LINK=Gewissensbiß
+@@@LINK=Gewissensbiss
 </>
 gewissensbiß
 @@@LINK=Gewissensbiß
@@ -3567,7 +3569,7 @@ Gewissheit
 </div>
 </>
 gewissheit
-@@@LINK=Gewißheit
+@@@LINK=Gewissheit
 </>
 gewisslich
 <div class="body_info">
@@ -3664,10 +3666,10 @@ gewogen
 @@@LINK=gewogen1
 </>
 gewogen
-@@@LINK=gewogen2
+@@@LINK=gewogen1
 </>
 gewogen
-@@@LINK=gewogen3
+@@@LINK=gewogen1
 </>
 gewogen1
 <div class="body_info">
@@ -3748,11 +3750,13 @@ gewohnt
 </>
 gewohnt
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019172"></a><div class="item_normal" id="id_00019172"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ge<span class="kg_wake">･</span>wohnt<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəvóːnt</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去分词</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://wohnen" class="link">wohnen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019171"></a><div class="item_normal" id="id_00019171"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>ge<span class="kg_wake">･</span>wohnt<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030646.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəvóːnt</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">usual</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">üblich</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">老样子</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通例（通常）的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">普通的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">习惯了<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00019171_Y001"></a><div class="mean_yoreiyaku" id="id_00019171_Y001"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Weg</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">往常走的路。</span></span></span></div><a name="00019171_Y002"></a><div class="mean_yoreiyaku" id="id_00019171_Y002"><span class="yorei_box"><span class="scope_yorei">auf <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">in <span class="kg_midasisoto">～</span><span class="mj_em_ita">er</span></span><span class="kg_iikae_box_par">）</span></span> Weise</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">照常。</span></span></span></div><a name="00019171_Y003"></a><div class="mean_yoreiyaku" id="id_00019171_Y003"><span class="yorei_box"><span class="scope_yorei">zur <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Stunde</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在平常的那个时刻。</span></span></span></div><a name="00019171_Y004"></a><div class="mean_yoreiyaku" id="id_00019171_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">已经习惯<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>了。</span></span></span></div><a name="00019171_Y005"></a><div class="mean_yoreiyaku" id="id_00019171_Y005"><span class="yorei_box"><span class="scope_yorei">Ich bin <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">es</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span>, früh aufzustehen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我已经习惯早起了。</span></span></span></div><a name="00019171_Y006"></a><div class="mean_yoreiyaku" id="id_00019171_Y006"><span class="yorei_box"><span class="scope_yorei">Sie ist <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">es</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span>, dass ihr die Männer den Hof machen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">她觉得男人们对她百般讨好是理所当然的事。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 gewohnt
-@@@LINK=gewöhnt
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00019171"></a><div class="item_normal" id="id_00019171"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>ge<span class="kg_wake">･</span>wohnt<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00030646.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɡəvóːnt</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">usual</span></span></span><span class="kg_betukei_sep">;</span><span class="scope_betukei"><span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">üblich</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">老样子</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">通例（通常）的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">普通的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">习惯了<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00019171_Y001"></a><div class="mean_yoreiyaku" id="id_00019171_Y001"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> Weg</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">往常走的路。</span></span></span></div><a name="00019171_Y002"></a><div class="mean_yoreiyaku" id="id_00019171_Y002"><span class="yorei_box"><span class="scope_yorei">auf <span class="kg_midasisoto">～</span><span class="mj_em_ita">e</span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">in <span class="kg_midasisoto">～</span><span class="mj_em_ita">er</span></span><span class="kg_iikae_box_par">）</span></span> Weise</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">照常。</span></span></span></div><a name="00019171_Y003"></a><div class="mean_yoreiyaku" id="id_00019171_Y003"><span class="yorei_box"><span class="scope_yorei">zur <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Stunde</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在平常的那个时刻。</span></span></span></div><a name="00019171_Y004"></a><div class="mean_yoreiyaku" id="id_00019171_Y004"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> <span class="kg_midasisoto">～</span> sein</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">已经习惯<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>了。</span></span></span></div><a name="00019171_Y005"></a><div class="mean_yoreiyaku" id="id_00019171_Y005"><span class="yorei_box"><span class="scope_yorei">Ich bin <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">es</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span>, früh aufzustehen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我已经习惯早起了。</span></span></span></div><a name="00019171_Y006"></a><div class="mean_yoreiyaku" id="id_00019171_Y006"><span class="yorei_box"><span class="scope_yorei">Sie ist <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">es</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span>, dass ihr die Männer den Hof machen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">她觉得男人们对她百般讨好是理所当然的事。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 gewohnt2
 @@@LINK=gewohnt

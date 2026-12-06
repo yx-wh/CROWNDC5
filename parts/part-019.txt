@@ -153,10 +153,10 @@ drossel
 @@@LINK=Drossel1
 </>
 Drossel
-@@@LINK=Drossel2
+@@@LINK=Drossel1
 </>
 drossel
-@@@LINK=Drossel2
+@@@LINK=Drossel1
 </>
 Drossel1
 <div class="body_info">
@@ -213,10 +213,10 @@ druck
 @@@LINK=Druck1
 </>
 Druck
-@@@LINK=Druck2
+@@@LINK=Druck1
 </>
 druck
-@@@LINK=Druck2
+@@@LINK=Druck1
 </>
 Druck1
 <div class="body_info">
@@ -270,7 +270,9 @@ drucken
 </div>
 </>
 drucken
-@@@LINK=drücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010554"></a><div class="item_normal" id="id_00010554"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020484.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">drᴜ́k(ə)n</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="eigo_box"><span class="kg_eigo_box">英</span><span class="mj_eigo">print</span></span></span><span class="kg_betukei_box_par">）</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">印刷</span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010554_Y001"></a><div class="mean_yoreiyaku" id="id_00010554_Y001"><span class="yorei_box"><span class="scope_yorei">ein Buch in 1000 Exemplaren <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">印刷1000册书。</span></span></span></div><a name="00010554_Y002"></a><div class="mean_yoreiyaku" id="id_00010554_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> vierfarbig <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>四色印刷。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00010554_Y003"></a><div class="mean_yoreiyaku" id="id_00010554_Y003"><span class="scope_yoreiyaku_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>没有宾语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yorei_box"><span class="scope_yorei">Die Maschine <span class="mj_em_ita">druckt</span> sehr sauber.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">这台机器印出来的效果非常漂亮。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00010554_Y004"></a><div class="mean_yoreiyaku" id="id_00010554_Y004"><span class="yorei_box"><span class="scope_yorei">Er log wie <span class="mj_em_ita">gedruckt</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他撒了个大谎。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（将图案）捺染<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>（印花）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 druckend
 @@@LINK=drückend
@@ -284,10 +286,12 @@ Drucker
 </div>
 </>
 Drucker
-@@@LINK=Drücker
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010557"></a><div class="item_normal" id="id_00010557"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_1"><span class="kg_hw_pri_1">*</span>Dru<span class="kg_wake">･</span>cker</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0617.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">drᴜ́kɐ</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Druckerin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">印刷工</span><span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">印刷业者</span><span class="kg_yakugo_period">.</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon"><span class="mj_senmon_body"><span class="mj_senmon">计算机</span><span class="mj_senmon">尤塔</span></span></span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">打印机</span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 drucker
-@@@LINK=Drücker
+@@@LINK=Drucker
 </>
 druckerei
 @@@LINK=Druckerei
@@ -336,7 +340,7 @@ druckerzeugnis
 @@@LINK=Druck-Erzeugnis
 </>
 druckerzeugnis
-@@@LINK=Drucker-Zeugnis
+@@@LINK=Druck-Erzeugnis
 </>
 Druck-Erzeugnis, Druckerzeugnis
 @@@LINK=Druck-Erzeugnis
@@ -2382,7 +2386,9 @@ dunkel
 </div>
 </>
 Dunkel
-@@@LINK=Dünkel
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010660"></a><div class="item_normal" id="id_00010660"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Dun<span class="kg_wake">･</span>kel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́ŋk(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">黑暗<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010660_Y001"></a><div class="mean_yoreiyaku" id="id_00010660_Y001"><span class="yorei_box"><span class="scope_yorei">im <span class="kg_midasisoto">～</span> des Waldes</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">在森林的黑暗之中。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">谜<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">暧昧<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>性<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010660_Y002"></a><div class="mean_yoreiyaku" id="id_00010660_Y002"><span class="yorei_box"><span class="scope_yorei">das <span class="kg_midasisoto">～</span> um den Vorfall lichten</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">解开事件的谜团。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 dunkelaugig
 @@@LINK=dunkeläugig
@@ -2571,7 +2577,9 @@ dunsten
 </div>
 </>
 dunsten
-@@@LINK=dünsten
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010693"></a><div class="item_normal" id="id_00010693"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">duns<span class="kg_wake">･</span>ten</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́nst(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">冒热气<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">散发出令人不快的气味<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 dunstglocke
 @@@LINK=Dunstglocke
@@ -2743,7 +2751,7 @@ durchbacken
 @@@LINK=durchbacken1
 </>
 durchbacken
-@@@LINK=durchbacken2
+@@@LINK=durchbacken1
 </>
 durchbacken1
 <div class="body_info">
@@ -2759,13 +2767,13 @@ durchbeissen
 @@@LINK=durchbeißen1
 </>
 durchbeissen
-@@@LINK=durchbeißen2
+@@@LINK=durchbeißen1
 </>
 durchbeißen
 @@@LINK=durchbeißen1
 </>
 durchbeißen
-@@@LINK=durchbeißen2
+@@@LINK=durchbeißen1
 </>
 durchbeißen1
 <div class="body_info">
@@ -2781,7 +2789,7 @@ durchbekommen
 @@@LINK=durchbekommen1
 </>
 durchbekommen
-@@@LINK=durchbekommen2
+@@@LINK=durchbekommen1
 </>
 durchbekommen1
 <div class="body_info">
@@ -2797,7 +2805,7 @@ durchberaten
 @@@LINK=durchberaten1
 </>
 durchberaten
-@@@LINK=durchberaten2
+@@@LINK=durchberaten1
 </>
 durchberaten1
 <div class="body_info">
@@ -2896,7 +2904,7 @@ durchbohren
 @@@LINK=durchbohren1
 </>
 durchbohren
-@@@LINK=durchbohren2
+@@@LINK=durchbohren1
 </>
 durchbohren1
 <div class="body_info">
@@ -2930,7 +2938,7 @@ durchbrechen
 @@@LINK=durchbrechen1
 </>
 durchbrechen
-@@@LINK=durchbrechen2
+@@@LINK=durchbrechen1
 </>
 durchbrechen1
 <div class="body_info">
@@ -2992,13 +3000,15 @@ durchdachte
 </div>
 </>
 durchdachte
-@@@LINK=durchdächte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010756"></a><div class="item_normal" id="id_00010756"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>dach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://durchdenken2" class="link">durchdenken<span class="hnum_box"><span class="mj_hnum">2</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 durchdenken
 @@@LINK=durchdenken1
 </>
 durchdenken
-@@@LINK=durchdenken2
+@@@LINK=durchdenken1
 </>
 durchdenken1
 <div class="body_info">
@@ -3032,7 +3042,7 @@ durchdringen
 @@@LINK=durchdringen1
 </>
 durchdringen
-@@@LINK=durchdringen2
+@@@LINK=durchdringen1
 </>
 durchdringen1
 <div class="body_info">
@@ -3076,7 +3086,7 @@ durcheilen
 @@@LINK=durcheilen1
 </>
 durcheilen
-@@@LINK=durcheilen2
+@@@LINK=durcheilen1
 </>
 durcheilen1
 <div class="body_info">
@@ -3147,10 +3157,10 @@ durchfahren
 @@@LINK=durchfahren1
 </>
 durchfahren
-@@@LINK=durchfahren2
+@@@LINK=durchfahren1
 </>
 durchfahren
-@@@LINK=durchfahren3
+@@@LINK=durchfahren1
 </>
 durchfahren1
 <div class="body_info">
@@ -3179,7 +3189,7 @@ Durchfahrt
 </div>
 </>
 durchfahrt
-@@@LINK=erdurchfährt
+@@@LINK=Durchfahrt
 </>
 durchfall
 @@@LINK=Durchfall
@@ -3218,7 +3228,7 @@ durchfliegen
 @@@LINK=durchfliegen1
 </>
 durchfliegen
-@@@LINK=durchfliegen2
+@@@LINK=durchfliegen1
 </>
 durchfliegen1
 <div class="body_info">
@@ -3234,13 +3244,13 @@ durchfliessen
 @@@LINK=durchfließen1
 </>
 durchfliessen
-@@@LINK=durchfließen2
+@@@LINK=durchfließen1
 </>
 durchfließen
 @@@LINK=durchfließen1
 </>
 durchfließen
-@@@LINK=durchfließen2
+@@@LINK=durchfließen1
 </>
 durchfließen1
 <div class="body_info">
@@ -3287,7 +3297,7 @@ Durchfluss
 </div>
 </>
 durchfluss
-@@@LINK=Durchfluß
+@@@LINK=Durchfluss
 </>
 durchfluß
 @@@LINK=Durchfluß
@@ -3791,7 +3801,7 @@ durchglühen
 </>
 durchglühen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010889"></a><div class="item_normal" id="id_00010889"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>glü<span class="kg_wake">･</span>hen<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçɡlýːən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">烧得通红（发烫）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010889_Y001"></a><div class="mean_yoreiyaku" id="id_00010889_Y001"><span class="yorei_box"><span class="scope_yorei">Begeisterung <span class="mj_em_ita">durchglühte</span> ihn.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他激动得心头发热。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010888"></a><div class="item_normal" id="id_00010888"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">glü<span class="kg_wake">･</span>hen<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçɡlyːən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（把铁等）烧得通红<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">durchglühen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（煤炭等）烧得通红<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（电线等）烧断<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
 </div>
 </>
 durchgreifen
@@ -3829,16 +3839,16 @@ durchhauen
 @@@LINK=durchhauen()1
 </>
 durchhauen
-@@@LINK=durchhauen()2
+@@@LINK=durchhauen()1
 </>
 durchhauen
-@@@LINK=durchhauen3
+@@@LINK=durchhauen()1
 </>
 durchhauen()
 @@@LINK=durchhauen()1
 </>
 durchhauen()
-@@@LINK=durchhauen()2
+@@@LINK=durchhauen()1
 </>
 durchhauen()1
 <div class="body_info">
@@ -3902,7 +3912,7 @@ durchjagen
 @@@LINK=durchjagen1
 </>
 durchjagen
-@@@LINK=durchjagen2
+@@@LINK=durchjagen1
 </>
 durchjagen1
 <div class="body_info">
@@ -3952,7 +3962,7 @@ durchklingen
 @@@LINK=durchklingen1
 </>
 durchklingen
-@@@LINK=durchklingen2
+@@@LINK=durchklingen1
 </>
 durchklingen1
 <div class="body_info">
@@ -3989,7 +3999,7 @@ durchkreuzen
 @@@LINK=durchkreuzen1
 </>
 durchkreuzen
-@@@LINK=durchkreuzen2
+@@@LINK=durchkreuzen1
 </>
 durchkreuzen1
 <div class="body_info">
@@ -4008,7 +4018,7 @@ durchkämmen
 </>
 durchkämmen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010908"></a><div class="item_normal" id="id_00010908"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>käm<span class="kg_wake">･</span>men<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçkɛ́mən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（对地点/区域）逐一彻底搜寻<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010908_Y001"></a><div class="mean_yoreiyaku" id="id_00010908_Y001"><span class="yorei_box"><span class="scope_yorei">das Gebiet nach <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">寻找<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>），并在该地区展开“滚筒行动”。</span></span></span></div></div></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010907"></a><div class="item_normal" id="id_00010907"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">käm<span class="kg_wake">･</span>men<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201074.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçkɛmən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">充分地梳<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>匀<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（对地点/区域）彻底搜查一遍<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010907_Y001"></a><div class="mean_yoreiyaku" id="id_00010907_Y001"><span class="yorei_box"><span class="scope_yorei">den Wald nach <span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae"><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span></span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">寻找<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>），在整个森林里展开地毯式搜索。</span></span></span></div></div></div></div></div></div>
 </div>
 </>
 durchkämpfen
@@ -4018,7 +4028,7 @@ durchkämpfen
 </>
 durchkämpfen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010910"></a><div class="item_normal" id="id_00010910"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<span class="kg_wake">･</span>kämp<span class="kg_wake">･</span>fen<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜrçkɛ́m<span class="mj_tie">pf</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（以战斗的方式）度过（时间/时段）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00010909"></a><div class="item_normal" id="id_00010909"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">durch<img src="bunri.png" alt="|" class="ico_bunri">kämp<span class="kg_wake">･</span>fen<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dᴜ́rçkɛm<span class="mj_tie">pf</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">不间断地持续战斗<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">奋战到底<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">durchkämpfen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">奋战到底<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">赢得<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00010909_Y001"></a><div class="mean_yoreiyaku" id="id_00010909_Y001"><span class="yorei_box"><span class="scope_yorei">einen Streik <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">坚持罢工到底。</span></span></span></div></div></div></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">durchkämpfen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">战斗（历经艰辛）闯过去<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
 </div>
 </>
 durchlass

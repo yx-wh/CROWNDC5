@@ -602,7 +602,9 @@ beanstanden
 </div>
 </>
 beanstanden
-@@@LINK=beanständen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004875"></a><div class="item_normal" id="id_00004875"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>an<span class="kg_wake">･</span>stan<span class="kg_wake">･</span>den</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bə<span class="kg_haretuon">|</span>ánʃtan<span class="mj_em_ita">d</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka4" class="link">変化 4</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>）抗议<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">诉苦<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">提出投诉<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 beanstandung
 @@@LINK=Beanstandung
@@ -838,10 +840,10 @@ Bedacht
 </div>
 </>
 bedacht
-@@@LINK=bedacht1
+@@@LINK=Bedacht
 </>
 bedacht
-@@@LINK=bedacht2
+@@@LINK=Bedacht
 </>
 bedacht1
 <div class="body_info">
@@ -859,7 +861,9 @@ bedachte
 </div>
 </>
 bedachte
-@@@LINK=bedächte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004913"></a><div class="item_normal" id="id_00004913"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>dach<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://bedenken" class="link">bedenken</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 bedachtig
 @@@LINK=bedächtig
@@ -905,7 +909,7 @@ Bedarf
 </div>
 </>
 bedarf
-@@@LINK=ich,erbedarf
+@@@LINK=Bedarf
 </>
 bedarfsartikel
 @@@LINK=Bedarfsartikel
@@ -1234,7 +1238,9 @@ bedrucken
 </div>
 </>
 bedrucken
-@@@LINK=bedrücken
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004975"></a><div class="item_normal" id="id_00004975"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>dru<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bədrᴜ́k(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（在<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）印刷<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 bedruckend
 @@@LINK=bedrückend
@@ -1331,7 +1337,9 @@ bedurfte
 </div>
 </>
 bedurfte
-@@@LINK=bedürfte
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00004988"></a><div class="item_normal" id="id_00004988"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>durf<span class="kg_wake">･</span>te</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://bedurfen" class="link">bedürfen</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 bedurftig
 @@@LINK=bedürftig
@@ -1608,7 +1616,7 @@ befahren
 @@@LINK=befahren1
 </>
 befahren
-@@@LINK=befahren2
+@@@LINK=befahren1
 </>
 befahren1
 <div class="body_info">
@@ -1630,7 +1638,7 @@ befallen
 @@@LINK=befallen1
 </>
 befallen
-@@@LINK=befallen2
+@@@LINK=befallen1
 </>
 befallen1
 <div class="body_info">
@@ -2328,7 +2336,7 @@ begeben
 @@@LINK=begeben1
 </>
 begeben
-@@@LINK=begeben2
+@@@LINK=begeben1
 </>
 begeben1
 <div class="body_info">
@@ -2756,7 +2764,7 @@ begraben
 @@@LINK=begraben1
 </>
 begraben
-@@@LINK=begraben2
+@@@LINK=begraben1
 </>
 begraben1
 <div class="body_info">
@@ -2860,7 +2868,9 @@ begriffsstutzig
 </div>
 </>
 begriffsstutzig
-@@@LINK=begriffsstützig
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00005215"></a><div class="item_normal" id="id_00005215"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>griffs<span class="kg_midasigo_gokosei">=</span>stut<span class="kg_wake">･</span>zig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00200616.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>ʃtᴜ<span class="mj_tie">ts</span>ɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">理解力差的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">愚钝的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">一脸茫然的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 begriffsstützig
 <div class="body_info">
@@ -3097,7 +3107,7 @@ behalten
 @@@LINK=behalten1
 </>
 behalten
-@@@LINK=behalten2
+@@@LINK=behalten1
 </>
 behalten1
 <div class="body_info">
@@ -3172,7 +3182,9 @@ behangen
 </div>
 </>
 behangen
-@@@LINK=behängen
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00005255"></a><div class="item_normal" id="id_00005255"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">be<span class="kg_wake">･</span>han<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">bəháŋən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）(很多)垂挂着<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>被覆盖着（被装饰着）<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00005255_Y001"></a><div class="mean_yoreiyaku" id="id_00005255_Y001"><span class="yorei_box"><span class="scope_yorei">Das Vordach ist mit Eiszapfen <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">屋檐下垂着冰柱<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>。</span></span></span></div><a name="00005255_Y002"></a><div class="mean_yoreiyaku" id="id_00005255_Y002"><span class="yorei_box"><span class="scope_yorei">Der Baum ist voll <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">dicht</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">树上结满了果实。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 beharren
 <div class="body_info">

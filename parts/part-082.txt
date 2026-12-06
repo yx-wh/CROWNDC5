@@ -125,7 +125,7 @@ Schälchen
 </>
 Schälchen
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040840"></a><div class="item_normal" id="id_00040840"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schäl<span class="kg_midasigo_gokosei">=</span>chen<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>çən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Schale<sup>1</sup><span class="kg_ryakugozenkei_par">）</span></span> 小皿<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">小钵<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">小さなグラス（カップ）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040839"></a><div class="item_normal" id="id_00040839"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schäl<span class="kg_midasigo_gokosei">=</span>chen<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃɛ́ːlçən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="mean_ryakugozenkei"><span class="kg_ryakugozenkei_par">（</span><span class="kg_ryakugozenkei">＜</span>Schal<span class="kg_ryakugozenkei_par">）</span></span> 小さい（かわいい）ショール（マフラー）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 schälen
@@ -660,7 +660,7 @@ Schütze
 </>
 Schütze
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042779"></a><div class="item_normal" id="id_00042779"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schüt<span class="kg_wake">･</span>ze<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃʏ́<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（水流を调节する水门の）开闭板<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042778"></a><div class="item_normal" id="id_00042778"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schüt<span class="kg_wake">･</span>ze<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃʏ́<span class="mj_tie">ts</span>ə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Schützin</span></span></span><span class="kg_betukei_box_par">）</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">射手<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">军</span><span class="kg_senmon_box_par">〗</span></span>狙撃兵<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（旧ドイツ军の）二等兵<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">球类</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">得点者<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">シューター<span class="kg_yakugo_period">.</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>c<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">射撃同好会の会员<span class="kg_yakugo_period">。</span></span></span></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">天</span><span class="kg_senmon_sep">・</span><span class="kg_senmon">占星</span><span class="kg_senmon_box_par">〗</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><div class="yoreiyaku_box"><a name="00042778_Y001"></a><div class="mean_yoreiyaku" id="id_00042778_Y001"><span class="yorei_box"><span class="scope_yorei">der <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">射手<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>座; 人马宫。</span></span></span></div></div></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">射手座生まれの人<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>schießen<span class="kg_gogen_par">〛</span></span></div></div></div></div></div>
 </div>
 </>
 schützen
@@ -760,7 +760,7 @@ SE
 </div>
 </>
 se
-@@@LINK=Se
+@@@LINK=SE
 </>
 Se
 <div class="body_info">
@@ -1046,10 +1046,10 @@ see
 @@@LINK=See1
 </>
 See
-@@@LINK=See2
+@@@LINK=See1
 </>
 see
-@@@LINK=See2
+@@@LINK=See1
 </>
 See1
 <div class="body_info">
@@ -2011,7 +2011,7 @@ sehenlassen
 @@@LINK=sehenlassen1
 </>
 sehenlassen
-@@@LINK=sehenlassen2
+@@@LINK=sehenlassen1
 </>
 sehenlassen1
 <div class="body_info">
@@ -2651,13 +2651,13 @@ Sein
 </div>
 </>
 sein
-@@@LINK=sein1
+@@@LINK=Sein
 </>
 sein
-@@@LINK=sein2
+@@@LINK=Sein
 </>
 sein
-@@@LINK=sein3
+@@@LINK=Sein
 </>
 sein1
 <div class="body_info">
@@ -2678,7 +2678,7 @@ seine
 @@@LINK=dieSeine
 </>
 seine
-@@@LINK=seine, seinem, seinen
+@@@LINK=dieSeine
 </>
 seinem
 @@@LINK=seine, seinem, seinen
@@ -2690,7 +2690,7 @@ seiner
 @@@LINK=seiner1
 </>
 seiner
-@@@LINK=seiner2
+@@@LINK=seiner1
 </>
 seiner1
 <div class="body_info">
@@ -2757,7 +2757,7 @@ seinlassen
 @@@LINK=seinlassen1
 </>
 seinlassen
-@@@LINK=seinlassen2
+@@@LINK=seinlassen1
 </>
 seinlassen1
 <div class="body_info">
@@ -3161,10 +3161,10 @@ sekret
 @@@LINK=Sekret1
 </>
 Sekret
-@@@LINK=Sekret2
+@@@LINK=Sekret1
 </>
 sekret
-@@@LINK=Sekret2
+@@@LINK=Sekret1
 </>
 Sekret1
 <div class="body_info">
@@ -3728,7 +3728,7 @@ Selbsthass
 </div>
 </>
 selbsthass
-@@@LINK=Selbsthaß
+@@@LINK=Selbsthass
 </>
 selbsthaß
 @@@LINK=Selbsthaß
@@ -3942,7 +3942,7 @@ Selbstschuss
 </div>
 </>
 selbstschuss
-@@@LINK=Selbstschuß
+@@@LINK=Selbstschuss
 </>
 selbstschussanlage
 @@@LINK=Selbstschussanlage
