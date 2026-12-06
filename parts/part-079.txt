@@ -1,11 +1,3 @@
-schleswig-holstein
-@@@LINK=Schleswig-Holstein
-</>
-Schleswig-Holstein
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041652"></a><div class="item_normal" id="id_00041652"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schles<span class="kg_wake">･</span>wig-Hol<span class="kg_wake">･</span>stein</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃléːsvɪçhɔ́lʃt<span class="mj_tie">ai</span>n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">シュレースヴィヒ・ホルシュタイン州（ドイツ最北部の州。 州都キール）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
-</>
 schleuder
 @@@LINK=Schleuder
 </>
@@ -4052,5 +4044,13 @@ schnippen
 schnippisch
 <div class="body_info">
 <link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042171"></a><div class="item_normal" id="id_00042171"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">schnip<span class="kg_wake">･</span>pisch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211051.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃnɪ́pɪʃ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>軽蔑的に<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（主に若い女性について）つんとした<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">小生意気な<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
+</>
+schnipsel
+@@@LINK=Schnipsel
+</>
+Schnipsel
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00042172"></a><div class="item_normal" id="id_00042172"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Schnip<span class="kg_wake">･</span>sel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃnɪ́ps(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Schnippel</span></span>）切れ端<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">小片<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>

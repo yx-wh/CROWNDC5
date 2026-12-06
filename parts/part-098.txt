@@ -1,13 +1,3 @@
-Unterfranken
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051814"></a><div class="item_normal" id="id_00051814"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Un<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>fran<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ᴜ́ntɐfraŋk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="kg_koyumeisi"><span class="kg_koyumesi_par">〘</span>地名<span class="kg_koyumesi_par">〙</span></span></span><span class="yakugo_box"><span class="mean_yakugo">下弗兰肯。<span class="sansho_koumoku_box"><span class="kg_sansho_koumoku_box">⇀</span><span class="scope_sansho"><a href="bword://Franken2" class="link">Franken<span class="hnum_box"><span class="mj_hnum">2</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
-</>
-unterfuhr
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00051815"></a><div class="item_normal" id="id_00051815"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">un<span class="kg_wake">･</span>ter<span class="kg_wake">･</span>fuhr</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://unterfahren1" class="link">unterfahren<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
-</div>
-</>
 unterfuhre
 @@@LINK=unterführe
 </>
@@ -4143,4 +4133,12 @@ Urstand
 </>
 urstand
 @@@LINK=Urständ
+</>
+urstoff
+@@@LINK=Urstoff
+</>
+Urstoff
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00052401"></a><div class="item_normal" id="id_00052401"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ur<span class="kg_midasigo_gokosei">=</span>stoff</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ʃtɔf</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">化</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">元素<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">哲</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（相对于形式）质料<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>

@@ -1,13 +1,3 @@
-irisch
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024598"></a><div class="item_normal" id="id_00024598"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">irisch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">íːrɪʃ</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">爱尔兰［人・语］的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
-</>
-irisieren
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00024600"></a><div class="item_normal" id="id_00024600"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">iri<span class="kg_wake">･</span>sie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">irizíːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">闪耀着虹彩的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
-</>
 irk
 @@@LINK=IRK
 </>
@@ -3997,4 +3987,12 @@ jura
 </>
 Jura
 @@@LINK=Jura2
+</>
+jura
+@@@LINK=Jura2
+</>
+Jura1
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00025130"></a><div class="item_normal" id="id_00025130"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo hw_pri_2"><span class="kg_hw_pri_2">**</span>Ju<span class="kg_wake">･</span>ra<span class="kg_hw_hnum">1</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_1343.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">júːra</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_onsetukaku"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">复</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无冠词，以不变形式使用<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo"><span class="mj_em_gothicbold">法学</span><span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo"><span class="mj_em_gothicbold">法学</span><span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>

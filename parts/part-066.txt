@@ -1,11 +1,3 @@
-opal
-@@@LINK=Opal
-</>
-Opal
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00034989"></a><div class="item_normal" id="id_00034989"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Opal</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">opáːl</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">矿</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">欧泊<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">蛋白质<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>石头<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">编织</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">欧泊（散发乳白色光泽的巴吉斯特式棉布）<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>梵语<span class="scope_gogenjoho"><img src="smallkagi_l.png" alt="「" class="ico_smallkagi_l">石头<img src="smallkagi_r.png" alt="」" class="ico_smallkagi_r"></span><span class="kg_gogen_par">〛</span></span></div></div></div></div>
-</div>
-</>
 opalglas
 @@@LINK=Opalglas
 </>
@@ -3980,5 +3972,13 @@ pappband
 Pappband
 <div class="body_info">
 <link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035502"></a><div class="item_normal" id="id_00035502"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Papp<span class="kg_midasigo_gokosei">=</span>band</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">pápban<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>bände</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…bɛndə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">厚纸封面的书（<span class="kg_logo_ryaku">略</span>Pp, Ppbd）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
+</>
+pappbecher
+@@@LINK=Pappbecher
+</>
+Pappbecher
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00035503"></a><div class="item_normal" id="id_00035503"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Papp<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>cher</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>bɛçɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">纸杯<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>

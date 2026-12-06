@@ -1,9 +1,3 @@
-erhaltlich
-@@@LINK=erhältlich
-</>
-erhaltst
-@@@LINK=duerhältst
-</>
 erhaltung
 @@@LINK=Erhaltung
 </>
@@ -1020,7 +1014,7 @@ erlischst
 </>
 er lischt
 <div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029917"></a><div class="item_normal" id="id_00029917"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="ninsho_box"><span class="hw_ninsho">er</span></span> lischt</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">现在时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://loschen()1" class="link">löschen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00029917"></a><div class="item_normal" id="id_00029917"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo"><span class="ninsho_box"><span class="hw_ninsho">er</span></span> lischt</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">现在时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://löschen" class="link">löschen<span class="hnum_box"><span class="mj_hnum">1</span></span></a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
 </div>
 </>
 erlischt
@@ -4021,4 +4015,12 @@ Erwahnung
 </>
 erwahnung
 @@@LINK=Erwähnung
+</>
+erwarb
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014042"></a><div class="item_normal" id="id_00014042"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">er<span class="kg_wake">･</span>warb</span></span><span class="junhinsi_box"><span class="junhinsi_sub_box"><span class="kg_junhinsi_sub_box_par">〔</span><span class="kg_junhinsi">过去时</span><span class="kg_junhinsi_sub_box_par">〕</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_huteisi_box"><span class="kg_sansho_huteisi_box">　＜　</span><span class="scope_sansho"><a href="bword://erwerben" class="link">erwerben</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
+</>
+erwarmen
+@@@LINK=erwärmen
 </>

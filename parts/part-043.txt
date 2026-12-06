@@ -1,11 +1,3 @@
-hofrat
-@@@LINK=Hofrat
-</>
-Hofrat
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023083"></a><div class="item_normal" id="id_00023083"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hof<span class="kg_midasigo_gokosei">=</span>rat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>raːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>räte</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…rɛːtə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Hofrätin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">宫廷（枢密）顾问官<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
-</>
 hofstaat
 @@@LINK=Hofstaat
 </>
@@ -3823,4 +3815,12 @@ Hybridfahrzeug
 </>
 hybridmotor
 @@@LINK=Hybridmotor
+</>
+Hybridmotor
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023621"></a><div class="item_normal" id="id_00023621"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hy<span class="kg_wake">･</span>brid<span class="kg_midasigo_gokosei">=</span>mo<span class="kg_wake">･</span>tor</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span>moːtoːɐ̆</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">…motoːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…motoːrən</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（既可使用重油或轻油燃料，也可使用气体燃料）混合动力发动机<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
+</>
+hybris
+@@@LINK=Hybris
 </>

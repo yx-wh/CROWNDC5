@@ -1,11 +1,3 @@
-stahlbau
-@@@LINK=Stahlbau
-</>
-Stahlbau
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00045736"></a><div class="item_normal" id="id_00045736"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Stahl<span class="kg_midasigo_gokosei">=</span>bau</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>b<span class="mj_tie">au</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>ten</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…t(ə)n</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">钢结构<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">钢结构建筑物<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">钢结构建筑<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
-</>
 stahlbeton
 @@@LINK=Stahlbeton
 </>
@@ -4000,5 +3992,13 @@ Sternenlicht
 sternenlos
 <div class="body_info">
 <link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00046274"></a><div class="item_normal" id="id_00046274"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ster<span class="kg_wake">･</span>nen<span class="kg_midasigo_gokosei">=</span>los</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>loː<span class="mj_em_ita">s</span></span></span><span class="kg_hatuon_par">］</span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo"><span class="sansho_dogi_box"><span class="kg_sansho_dogi_box">　＝　</span><span class="scope_sansho"><a href="bword://sternlos" class="link">sternlos</a></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
+</>
+sternfahrt
+@@@LINK=Sternfahrt
+</>
+Sternfahrt
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00046275"></a><div class="item_normal" id="id_00046275"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Stern<span class="kg_midasigo_gokosei">=</span>fahrt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ʃtɛ́rnfaːrt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">体育</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（从不同起点驶向同一终点的）汽车（摩托车）拉力赛<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
 </div>
 </>

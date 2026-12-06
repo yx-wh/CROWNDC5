@@ -1,11 +1,3 @@
-sattler
-@@@LINK=Sattler
-</>
-Sattler
-<div class="body_info">
-<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00040600"></a><div class="item_normal" id="id_00040600"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Satt<span class="kg_wake">･</span>ler</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">zátlɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="betukei_box"><span class="kg_betukei_box_par">（</span><span class="scope_betukei"><span class="joseikei_box"><span class="kg_joseikei_box">♀</span><span class="mj_joseikei">Sattlerin</span></span></span><span class="kg_betukei_box_par">）</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（大型の皮革制品を作る）革职人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
-</div>
-</>
 sattlerei
 @@@LINK=Sattlerei
 </>
@@ -3847,4 +3839,12 @@ scheisskerl
 </>
 scheit
 @@@LINK=Scheit
+</>
+Scheit
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00041119"></a><div class="item_normal" id="id_00041119"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Scheit</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00210953.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ʃ<span class="mj_tie">ai</span>t</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span> <span class="hukusu_hosoku_box"><span class="kg_hukusu_hosoku_par">（</span><span class="hukusu_hosoku_sub_box">オーストリア・スイス:<span class="hw_hukusu"><span class="kg_midasisoto">～</span>er</span></span><span class="kg_hukusu_hosoku_par">）</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">まき<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">割り木<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">たきぎ<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
+</>
+scheitel
+@@@LINK=Scheitel
 </>
