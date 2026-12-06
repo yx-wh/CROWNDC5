@@ -105,9 +105,9 @@ Einladung1
 </div>
 </>
 Einladung2
-
-Ein･la･dung2［áinlaːdᴜŋ］♀～/～en｟通常用单数｠（Ausladung）（行李的）装载。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011903"></a><div class="item_normal" id="id_00011903"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_wake">･</span>la<span class="kg_wake">･</span>dung<span class="kg_hw_hnum">2</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nlaːdᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>通常用单数<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Ausladung</span></span>）（行李的）装载<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einladungskarte
 @@@LINK=Einladungskarte
@@ -546,9 +546,9 @@ einpacken
 </div>
 </>
 einparken
-
-einpar･ken［áinpark(ə)n］自〔h〕（ausparken）在狭窄的地方停车。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00011971"></a><div class="item_normal" id="id_00011971"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">par<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>npark(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">ausparken</span></span>）在狭窄的地方停车<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einpassen
 <div class="body_info">
@@ -738,9 +738,9 @@ einreise
 @@@LINK=Einreise
 </>
 Einreise
-
-Ein=rei･se［—́raizə］♀～/～n（Ausreise）入境;入境许可。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012004"></a><div class="item_normal" id="id_00012004"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201167.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>r<span class="mj_tie">ai</span>zə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Ausreise</span></span>）入境<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">入境许可<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einreisebestimmung
 @@@LINK=Einreisebestimmung
@@ -765,9 +765,9 @@ einreisegenehmigung
 @@@LINK=Einreiseerlaubnis
 </>
 einreisen
-
-einrei･sen［áinraiz(ə)n］〔⇨変化 7〕自〔s〕（ausreisen）（通过旅行方式）入境。―nach Frankreich （in die Schweiz） ～进入法国（瑞士）。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012007"></a><div class="item_normal" id="id_00012007"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">rei<span class="kg_wake">･</span>sen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nr<span class="mj_tie">ai</span><span class="mj_em_ita">z</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka7" class="link">変化 7</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">ausreisen</span></span>）（通过旅行方式）入境<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012007_Y001"></a><div class="mean_yoreiyaku" id="id_00012007_Y001"><span class="yorei_box"><span class="scope_yorei">nach Frankreich <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">in die Schweiz</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">进入法国（瑞士）。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 einreiseverbot
 @@@LINK=Einreiseverbot
@@ -794,9 +794,9 @@ einreißen
 </div>
 </>
 einrenken
-
-einren･ken［áinrɛŋk(ə)n］他〔h〕❶（ausrenken）〖医〗（脱臼）将该部位复位。❷｟口语｠（将不利的局面再次）正常化。einrenken反身〔h〕｟sich4｠｟口语｠（再次）正常化。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012011"></a><div class="item_normal" id="id_00012011"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">ren<span class="kg_wake">･</span>ken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nrɛŋk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">ausrenken</span></span>）<span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span>（脱臼<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>将该部位复位<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（将不利的局面再次）正常化<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">einrenken</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（再次）正常化<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
+</div>
 </>
 einrennen
 <div class="body_info">
@@ -905,9 +905,9 @@ einsaitig
 </div>
 </>
 einsalben
-
-einsal･ben［áinzalb(ə)n］他〔h〕❶(a)｟et4｠（啥4上）（将软膏）、油等）涂入。(b)｟et4 mit et3｠（在啥4上）揉进啥3［软膏、油等］.―j3 den Rücken mit Öl ～给人3的背上抹油。❷（对尸体）进行防腐处理。❸｟j4｠｟口语｠（人4拍马屁，好让事情按我方的想法来。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012026"></a><div class="item_normal" id="id_00012026"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">sal<span class="kg_wake">･</span>ben</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nzal<span class="mj_em_ita">b</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）（将软膏<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>、油等）涂入<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span> mit <span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（在<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>上）揉进<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>［软膏、油等］<span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012026_Y001"></a><div class="mean_yoreiyaku" id="id_00012026_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span> den Rücken mit Öl <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">给<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的背上抹油。</span></span></span></div></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（对尸体）进行防腐处理<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>拍马屁，好让事情按我方的想法来<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einsalzen
 @@@LINK=einsalzen()
@@ -1085,9 +1085,9 @@ einschießen
 </div>
 </>
 einschiffen
-
-einschif･fen［áinʃɪf(ə)n］他〔h〕（ausschiffen）装上船（装载）.einschiffen反身〔h〕｟sich4｠登船,乘船启程。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012054"></a><div class="item_normal" id="id_00012054"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">schif<span class="kg_wake">･</span>fen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nʃɪf(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">ausschiffen</span></span>）装上船（装载）<span class="kg_yakugo_period">.</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">einschiffen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">反身</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">sich<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">登船<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">乘船启程<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
+</div>
 </>
 einschl.
 <div class="body_info">
@@ -1220,9 +1220,9 @@ einschläfernd
 </div>
 </>
 einschläfig
-
-ein･schlä･fig［áinʃlɛːfɪç］形｟无副词用法｠（zweischläfig）（床是）单人床的。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012060"></a><div class="item_normal" id="id_00012060"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<span class="kg_wake">･</span>schlä<span class="kg_wake">･</span>fig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nʃlɛːfɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>无副词用法<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">zweischläfig</span></span>）（床是）单人床的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einschläfrig
 <div class="body_info">
@@ -1616,9 +1616,9 @@ Einsichtslosigkeit
 </div>
 </>
 einsichtsvoll
-
-ein･sichts=voll［áinzɪçtsfɔl］形（einsichtslos）具有理解力（分别）的,善解人意的。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012129"></a><div class="item_normal" id="id_00012129"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<span class="kg_wake">･</span>sichts<span class="kg_midasigo_gokosei">=</span>voll</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nzɪç<span class="mj_tie">ts</span>fɔl</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">einsichtslos</span></span>）具有理解力（分别）的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">善解人意的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einsickern
 <div class="body_info">
@@ -1869,9 +1869,9 @@ Einsteckalbum
 </div>
 </>
 einstecken
-
-einste･cken［áinʃtɛk(ə)n］他〔h〕❶插入。―den Brief （den Degen） ～把信投进邮筒（把刀收进鞘）里）。den Stecker ［in die Steckdose］ ～把插头插入［插座］。❷放进口袋;｟口语｠使,服从。―den ganzen Gewinn ～把储全部据为己有。❸甘愿接受,默默忍受。❹｟口语｠(a)关进监狱。(b)｟j4｠（人4比某人4更擅长，是。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012170"></a><div class="item_normal" id="id_00012170"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<img src="bunri.png" alt="|" class="ico_bunri">ste<span class="kg_wake">･</span>cken</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201188.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nʃtɛk(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">插入<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012170_Y001"></a><div class="mean_yoreiyaku" id="id_00012170_Y001"><span class="yorei_box"><span class="scope_yorei">den Brief <span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">den Degen</span><span class="kg_iikae_box_par">）</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把信投进邮筒（把刀收进鞘<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>里）。</span></span></span></div><a name="00012170_Y002"></a><div class="mean_yoreiyaku" id="id_00012170_Y002"><span class="yorei_box"><span class="scope_yorei">den Stecker <span class="shoryaku_box"><span class="kg_shoryaku_box_par">［</span><span class="mj_shoryaku">in die Steckdose</span><span class="kg_shoryaku_box_par">］</span></span> <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把插头插入［插座］。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">放进口袋<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span>使<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">服从<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012170_Y003"></a><div class="mean_yoreiyaku" id="id_00012170_Y003"><span class="yorei_box"><span class="scope_yorei">den ganzen Gewinn <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">把储<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>全部据为己有。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="yakugo_box"><span class="mean_yakugo">甘愿接受<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">默默忍受<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❹</span><span class="mean_midasi_yoso"><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></span><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>a<span class="kg_hukugi_par">)</span></span><span class="yakugo_box"><span class="mean_yakugo">关进监狱<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_hukugi_inline"><span class="kg_hukugi"><span class="kg_hukugi_par">(</span>b<span class="kg_hukugi_par">)</span></span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>比某人4更擅长<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span>，是<span class="kg_yakugo_period">。</span></span></span></div></div></div></div></div>
+</div>
 </>
 einstehen
 <div class="body_info">
@@ -2175,9 +2175,9 @@ eintracht
 @@@LINK=Eintracht
 </>
 Eintracht
-
-Ein=tracht［áintraxt］♀～/ （Frieden; Zwietracht）（意见或情感的）一致,调和,协调。―in ～ leben和睦相处。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012217"></a><div class="item_normal" id="id_00012217"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_midasigo_gokosei">=</span>tracht</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00020654.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>ntraxt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Frieden</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Zwietracht</span></span>）（意见或情感的）一致<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">调和<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">协调<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012217_Y001"></a><div class="mean_yoreiyaku" id="id_00012217_Y001"><span class="yorei_box"><span class="scope_yorei">in <span class="kg_midasisoto">～</span> leben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">和睦相处。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 eintrachtig
 @@@LINK=einträchtig
@@ -2468,9 +2468,9 @@ einwanderung
 @@@LINK=Einwanderung
 </>
 Einwanderung
-
-Ein･wan･de･rung［áinvandərᴜŋ］♀～/～en（Auswanderung）迁移（移民）这件事。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012256"></a><div class="item_normal" id="id_00012256"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_wake">･</span>wan<span class="kg_wake">･</span>de<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nvandərᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Auswanderung</span></span>）迁移（移民）这件事<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Einwanderungsbehorde
 @@@LINK=Einwanderungsbehörde
@@ -2724,9 +2724,9 @@ einwählen
 </div>
 </>
 einwärts
-
-ein=wärts［áinvɛrts］副（auswärts）朝向内侧,往里面。―stadteinwärts进到镇子里去。Wir wanderten das Tal ～.我们往山谷深处走去。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012261"></a><div class="item_normal" id="id_00012261"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ein<span class="kg_midasigo_gokosei">=</span>wärts</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201199.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>nvɛr<span class="mj_tie">ts</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">副</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">auswärts</span></span>）朝向内侧<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">往里面<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00012261_Y001"></a><div class="mean_yoreiyaku" id="id_00012261_Y001"><span class="yorei_box"><span class="scope_yorei">stadt<span class="mj_em_ita">einwärts</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">进到镇子里去。</span></span></span></div><a name="00012261_Y002"></a><div class="mean_yoreiyaku" id="id_00012261_Y002"><span class="yorei_box"><span class="scope_yorei">Wir wanderten das Tal <span class="kg_midasisoto">～</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">我们往山谷深处走去。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 einwärtsgegangen
 <div class="body_info">
@@ -2808,9 +2808,9 @@ einzelbett
 @@@LINK=Einzelbett
 </>
 Einzelbett
-
-Ein･zel=bett［áints(ə)lbɛt］∅～[e]s/～en（Doppelbett）单人床。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012304"></a><div class="item_normal" id="id_00012304"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_wake">･</span>zel<span class="kg_midasigo_gokosei">=</span>bett</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>n<span class="mj_tie">ts</span>(ə)lbɛt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Doppelbett</span></span>）单人床<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einzelfall
 @@@LINK=Einzelfall
@@ -2904,9 +2904,9 @@ einzelreise
 @@@LINK=Einzelreise
 </>
 Einzelreise
-
-Ein･zel=rei･se［áints(ə)lraizə］♀～/～n（Gruppenreise）个人旅行。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00012316"></a><div class="item_normal" id="id_00012316"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ein<span class="kg_wake">･</span>zel<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="mj_tie">ái</span>n<span class="mj_tie">ts</span>(ə)lr<span class="mj_tie">ai</span>zə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Gruppenreise</span></span>）个人旅行<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 einzelspiel
 @@@LINK=Einzelspiel

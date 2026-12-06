@@ -328,9 +328,9 @@ hohlspiegel
 @@@LINK=Hohlspiegel
 </>
 Hohlspiegel
-
-Hohl=spie･gel［—́ʃpiːɡ(ə)l］♂～s/～（Konvexspiegel）凹面镜。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023134"></a><div class="item_normal" id="id_00023134"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hohl<span class="kg_midasigo_gokosei">=</span>spie<span class="kg_wake">･</span>gel</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ʃpiːɡ(ə)l</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Konvexspiegel</span></span>）凹面镜<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Hohlung
 @@@LINK=Höhlung
@@ -406,9 +406,9 @@ hohnlacheln
 @@@LINK=hohnlächeln
 </>
 hohnlachen
-
-hohn･la･chen［hóːnlax(ə)n］自〔h〕❶嗤笑。―über den Vorschlag ～对提议嗤之以鼻。―Hohnlachend hat sie seine Bitte zurückgewiesen.她嗤之以鼻，回绝了他的请求。―das Hohnlachen des Gegners敌人的嘲笑）。❷｟雅｠｟et3｠（啥3相反于,（啥3）不当回事。―jeder Vernunft ～不懂常识，违背常理。拼写也嘲笑。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023146"></a><div class="item_normal" id="id_00023146"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hohn<span class="kg_wake">･</span>la<span class="kg_wake">･</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hóːnlax(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">嗤笑<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023146_Y001"></a><div class="mean_yoreiyaku" id="id_00023146_Y001"><span class="yorei_box"><span class="scope_yorei">über den Vorschlag <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">对提议嗤之以鼻。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00023146_Y002"></a><div class="mean_yoreiyaku" id="id_00023146_Y002"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">Hohnlachend</span> hat sie seine Bitte zurückgewiesen.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">她嗤之以鼻，回绝了他的请求。</span></span></span></div></div><div class="yoreiyaku_box yoreiyaku_bunrui"><span class="kg_yoreiyaku_bunrui">―</span><a name="00023146_Y003"></a><div class="mean_yoreiyaku" id="id_00023146_Y003"><span class="yorei_box"><span class="scope_yorei">das <span class="mj_em_ita">Hohnlachen</span> des Gegners</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">敌人的嘲笑<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>相反于<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）不当回事<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023146_Y004"></a><div class="mean_yoreiyaku" id="id_00023146_Y004"><span class="yorei_box"><span class="scope_yorei">jeder Vernunft <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">不懂常识，违背常理。</span></span></span></div></div><span class="mean_tuduri_block"><span class="kg_tuduri">拼写</span>也嘲笑。</span></div></div></div></div>
+</div>
 </>
 hohnlächeln
 <div class="body_info">
@@ -1016,9 +1016,9 @@ holzstoß
 @@@LINK=Holzstoß
 </>
 Holzstoß
-
-Holz=stoß［—́ʃtoːs］♂～es/―stöße ［…ʃtøːsə］柴）堆;（为火葬等而堆起来的柴。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023229"></a><div class="item_normal" id="id_00023229"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Holz<span class="kg_midasigo_gokosei">=</span>stoß</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ʃtoːs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>es</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>stöße</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…ʃtøːsə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">柴<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>堆<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（为火葬等而堆起来的柴<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Holzsäge
 <div class="body_info">
@@ -1163,9 +1163,9 @@ homogamie
 @@@LINK=Homogamie
 </>
 Homogamie
-
-Ho･mo･ga･mie［homoɡamíː］♀～/ （Heterogamie）门第、年龄、宗教、教育程度等方面相当的双方之间的婚姻。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023246"></a><div class="item_normal" id="id_00023246"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ho<span class="kg_wake">･</span>mo<span class="kg_wake">･</span>ga<span class="kg_wake">･</span>mie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">homoɡamíː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Heterogamie</span></span>）门第、年龄、宗教、教育程度等方面相当的双方之间的婚姻<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 homogen
 <div class="body_info">
@@ -1267,9 +1267,9 @@ homosexualitat
 @@@LINK=Homosexualität
 </>
 Homosexualität
-
-Ho･mo=se･xu･a･li･tät［homozɛksŭalitɛ́ːt］♀～/ （Heterosexualität）同性恋。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023262"></a><div class="item_normal" id="id_00023262"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ho<span class="kg_wake">･</span>mo<span class="kg_midasigo_gokosei">=</span>se<span class="kg_wake">･</span>xu<span class="kg_wake">･</span>a<span class="kg_wake">･</span>li<span class="kg_wake">･</span>tät</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201974.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">homozɛksŭalitɛ́ːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Heterosexualität</span></span>）同性恋<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 homosexuell
 <div class="body_info">
@@ -2242,9 +2242,9 @@ Hotline
 </div>
 </>
 hott
-
-hott［hɔt］叹（hü）（对马等）前进;向右。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023396"></a><div class="item_normal" id="id_00023396"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hott</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɔt</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">叹</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">hü</span></span>）（对马等）前进<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">向右<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 hottentotte
 @@@LINK=Hottentotte
@@ -2682,9 +2682,9 @@ Huld
 </div>
 </>
 huldigen
-
-hul･di･gen［hᴜ́ldɪɡ(ə)n］自〔h〕❶｟j3｠｟雅｠（人3）表示敬意;宣誓效忠。❷｟et3｠（啥3）信奉;（啥3对…热衷,沉溺）.―dem Alkohol ～沉溺于酒。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00023462"></a><div class="item_normal" id="id_00023462"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">hul<span class="kg_wake">･</span>di<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hᴜ́ldɪ<span class="mj_em_ita">ɡ</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>）表示敬意<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">宣誓效忠<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>）信奉<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">3</span></span>对…热衷<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">沉溺<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span><span class="kg_yakugo_period">.</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00023462_Y001"></a><div class="mean_yoreiyaku" id="id_00023462_Y001"><span class="yorei_box"><span class="scope_yorei">dem Alkohol <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">沉溺于酒。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 huldigung
 @@@LINK=Huldigung

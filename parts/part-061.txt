@@ -846,9 +846,9 @@ monogamie
 @@@LINK=Monogamie
 </>
 Monogamie
-
-Mo･no=ga･mie［——ɡamíː］♀～/ （Einehe; Polygamie）一夫一妻制。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032461"></a><div class="item_normal" id="id_00032461"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mo<span class="kg_wake">･</span>no<span class="kg_midasigo_gokosei">=</span>ga<span class="kg_wake">･</span>mie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span>ɡamíː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Einehe</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Polygamie</span></span>）一夫一妻制<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 monografie
 @@@LINK=Monografie
@@ -962,9 +962,9 @@ monotheismus
 @@@LINK=Monotheismus
 </>
 Monotheismus
-
-Mo･no=the･is･mus［monoteɪ́smᴜs］♂～/ （Polytheismus）一神论;一神教。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032477"></a><div class="item_normal" id="id_00032477"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mo<span class="kg_wake">･</span>no<span class="kg_midasigo_gokosei">=</span>the<span class="kg_wake">･</span>is<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">monoteɪ́smᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Polytheismus</span></span>）一神论<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">一神教<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 monoton
 <div class="body_info">

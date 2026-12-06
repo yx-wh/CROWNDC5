@@ -1733,9 +1733,9 @@ altruismus
 @@@LINK=Altruismus
 </>
 Altruismus
-
-Al･tru･is･mus［altruɪ́smᴜs］♂～/ （Egoismus）利他主义。〚拉丁语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00001447"></a><div class="item_normal" id="id_00001447"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Al<span class="kg_wake">･</span>tru<span class="kg_wake">･</span>is<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">altruɪ́smᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Egoismus</span></span>）利他主义<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 altstadt
 @@@LINK=Altstadt
@@ -2245,9 +2245,9 @@ Amor
 </div>
 </>
 amoralisch
-
-amo･ra･lisch［ámoraːlɪʃ,———́—］形（moralisch）超越了道德,不道德的。〚拉丁语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00001512"></a><div class="item_normal" id="id_00001512"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">amo<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>lisch</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ámoraːlɪʃ</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">moralisch</span></span>）超越了道德<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">不道德的<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 amorph
 <div class="body_info">
@@ -3574,9 +3574,9 @@ anflehen
 </div>
 </>
 anfliegen
-
-anflie･gen*［ánfliːɡ(ə)n］〔⇨変化 55〕他〔h〕❶｟et4｠（啥4［场所］方向）飞。―einen Flughafen ～机首朝向机场。Die Lufthansa fliegt Bangkok an.汉莎航空拥有飞往曼谷的航线。❷｟雅｠（不安等）侵袭某人。anfliegen自〔s〕❶（abfliegen）（飞机、鸟、球等）飞来。―angeflogen kommen飞过来。❷｟j3｠（知识、技能等）（人3的）手里轻易到手。―Die fremde Sprache ist ihm angeflogen.他毫不费力就掌握了那种外语。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00001714"></a><div class="item_normal" id="id_00001714"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">an<img src="bunri.png" alt="|" class="ico_bunri">flie<span class="kg_wake">･</span>gen<span class="kg_hw_hukisoku">*</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ánfliː<span class="mj_em_ita">ɡ</span>(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka55" class="link">変化 55</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">et<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="kg_patternlogo">啥<span class="kg_patternlogo_num">4</span></span>［场所］方向）飞<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00001714_Y001"></a><div class="mean_yoreiyaku" id="id_00001714_Y001"><span class="yorei_box"><span class="scope_yorei">einen Flughafen <span class="kg_midasisoto">～</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">机首朝向机场。</span></span></span></div><a name="00001714_Y002"></a><div class="mean_yoreiyaku" id="id_00001714_Y002"><span class="yorei_box"><span class="scope_yorei">Die Lufthansa <span class="mj_em_ita">fliegt</span> Bangkok <span class="mj_em_ita">an</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">汉莎航空拥有飞往曼谷的航线。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>雅<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（不安等）侵袭某人<span class="kg_yakugo_period">。</span></span></span></div></div></div><div class="item_sub_betuhinsi"><div class="title_sub_betuhinsi"><span class="shw_betuhinsi">anfliegen</span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">自</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">s</span><span class="kg_sihai_par">〕</span></span></span></span></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">abfliegen</span></span>）（飞机、鸟、球等）飞来<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00001714_Y003"></a><div class="mean_yoreiyaku" id="id_00001714_Y003"><span class="yorei_box"><span class="scope_yorei"><span class="mj_em_ita">angeflogen</span> kommen</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">飞过来。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">3</span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（知识、技能等）（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">3</span></span>的）手里轻易到手<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00001714_Y004"></a><div class="mean_yoreiyaku" id="id_00001714_Y004"><span class="yorei_box"><span class="scope_yorei">Die fremde Sprache ist ihm <span class="mj_em_ita">angeflogen</span>.</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">他毫不费力就掌握了那种外语。</span></span></span></div></div></div></div></div></div></div>
+</div>
 </>
 anflug
 @@@LINK=Anflug
@@ -3637,9 +3637,9 @@ anfuhr
 @@@LINK=Anfuhr
 </>
 Anfuhr
-
-An=fuhr［ánfuːɐ̆］♀～/～en（Abfuhr）（物资的）运入,供给。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00001725"></a><div class="item_normal" id="id_00001725"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">An<span class="kg_midasigo_gokosei">=</span>fuhr</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ánfuːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Abfuhr</span></span>）（物资的）运入<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">供给<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 anfuhren
 @@@LINK=anführen

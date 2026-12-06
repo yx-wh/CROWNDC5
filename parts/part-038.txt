@@ -196,9 +196,9 @@ gruppenreise
 @@@LINK=Gruppenreise
 </>
 Gruppenreise
-
-Grup･pen=rei･se［—́—raizə］♀～/～n（Einzelreise）团体旅行。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020254"></a><div class="item_normal" id="id_00020254"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Grup<span class="kg_wake">･</span>pen<span class="kg_midasigo_gokosei">=</span>rei<span class="kg_wake">･</span>se</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>r<span class="mj_tie">ai</span>zə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Einzelreise</span></span>）团体旅行<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 gruppenversicherung
 @@@LINK=Gruppenversicherung
@@ -2167,9 +2167,9 @@ Gütertrennung
 </div>
 </>
 Güterverkehr
-
-Gü･ter=ver･kehr［—́—fɛɐ̆keːɐ̆］♂～s/ 〖经〗（Personenverkehr）货物运输,物流。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020365"></a><div class="item_normal" id="id_00020365"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Gü<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>ver<span class="kg_wake">･</span>kehr</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>fɛɐ̆keːɐ̆</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">经</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Personenverkehr</span></span>）货物运输<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">物流<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Güterwagen
 <div class="body_info">
@@ -4025,9 +4025,9 @@ hallenbad
 @@@LINK=Hallenbad
 </>
 Hallenbad
-
-Hal･len=bad［hálənbaːt］∅～[e]s/―bäder ［…bɛːdɐ］（Freibad）室内泳池。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00020658"></a><div class="item_normal" id="id_00020658"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Hal<span class="kg_wake">･</span>len<span class="kg_midasigo_gokosei">=</span>bad</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hálənbaː<span class="mj_em_ita">t</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>bäder</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…bɛːdɐ</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Freibad</span></span>）室内泳池<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 hallensport
 @@@LINK=Hallensport

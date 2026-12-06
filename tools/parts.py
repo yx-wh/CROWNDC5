@@ -82,6 +82,10 @@ def cmd_check(args):
                 bad.append("%s 第 %d 条缺少「词头 + 换行」结构" % (os.path.basename(p), total))
                 continue
             key = b[:nl].decode("utf-8", "replace")
+            body = b[nl + 2:]
+            if not body.startswith(b"@@@LINK=") and b"<" not in body:
+                bad.append("%s 第 %d 条「%s」正文没有 HTML 标签（可能被洗成纯文本）"
+                           % (os.path.basename(p), total, key))
             if key in seen:
                 dup += 1
             seen.add(key)

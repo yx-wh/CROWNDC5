@@ -2212,9 +2212,9 @@ Flüssigkeit
 </div>
 </>
 Flüssigkeitsrakete
-
-Flüs･sig･keits=ra･ke･te［flʏ́sɪçkaitsrakeːtə］♀～/～n（Feststoffrakete）液体燃料火箭。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015902"></a><div class="item_normal" id="id_00015902"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Flüs<span class="kg_wake">･</span>sig<span class="kg_wake">･</span>keits<span class="kg_midasigo_gokosei">=</span>ra<span class="kg_wake">･</span>ke<span class="kg_wake">･</span>te</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">flʏ́sɪçk<span class="mj_tie">ai</span><span class="mj_tie">ts</span>rakeːtə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Feststoffrakete</span></span>）液体燃料火箭<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 Flüssigkristall
 <div class="body_info">
@@ -2422,9 +2422,9 @@ folgenschwer
 </div>
 </>
 folgerichtig
-
-fol･ge=rich･tig［fɔ́lɡərɪçtɪç］形（konsequent; folgewidrig）前后一致,在逻辑上不矛盾。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015950"></a><div class="item_normal" id="id_00015950"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">fol<span class="kg_wake">･</span>ge<span class="kg_midasigo_gokosei">=</span>rich<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́lɡərɪçtɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">konsequent</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">folgewidrig</span></span>）前后一致<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">在逻辑上不矛盾<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 folgerichtigkeit
 @@@LINK=Folgerichtigkeit
@@ -2448,9 +2448,9 @@ Folgerung
 </div>
 </>
 folgewidrig
-
-fol･ge=wid･rig［fɔ́lɡəviːdrɪç］形（folgerichtig）前后不一致,站不住脚的,矛盾的。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00015954"></a><div class="item_normal" id="id_00015954"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">fol<span class="kg_wake">･</span>ge<span class="kg_midasigo_gokosei">=</span>wid<span class="kg_wake">･</span>rig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́lɡəviːdrɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">folgerichtig</span></span>）前后不一致<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">站不住脚的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">矛盾的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 folgezeit
 @@@LINK=Folgezeit
@@ -3415,9 +3415,9 @@ fortgeschrittene
 @@@LINK=Fortgeschrittene
 </>
 Fortgeschrittene
-
-Fort･ge･schrit･te･ne［fɔ́rtɡəʃrɪtənə］♂/♀｟形容词变位：⇨Alte Ⅰ｠（Anfänger）中（上）级者。―Deutschkurs（Deutschkursus） für Fortgeschrittene中级德语讲座
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00016097"></a><div class="item_normal" id="id_00016097"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Fort<span class="kg_wake">･</span>ge<span class="kg_wake">･</span>schrit<span class="kg_wake">･</span>te<span class="kg_wake">･</span>n<span class="mj_kakugobi">e</span></span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɔ́rtɡəʃrɪtənə</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">♂/♀</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>形容词变位：<span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho"><a href="bword://Alte" class="link">Alt<span class="mj_em_ita">e</span> <span class="kg_sansho_daigogi">Ⅰ</span></a></span></span><span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Anfänger</span></span>）中（上）级者<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00016097_Y001"></a><div class="mean_yoreiyaku" id="id_00016097_Y001"><span class="yorei_box"><span class="scope_yorei">Deutschkurs<span class="iikae_box"><span class="kg_iikae_box_par">（</span><span class="mj_iikae">Deutschkursus</span><span class="kg_iikae_box_par">）</span></span> für <span class="mj_em_ita">Fortgeschrittene</span></span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">中级德语讲座</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 fortgesetzt
 <div class="body_info">

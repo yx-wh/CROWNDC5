@@ -2871,14 +2871,14 @@ exmatrikulation
 @@@LINK=Exmatrikulation
 </>
 Exmatrikulation
-
-Ex･ma･tri･ku･la･ti･on［ɛksmatrikulatsĭóːn］♀～/～en（Immatrikulation）（大学）学籍注销,退学。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014383"></a><div class="item_normal" id="id_00014383"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ex<span class="kg_wake">･</span>ma<span class="kg_wake">･</span>tri<span class="kg_wake">･</span>ku<span class="kg_wake">･</span>la<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛksmatrikula<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Immatrikulation</span></span>）（大学）学籍注销<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">退学<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 exmatrikulieren
-
-ex･ma･tri･ku･lie･ren［ɛksmatrikulíːrən］〔⇨変化 12〕他〔h〕（immatrikulieren）将（学生）从大学学籍簿中除名。〚拉丁语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014384"></a><div class="item_normal" id="id_00014384"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ex<span class="kg_wake">･</span>ma<span class="kg_wake">･</span>tri<span class="kg_wake">･</span>ku<span class="kg_wake">･</span>lie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛksmatrikulíːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">immatrikulieren</span></span>）将（学生）从大学学籍簿中除名<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 exodus
 @@@LINK=Exodus
@@ -2892,9 +2892,9 @@ exogamie
 @@@LINK=Exogamie
 </>
 Exogamie
-
-Exo･ga･mie［ɛksoɡamíː］♀～/～n ［…míːən］（Endogamie）族外（异族间）结婚。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00014386"></a><div class="item_normal" id="id_00014386"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Exo<span class="kg_wake">･</span>ga<span class="kg_wake">･</span>mie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛksoɡamíː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…míːən</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Endogamie</span></span>）族外（异族间）结婚<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 exogen
 <div class="body_info">

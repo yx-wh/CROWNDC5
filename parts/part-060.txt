@@ -510,9 +510,9 @@ mindestalter
 @@@LINK=Mindestalter
 </>
 Mindestalter
-
-Min･dest=al･ter［mɪ́ndəst|altɐ］∅～s/～（Höchstalter）最低限制年龄。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031853"></a><div class="item_normal" id="id_00031853"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Min<span class="kg_wake">･</span>dest<span class="kg_midasigo_gokosei">=</span>al<span class="kg_wake">･</span>ter</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mɪ́ndəst<span class="kg_haretuon">|</span>altɐ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Höchstalter</span></span>）最低限制年龄<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 mindestens
 <div class="body_info">
@@ -1242,9 +1242,9 @@ Missachtung
 </div>
 </>
 Missbehagen
-
-Miss=be･ha･gen［mɪ́sbəhaːɡ(ə)n］∅～s/ （Unbehagen, Behagen）不适感,不舒服的感觉。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031951"></a><div class="item_normal" id="id_00031951"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Miss<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>ha<span class="kg_wake">･</span>gen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mɪ́sbəhaːɡ(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Unbehagen</span></span>, <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Behagen</span></span>）不适感<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">不舒服的感觉<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 missbehagen
 <div class="body_info">
@@ -3606,22 +3606,22 @@ mobilien
 @@@LINK=Mobilien
 </>
 Mobilien
-
-Mo･bi･li･en［mobíːlĭən］复（Immobilien）动产;家财。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032284"></a><div class="item_normal" id="id_00032284"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mo<span class="kg_wake">･</span>bi<span class="kg_wake">･</span>li<span class="kg_wake">･</span>en</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mobíːlĭən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">复</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Immobilien</span></span>）动产<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">家财<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 mobilisation
 @@@LINK=Mobilisation
 </>
 Mobilisation
-
-Mo･bi･li･sa･ti･on［mobilizatsĭóːn］♀～/～en❶（Demobilisation）（军队或警察的）动员。❷〖经〗运用,现金化。❸〖医〗（通过手术实现的关节）活动化。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032285"></a><div class="item_normal" id="id_00032285"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Mo<span class="kg_wake">･</span>bi<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sa<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mobiliza<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Demobilisation</span></span>）（军队或警察的）动员<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">经</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">运用<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">现金化<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（通过手术实现的关节）活动化<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 mobilisieren
-
-mo･bi･li･sie･ren［mobilizíːrən］〔⇨変化 12〕他〔h〕❶（demobilisieren）（动员军队或警察）;集结。❷〖经〗（将资本等）变现。❸〖医〗使（身体）又能活动了。〚法语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00032286"></a><div class="item_normal" id="id_00032286"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">mo<span class="kg_wake">･</span>bi<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mobilizíːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">demobilisieren</span></span>）（动员军队或警察）<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">集结<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">经</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（将资本等）变现<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❸</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">医</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">使（身体）又能活动了<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 Mobilitat
 @@@LINK=Mobilität

@@ -565,9 +565,9 @@ verteidigungskrieg
 @@@LINK=Verteidigungskrieg
 </>
 Verteidigungskrieg
-
-Ver･tei･di･gungs=krieg［——́——kriːk］♂～[e]s/～e（Defensivkrieg; Angriffskrieg,Offensivkrieg）防御战争。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054304"></a><div class="item_normal" id="id_00054304"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ver<span class="kg_wake">･</span>tei<span class="kg_wake">･</span>di<span class="kg_wake">･</span>gungs<span class="kg_midasigo_gokosei">=</span>krieg</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span><span class="kg_hatuon_ryaku">—</span>kriː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">Defensivkrieg</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Angriffskrieg</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">Offensivkrieg</span></span>）防御战争<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 verteidigungsminister
 @@@LINK=Verteidigungsminister
@@ -1716,9 +1716,9 @@ Verwehung
 </div>
 </>
 verweiblichen
-
-ver･weib･li･chen［fɛɐ̆váiplɪç(ə)n］他〔h〕（vermännlichen）使男性女性化。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054472"></a><div class="item_normal" id="id_00054472"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ver<span class="kg_wake">･</span>weib<span class="kg_wake">･</span>li<span class="kg_wake">･</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">fɛɐ̆v<span class="mj_tie">ái</span>plɪç(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">vermännlichen</span></span>）使男性女性化<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 verweichlichen
 <div class="body_info">
@@ -2779,9 +2779,9 @@ Veterinär
 </div>
 </>
 Veterinärmedizin
-
-Ve･te･ri･när=me･di･zin［veterinɛ́ːɐ̆meditsiːn］♀～/ （Humanmedizin）兽医学。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054611"></a><div class="item_normal" id="id_00054611"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ve<span class="kg_wake">･</span>te<span class="kg_wake">･</span>ri<span class="kg_wake">･</span>när<span class="kg_midasigo_gokosei">=</span>me<span class="kg_wake">･</span>di<span class="kg_wake">･</span>zin</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">veterinɛ́ːɐ̆medi<span class="mj_tie">ts</span>iːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Humanmedizin</span></span>）兽医学<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 veto
 @@@LINK=Veto
@@ -3160,9 +3160,9 @@ vielehe
 @@@LINK=Vielehe
 </>
 Vielehe
-
-Viel=ehe［—́|eːə］♀～/～n（Einehe）一夫多妻,一妻多夫。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054659"></a><div class="item_normal" id="id_00054659"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Viel<span class="kg_midasigo_gokosei">=</span>ehe</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_haretuon">|</span>eːə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Einehe</span></span>）一夫多妻<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">一妻多夫<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 vielem
 @@@LINK=vielem, vielen
@@ -3343,9 +3343,9 @@ vielschichtig
 </div>
 </>
 vielseitig
-
-viel=sei･tig［—́zaitɪç］形❶（einseitig）涉及多个方面。―ein ～er Mensch多才（多艺）的人。auf ～en Wunsch应许多人的要求。❷〖数〗（图形）多边（多面）的。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00054686"></a><div class="item_normal" id="id_00054686"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">viel<span class="kg_midasigo_gokosei">=</span>sei<span class="kg_wake">･</span>tig</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00211973.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>z<span class="mj_tie">ai</span>tɪ<span class="mj_em_ita">ç</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">einseitig</span></span>）涉及多个方面<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00054686_Y001"></a><div class="mean_yoreiyaku" id="id_00054686_Y001"><span class="yorei_box"><span class="scope_yorei">ein <span class="kg_midasisoto">～</span><span class="mj_em_ita">er</span> Mensch</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">多才（多艺）的人。</span></span></span></div><a name="00054686_Y002"></a><div class="mean_yoreiyaku" id="id_00054686_Y002"><span class="yorei_box"><span class="scope_yorei">auf <span class="kg_midasisoto">～</span><span class="mj_em_ita">en</span> Wunsch</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">应许多人的要求。</span></span></span></div></div></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="mean_midasi_yoso"><span class="senmon_box"><span class="kg_senmon_box_par">〖</span><span class="kg_senmon">数</span><span class="kg_senmon_box_par">〗</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（图形）多边（多面）的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 vielsilbig
 <div class="body_info">

@@ -23,9 +23,9 @@ Desinteresse
 </div>
 </>
 desinteressiert
-
-des･in･te･res･siert［dɛs|ɪntərɛsíːɐ̆t,dezɪ…,dɛ́s|ɪntərɛsiːɐ̆t,déːzɪ…］形（interessiert）漠不关心的,冷淡的,看起来没什么兴趣的。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009579"></a><div class="item_normal" id="id_00009579"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">des<span class="kg_wake">･</span>in<span class="kg_wake">･</span>te<span class="kg_wake">･</span>res<span class="kg_wake">･</span>siert</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dɛs<span class="kg_haretuon">|</span>ɪntərɛsíːɐ̆t</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">dezɪ…</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">dɛ́s<span class="kg_haretuon">|</span>ɪntərɛsiːɐ̆t</span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">déːzɪ…</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">interessiert</span></span>）漠不关心的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">冷淡的<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">看起来没什么兴趣的<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 desjenigen
 <div class="body_info">

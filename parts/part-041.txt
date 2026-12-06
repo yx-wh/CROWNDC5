@@ -155,9 +155,9 @@ herfahrt
 @@@LINK=Herfahrt
 </>
 Herfahrt
-
-Her=fahrt［héːɐ̆faːrt］♀～/～en（Hinfahrt）乘坐交通工具来到这里;（乘交通工具的）返程,归途。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00021826"></a><div class="item_normal" id="id_00021826"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Her<span class="kg_midasigo_gokosei">=</span>fahrt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">héːɐ̆faːrt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinfahrt</span></span>）乘坐交通工具来到这里<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（乘交通工具的）返程<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">归途<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 herfallen
 <div class="body_info">
@@ -593,9 +593,9 @@ herrchen
 @@@LINK=Herrchen
 </>
 Herrchen
-
-Herr=chen［hɛ́rçən］∅～s/～｟口语｠❶一副成熟大人的模样）正在做……的年轻人。❷（Frauchen（对着狗）你的主人。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00021892"></a><div class="item_normal" id="id_00021892"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Herr<span class="kg_midasigo_gokosei">=</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɛ́rçən</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span></span></span><span class="mean_chuki"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>口语<span class="kg_hosokusetumei_par">｠</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">一副成熟大人的模样<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>正在做……的年轻人<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Frauchen</span></span>（对着狗）你的主人<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 herrenabend
 @@@LINK=Herrenabend
@@ -633,9 +633,9 @@ herrenbesuch
 @@@LINK=Herrenbesuch
 </>
 Herrenbesuch
-
-Her･ren=be･such［—́—bəzuːx］♂～[e]s/～e（Damenbesuch）（到女性那里的）男性顾客。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00021897"></a><div class="item_normal" id="id_00021897"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Her<span class="kg_wake">･</span>ren<span class="kg_midasigo_gokosei">=</span>be<span class="kg_wake">･</span>such</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span><span class="kg_hatuon_ryaku">—</span>bəzuːx</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Damenbesuch</span></span>）（到女性那里的）男性顾客<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 herrendoppel
 @@@LINK=Herrendoppel
@@ -1485,9 +1485,9 @@ heruntersetzen
 </div>
 </>
 herunterspielen
-
-he･run･terspie･len［hɛrᴜ́ntɐʃpiːlən］他〔h〕❶不带热情，只是漫不经心地演奏。❷（hochspielen）故意地轻微（偏低）评价。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022046"></a><div class="item_normal" id="id_00022046"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">he<span class="kg_wake">･</span>run<span class="kg_wake">･</span>ter<img src="bunri.png" alt="|" class="ico_bunri">spie<span class="kg_wake">･</span>len</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">hɛrᴜ́ntɐʃpiːlən</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">不带热情，只是漫不经心地演奏<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">hochspielen</span></span>）故意地轻微（偏低）评价<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 herunterwirtschaften
 <div class="body_info">
@@ -1682,9 +1682,9 @@ herweg
 @@@LINK=Herweg
 </>
 Herweg
-
-Her=weg［—́veːk］♂～[e]s/～e（Hinweg）来这里的路;归途。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022084"></a><div class="item_normal" id="id_00022084"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Her<span class="kg_midasigo_gokosei">=</span>weg</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>veː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hinweg</span></span>）来这里的路<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">归途<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 herwärts
 <div class="body_info">
@@ -2415,9 +2415,9 @@ heterogamie
 @@@LINK=Heterogamie
 </>
 Heterogamie
-
-He･te･ro･ga･mie［heteroɡamíː］♀～/ （Homogamie）（门第、年龄、宗教、教育程度等方面）不相配的婚姻。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022168"></a><div class="item_normal" id="id_00022168"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">He<span class="kg_wake">･</span>te<span class="kg_wake">･</span>ro<span class="kg_wake">･</span>ga<span class="kg_wake">･</span>mie</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">heteroɡamíː</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Homogamie</span></span>）（门第、年龄、宗教、教育程度等方面）不相配的婚姻<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 heterogen
 <div class="body_info">
@@ -2436,9 +2436,9 @@ heterosexualitat
 @@@LINK=Heterosexualität
 </>
 Heterosexualität
-
-He･te･ro=se･xu･a･li･tät［heterozɛksŭalitɛ́ːt］♀～/ （Homosexualität）异性恋。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00022171"></a><div class="item_normal" id="id_00022171"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">He<span class="kg_wake">･</span>te<span class="kg_wake">･</span>ro<span class="kg_midasigo_gokosei">=</span>se<span class="kg_wake">･</span>xu<span class="kg_wake">･</span>a<span class="kg_wake">･</span>li<span class="kg_wake">･</span>tät</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">heterozɛksŭalitɛ́ːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu_empty"> </span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Homosexualität</span></span>）异性恋<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 heterosexuell
 <div class="body_info">

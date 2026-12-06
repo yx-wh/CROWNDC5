@@ -846,9 +846,9 @@ Dechant
 </div>
 </>
 dechiffrieren
-
-de･chif･frie･ren［deʃɪfríːrən］〔⇨変化 12〕他〔h〕（entziffern; chiffrieren）（对密码文等）进行解密（解读）.〚法语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009254"></a><div class="item_normal" id="id_00009254"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">de<span class="kg_wake">･</span>chif<span class="kg_wake">･</span>frie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_0514.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">deʃɪfríːrən</span><span class="kana_box"><span class="scope_kana"><span class="mj_kana_siin"></span><span class="mj_kana_onsetukaku"></span><span class="mj_kana_siin"></span></span></span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="ruigigo_box"><img src="ruigigo.png" alt="⇨" class="ico_ruigigo"><span class="mj_ruigigo">entziffern</span></span>; <span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">chiffrieren</span></span>）（对密码文等）进行解密（解读）<span class="kg_yakugo_period">.</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 deck
 @@@LINK=Deck
@@ -1080,9 +1080,9 @@ defektiv
 </div>
 </>
 defensiv
-
-de･fen･siv［defɛnzíːf,déːfɛnziːf］形（offensiv）防御性的;重视安全。―～ fahren安全驾驶。〚拉丁语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009288"></a><div class="item_normal" id="id_00009288"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">de<span class="kg_wake">･</span>fen<span class="kg_wake">･</span>siv</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">defɛnzíː<span class="mj_em_ita">f</span></span></span><span class="kg_hatuon_sub_box_sep">,</span><span class="hatuon_sub_box"><span class="mj_hatuon">déːfɛnziː<span class="mj_em_ita">f</span></span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">形</span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">offensiv</span></span>）防御性的<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">重视安全<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00009288_Y001"></a><div class="mean_yoreiyaku" id="id_00009288_Y001"><span class="yorei_box"><span class="scope_yorei"><span class="kg_midasisoto">～</span> fahren</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">安全驾驶。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>拉丁语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 defensive
 @@@LINK=Defensive
@@ -1096,9 +1096,9 @@ defensivkrieg
 @@@LINK=Defensivkrieg
 </>
 Defensivkrieg
-
-De･fen･siv=krieg［defɛnzíːfkriːk］♂～[e]s/～e（Offensivkrieg,Angriffskrieg）防御（自卫）战争。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009290"></a><div class="item_normal" id="id_00009290"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">De<span class="kg_wake">･</span>fen<span class="kg_wake">･</span>siv<span class="kg_midasigo_gokosei">=</span>krieg</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">defɛnzíːfkriː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Offensivkrieg</span><span class="kg_taigigo_sep">,</span><span class="mj_taigigo">Angriffskrieg</span></span>）防御（自卫）战争<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 defensivspiel
 @@@LINK=Defensivspiel
@@ -2030,9 +2030,9 @@ demobilisation
 @@@LINK=Demobilisation
 </>
 Demobilisation
-
-De･mo･bi･li･sa･ti･on［demobilizatsĭóːn］♀～/～en（Mobilisation）军队动员解除,复员;向（产业的）平时体制过渡。〚法语〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009417"></a><div class="item_normal" id="id_00009417"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">De<span class="kg_wake">･</span>mo<span class="kg_wake">･</span>bi<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sa<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">demobiliza<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Mobilisation</span></span>）军队动员解除<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">复员<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">向（产业的）平时体制过渡<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>法语<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 demobilisieren
 <div class="body_info">
@@ -2269,14 +2269,14 @@ denaturalisation
 @@@LINK=Denaturalisation
 </>
 Denaturalisation
-
-De･na･tu･ra･li･sa･ti･on［denaturalizatsĭóːn］♀～/～en（Naturalisation）国籍（公民权）的剥夺.
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009448"></a><div class="item_normal" id="id_00009448"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">De<span class="kg_wake">･</span>na<span class="kg_wake">･</span>tu<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sa<span class="kg_wake">･</span>ti<span class="kg_wake">･</span>on</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">denaturaliza<span class="mj_tie">ts</span>ĭóːn</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Naturalisation</span></span>）国籍（公民权）的剥夺<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par"></span></span><span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 denaturalisieren
-
-de･na･tu･ra･li･sie･ren［denaturalizíːrən］〔⇨変化 12〕他〔h〕（naturalisieren）｟j4｠（人4剥夺国籍（公民权））做。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009449"></a><div class="item_normal" id="id_00009449"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">de<span class="kg_wake">･</span>na<span class="kg_wake">･</span>tu<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>li<span class="kg_wake">･</span>sie<span class="kg_wake">･</span>ren</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">denaturalizíːrən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka12" class="link">変化 12</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">naturalisieren</span></span>）<span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span><span class="kg_pattern">j<span class="kg_pattern_num">4</span></span><span class="kg_hosokusetumei_par">｠</span></span>（<span class="kg_patternlogo">人<span class="kg_patternlogo_num">4</span></span>剥夺国籍（公民权）<span class="scope_ruby"><span class="kg_ruby_par"></span><span class="mj_ruby_body"><span class="mj_ruby"></span><span class="mj_ruby"></span></span><span class="kg_ruby_par">）</span></span>做<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 denaturieren
 <div class="body_info">
@@ -2997,9 +2997,9 @@ deregulierung
 @@@LINK=Deregulierung
 </>
 Deregulierung
-
-De･re･gu･lie･rung［dereɡulíːrᴜŋ］♀～/～en（Regulierung）监管放宽（取消）.
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00009530"></a><div class="item_normal" id="id_00009530"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">De<span class="kg_wake">･</span>re<span class="kg_wake">･</span>gu<span class="kg_wake">･</span>lie<span class="kg_wake">･</span>rung</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">dereɡulíːrᴜŋ</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Regulierung</span></span>）监管放宽（取消）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 der Eiger
 @@@LINK=derEiger

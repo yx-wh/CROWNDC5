@@ -2058,9 +2058,9 @@ masochismus
 @@@LINK=Masochismus
 </>
 Masochismus
-
-Ma･so･chis･mus［mazɔxɪ́smᴜs］♂～/Masochismen ［…mən］❶｟以单数形式｠（Sadismus）受虐倾向,受虐性爱。❷受虐倾向的言行。〚来自奥地利作家 L.v.萨赫尔-马索赫〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031028"></a><div class="item_normal" id="id_00031028"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ma<span class="kg_wake">･</span>so<span class="kg_wake">･</span>chis<span class="kg_wake">･</span>mus</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">mazɔxɪ́smᴜs</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu">Masochismen</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…mən</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="mean_midasi_yoso"><span class="mean_hosokusetumei"><span class="kg_hosokusetumei_par">｟</span>以单数形式<span class="kg_hosokusetumei_par">｠</span></span></span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Sadismus</span></span>）受虐倾向<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">受虐性爱<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">受虐倾向的言行<span class="kg_yakugo_period">。</span></span></span><span class="mean_gogen"><span class="kg_gogen_par">〚</span>来自奥地利作家 L.v.萨赫尔-马索赫<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 masochist
 @@@LINK=Masochist
@@ -2638,9 +2638,9 @@ matriarchat
 @@@LINK=Matriarchat
 </>
 Matriarchat
-
-Ma･tri･ar･chat［matriarçáːt］∅～[e]s/～e（Patriarchat）母权制。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00031123"></a><div class="item_normal" id="id_00031123"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Ma<span class="kg_wake">･</span>tri<span class="kg_wake">･</span>ar<span class="kg_wake">･</span>chat</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">matriarçáːt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-n">∅</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Patriarchat</span></span>）母权制<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 matrikel
 @@@LINK=Matrikel

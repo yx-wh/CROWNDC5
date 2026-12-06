@@ -97,9 +97,9 @@ entsetzt
 </div>
 </>
 entseuchen
-
-ent･seu･chen［ɛntzɔ́yç(ə)n］他〔h〕（verseuchen）排除（由化学武器等造成的）污染;消毒。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013104"></a><div class="item_normal" id="id_00013104"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ent<span class="kg_wake">･</span>seu<span class="kg_wake">･</span>chen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">ɛntz<span class="mj_tie">ɔ́y</span>ç(ə)n</span></span><span class="kg_hatuon_par">］</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">verseuchen</span></span>）排除（由化学武器等造成的）污染<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">消毒<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 entseuchung
 @@@LINK=Entseuchung
@@ -492,9 +492,9 @@ entwachst
 @@@LINK=du,erentwächst
 </>
 entwaffnen
-
-ent･waff･nen［ɛntváfnən］〔⇨変化 5〕他〔h〕❶（bewaffnen）解除武装。❷（使敌意等）缓和。―ein entwaffnendes Lächeln一种能消除对方戒心的微笑。〚Waffen〛
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00013167"></a><div class="item_normal" id="id_00013167"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">ent<span class="kg_wake">･</span>waff<span class="kg_wake">･</span>nen</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://00201270.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon">ɛntváfnən</span></span><span class="kg_hatuon_par">］</span></span><span class="dosihenka_box"><span class="kg_dosihenka_par">〔</span><span class="dousihenka_sub_box"><span class="sansho_sanko_box"><span class="kg_sansho_sanko_box">⇨</span><span class="scope_sansho_huroku"><a href="bword://henka#henka5" class="link">変化 5</a></span></span></span><span class="kg_dosihenka_par">〕</span></span><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi">他</span><span class="sihai_box"><span class="kg_sihai_par">〔</span><span class="kg_sihai">h</span><span class="kg_sihai_par">〕</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi_inline"><span class="kg_gogi">❶</span><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">bewaffnen</span></span>）解除武装<span class="kg_yakugo_period">。</span></span></span></div><div class="mean_gogi_inline"><span class="kg_gogi">❷</span><span class="yakugo_box"><span class="mean_yakugo">（使敌意等）缓和<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00013167_Y001"></a><div class="mean_yoreiyaku" id="id_00013167_Y001"><span class="yorei_box"><span class="scope_yorei">ein <span class="mj_em_ita">entwaffnendes</span> Lächeln</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">一种能消除对方戒心的微笑。</span></span></span></div></div><span class="mean_gogen"><span class="kg_gogen_par">〚</span>Waffen<span class="kg_gogen_par">〛</span></span></div></div></div></div>
+</div>
 </>
 entwaffnung
 @@@LINK=Entwaffnung

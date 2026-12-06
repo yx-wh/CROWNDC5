@@ -2170,9 +2170,9 @@ tiefflug
 @@@LINK=Tiefflug
 </>
 Tiefflug
-
-Tief=flug［—́fluːk］♂～[e]s/―flüge ［…flyːɡə］（Höhenflug）低空飞行。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048490"></a><div class="item_normal" id="id_00048490"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tief<span class="kg_midasigo_gokosei">=</span>flug</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>fluː<span class="mj_em_ita">k</span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_kiteigobu">―</span>flüge</span> <span class="betuhatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">…flyːɡə</span></span><span class="kg_hatuon_par">］</span></span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Höhenflug</span></span>）低空飞行<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 tiefgang
 @@@LINK=Tiefgang
@@ -2186,9 +2186,9 @@ tiefgarage
 @@@LINK=Tiefgarage
 </>
 Tiefgarage
-
-Tief=ga･ra･ge［—́ɡaraːʒə］♀～/～n（Hochgarage）地下停车场（车库）.
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048492"></a><div class="item_normal" id="id_00048492"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tief<span class="kg_midasigo_gokosei">=</span>ga<span class="kg_wake">･</span>ra<span class="kg_wake">･</span>ge</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><a href="sound://W_2426.mp3" class="sound_hatuon"><img src="sound.png" class="ico_sound"></a><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>ɡaraːʒə</span><span class="kana_box"><span class="scope_kana"></span></span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Hochgarage</span></span>）地下停车场（车库）<span class="kg_yakugo_period">.</span></span></span></div></div></div></div>
+</div>
 </>
 tiefgefrieren
 <div class="body_info">
@@ -2293,9 +2293,9 @@ tiefpunkt
 @@@LINK=Tiefpunkt
 </>
 Tiefpunkt
-
-Tief=punkt［—́pᴜŋkt］♂～[e]s/～e（Höhepunkt）（水位等的）最低点;（沉滞等的）最低点,谷底;（极度）意志消沉。―einen seelischen ～ haben心情完全低落了。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048505"></a><div class="item_normal" id="id_00048505"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tief<span class="kg_midasigo_gokosei">=</span>punkt</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>pᴜŋkt</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-m">♂</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>[e]s</span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>e</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Höhepunkt</span></span>）（水位等的）最低点<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（沉滞等的）最低点<span class="kg_yakugo_comma">,</span></span><span class="mean_yakugo">谷底<span class="kg_yakugo_semicolon">;</span></span><span class="mean_yakugo">（极度）意志消沉<span class="kg_yakugo_period">。</span></span></span><div class="yoreiyaku_box yoreiyaku_kaisi"><span class="kg_yoreiyaku_kaisi">―</span><a name="00048505_Y001"></a><div class="mean_yoreiyaku" id="id_00048505_Y001"><span class="yorei_box"><span class="scope_yorei">einen seelischen <span class="kg_midasisoto">～</span> haben</span></span><span class="yoyaku_box"><span class="yoyaku_sub_box"><span class="scope_yoyaku">心情完全低落了。</span></span></span></div></div></div></div></div></div>
+</div>
 </>
 tiefrot
 <div class="body_info">
@@ -2947,9 +2947,9 @@ tischdame
 @@@LINK=Tischdame
 </>
 Tischdame
-
-Tisch=da･me［—́daːmə］♀～/～n（Tischherr）（在宴席上坐在绅士右侧的座位上）伴侣女性。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048589"></a><div class="item_normal" id="id_00048589"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Tisch<span class="kg_midasigo_gokosei">=</span>da<span class="kg_wake">･</span>me</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon"><span class="kg_hatuon_ryaku">—́</span>daːmə</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>n</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Tischherr</span></span>）（在宴席上坐在绅士右侧的座位上）伴侣女性<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 tischdecke
 @@@LINK=Tischdecke
@@ -3443,9 +3443,9 @@ tochtergesellschaft
 @@@LINK=Tochtergesellschaft
 </>
 Tochtergesellschaft
-
-Toch･ter=ge･sell･schaft［tɔ́xtɐɡəzɛlʃaft］♀～/～en（Muttergesellschaft）子公司。
-
+<div class="body_info">
+<link rel="stylesheet" type="text/css" href="CROWNDJ5.css"><a name="00048653"></a><div class="item_normal" id="id_00048653"><div class="title_box"><div class="title"><span class="midasigo_box"><span class="hw_midasigo">Toch<span class="kg_wake">･</span>ter<span class="kg_midasigo_gokosei">=</span>ge<span class="kg_wake">･</span>sell<span class="kg_wake">･</span>schaft</span></span><span class="hatuon_box"><span class="kg_hatuon_par">［</span><span class="hatuon_sub_box"><span class="mj_hatuon">tɔ́xtɐɡəzɛlʃaft</span></span><span class="kg_hatuon_par">］</span></span><span class="title_sub_hukusu"><span class="hukusu_box"><span class="hinsi_box"><span class="hinsi_sub_box"><span class="kg_hinsi g-f">♀</span></span></span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span></span></span><span class="kg_hukusu_sub_box_sep">/</span><span class="hukusu_sub_box"><span class="hw_hukusu"><span class="kg_midasisoto">～</span>en</span></span></span></span></div></div><div class="contents"><div class="mean_daigogi_inline"><div class="mean_gogi"><span class="yakugo_box"><span class="mean_yakugo">（<span class="taigigo_box"><img src="taigigo.png" alt="⇔" class="ico_taigigo"><span class="mj_taigigo">Muttergesellschaft</span></span>）子公司<span class="kg_yakugo_period">。</span></span></span></div></div></div></div>
+</div>
 </>
 tochterlich
 @@@LINK=töchterlich
